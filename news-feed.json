@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:40:10.041545+00:00",
+  "generated_at": "2026-11-29T09:26:20.320205+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,85 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "avengersdoomsdayissellingticketssofastthatmarvelsboxofficerecordslookshaky",
+      "title": "‘Avengers: Doomsday’ Is Selling Tickets So Fast That Marvel’s Box Office Records Look Shaky",
+      "summary": "‘Avengers: Doomsday’ Is Selling Tickets So Fast That Marvel’s Box Office Records Look Shaky IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05UW5NcENZR0x2Vnp1NnVJRFJhVWI0TUFlV0tONlgxWEZpeTR6ZTF4N1NDajJfbnlqU09ET2FtZ1lvT2cwdWp3SER6OFZSREFqUGhNNUpwcDNOOWJ3U1pIdnJ3?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Movies",
+      "published_at": "2026-11-29T07:53:35+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE05UW5NcENZR0x2Vnp1NnVJRFJhVWI0TUFlV0tONlgxWEZpeTR6ZTF4N1NDajJfbnlqU09ET2FtZ1lvT2cwdWp3SER6OFZSREFqUGhNNUpwcDNOOWJ3U1pIdnJ3",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "wweandmarvelunleashavengersdoomsdaytitlebeltsafterdoctordoomcrashessurvivorserie",
+      "title": "WWE and Marvel Unleash ‘Avengers: Doomsday’ Title Belts After Doctor Doom Crashes Survivor Series",
+      "summary": "WWE and Marvel Unleash ‘Avengers: Doomsday’ Title Belts After Doctor Doom Crashes Survivor Series IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vM0g5S2dWOEprVHdXVDdfOVk2NlRfZ1c1X2pvN3VkWFRBSnktUFFlMFdnVEpodExCZ1hyajB6NzNLaU1pWHpOVGpieG4tR2RPVVNmSnJlMURBU3BVenhKYU53?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "TV",
+      "published_at": "2026-11-29T07:47:35+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE1vM0g5S2dWOEprVHdXVDdfOVk2NlRfZ1c1X2pvN3VkWFRBSnktUFFlMFdnVEpodExCZ1hyajB6NzNLaU1pWHpOVGpieG4tR2RPVVNmSnJlMURBU3BVenhKYU53",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "charliecoxaddressespotentialdaredevilrecastingmcuexit",
+      "title": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit",
+      "summary": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1NXVKQUZLZTcyVlprXzhRTWlnVzNyRnB2dkZxd1FfOHA0WmVDRU9xTF9fUHdoSFVhQnIzRGdBRm9CMU1xS0Y1VHUtd0l4bEtYV3hJMHhrQnA2UzFFVUFsN1N4Vl9udnc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-11-29T03:02:25+00:00",
+      "status": "reported",
+      "tags": [
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Daredevil"
+      ],
+      "external_id": "CBMiZ0FVX3lxTFA1NXVKQUZLZTcyVlprXzhRTWlnVzNyRnB2dkZxd1FfOHA0WmVDRU9xTF9fUHdoSFVhQnIzRGdBRm9CMU1xS0Y1VHUtd0l4bEtYV3hJMHhrQnA2UzFFVUFsN1N4Vl9udnc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "morganfreemanonceclashedwithspidermaninaclassic70stvseries",
       "title": "Morgan Freeman Once Clashed With Spider-Man In A Classic '70s TV Series",
@@ -159,6 +238,33 @@
         "Daredevil"
       ],
       "external_id": "CBMiZ0FVX3lxTE5ON21ELTNoOE1ZUXYzaTMzYWJYRDVDR1V3dWhFMzJwLWRkOEI3T2RJdGlXTndWUkYxVWVtMU9mMmpsU2pjbVJFeE5OOUhSeG1GbmJHWlpMRHlsSnRyQ0d2eXRaNUQxOHc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "haileesteinfeldsbiggestmoviebeforeavengersdoomsdayeyeshistoricboxofficeflop",
+      "title": "Hailee Steinfeld’s Biggest Movie Before Avengers: Doomsday Eyes Historic Box-Office Flop",
+      "summary": "Hailee Steinfeld’s Biggest Movie Before Avengers: Doomsday Eyes Historic Box-Office Flop IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZG5hTjZodE04clhsSUwyeVlaX1cza1NndG1JNExnN2hnSkkxTW9JZ0VIeklKODJsWThhVngzVXJYYjBQREMwY3NuLTYzVHVHYXQ3U1cyWGtOMTBEdHhEczIyZmxjeUk?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Movies",
+      "published_at": "2026-11-28T21:18:12+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZ0FVX3lxTFAtZG5hTjZodE04clhsSUwyeVlaX1cza1NndG1JNExnN2hnSkkxTW9JZ0VIeklKODJsWThhVngzVXJYYjBQREMwY3NuLTYzVHVHYXQ3U1cyWGtOMTBEdHhEczIyZmxjeUk",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -302,6 +408,33 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "howthexmenfantasticfourjoinedthemcuthefoxdisneymergerexplained",
+      "title": "How the X-Men & Fantastic Four Joined the MCU: The Fox/Disney Merger Explained",
+      "summary": "How the X-Men & Fantastic Four Joined the MCU: The Fox/Disney Merger Explained IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlb2ZZRXhCSlBqQk5EZnRPaTRISWVfeFBVdE5RTmZkbXZ6XzJSd1p3LXBZa1c2eGprU1pBTGwyY1VCSmtHdXhneTJqRGhVeUVCRlZueUsyQ3AxSW9OaHI1bDg2VHpvcjNjOHAxcjJR?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-11-28T17:10:17+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four",
+        "X-Men"
+      ],
+      "related_characters": [
+        "Fantastic Four",
+        "X-Men"
+      ],
+      "external_id": "CBMibkFVX3lxTFBlb2ZZRXhCSlBqQk5EZnRPaTRISWVfeFBVdE5RTmZkbXZ6XzJSd1p3LXBZa1c2eGprU1pBTGwyY1VCSmtHdXhneTJqRGhVeUVCRlZueUsyQ3AxSW9OaHI1bDg2VHpvcjNjOHAxcjJR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "laspelculasyseriesdemarvelqueconvienerecuperarantesdevengadoresdoomsday",
       "title": "Las películas y series de Marvel que conviene recuperar antes de ‘Vengadores: Doomsday’",
       "summary": "Las películas y series de Marvel que conviene recuperar antes de ‘Vengadores: Doomsday’ IMDb",
@@ -324,7 +457,7 @@
       ],
       "external_id": "CBMiYEFVX3lxTE5yM2lWVm5wNXR5VlNDYlFHeXI3U2NObEladjBUeW5WTVliYmFOQnFmbEo0LTJYNzNHUWt2d2x2c2NNYWdMRnhMMlNOSGptTUNsQ1ZqRGsyM3RBUTVFaGgxaQ",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "newavengersdoomsdaytrailerconfirmsmarvelstillhasntlearnedits5yearlesson",
@@ -347,33 +480,6 @@
         "Doom"
       ],
       "external_id": "CBMioAFBVV95cUxOM1FHNnVxTVNRNlJSSVhub1U2QWhsRHVlNFFlZXNiSE82b3ZrQ1NqemYyUjIxVUxSRFhGMGJHWUVUS3NrWl9vZ3NvMVRpX3pON0JwZzVvd2dFdEloWE8xNXk3c0FfNHNaOWdiR3hISnhwTHBFM1ZmY1B4YUNIWGFEcmtEVU1JZVlBeTdKcWp5T0l6",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "howthexmenfantasticfourjoinedthemcuthefoxdisneymergerexplained",
-      "title": "How the X-Men & Fantastic Four Joined the MCU: The Fox/Disney Merger Explained",
-      "summary": "How the X-Men & Fantastic Four Joined the MCU: The Fox/Disney Merger Explained IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ya0gwajJ6RDI3RWI0Z2duM2tRVjlCaFJvWHAwREJQS1pZdWJNX094c0JKZDdPcVc5ZTNsUlFfRmJ6OHJIYXUzcUZZaHBaWm9jUU5SLW9wZmJPNnhqeDJtVEp3?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-28T16:30:17+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four",
-        "X-Men"
-      ],
-      "related_characters": [
-        "Fantastic Four",
-        "X-Men"
-      ],
-      "external_id": "CBMiYkFVX3lxTE8ya0gwajJ6RDI3RWI0Z2duM2tRVjlCaFJvWHAwREJQS1pZdWJNX094c0JKZDdPcVc5ZTNsUlFfRmJ6OHJIYXUzcUZZaHBaWm9jUU5SLW9wZmJPNnhqeDJtVEp3",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -620,6 +726,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "thunderboltsaudiencereviews",
+      "title": "Thunderbolts* | Audience Reviews",
+      "summary": "Thunderbolts* | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1N3JMLV9pU3Itc01HeTNmQjdzc0lDaS1jdWhGZEgtWHl1VnZzTUROM05jNjhvVl9RSGJNVm9LWFJ6ZFNtWXg1czZMWkN3WEhWcW5MeXpTa0tTWUM2X2J3OW5EWVFKd1pnUUpWYlNfRHRkRGQt?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-11-28T06:02:49+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMidEFVX3lxTFA1N3JMLV9pU3Itc01HeTNmQjdzc0lDaS1jdWhGZEgtWHl1VnZzTUROM05jNjhvVl9RSGJNVm9LWFJ6ZFNtWXg1czZMWkN3WEhWcW5MeXpTa0tTWUM2X2J3OW5EWVFKd1pnUUpWYlNfRHRkRGQt",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "avengersdoomsdayadvancebookingsrobertdowneyjrstarrerheadedforbiggestopeninginbox",
       "title": "‘Avengers: Doomsday’ advance bookings: Robert Downey Jr starrer headed for biggest opening in box office",
       "summary": "‘Avengers: Doomsday’ advance bookings: Robert Downey Jr starrer headed for biggest opening in box office The Times of India",
@@ -808,31 +935,6 @@
       "external_id": "CBMiZ0FVX3lxTE9peURXaW43VS1uc3BWU2o4Qmh5cmxqbDlDamdyS0RSV3VKZ2czVlZsRzA4REtBdFphekJ4UUlKSjh5dkd1Ri02QVVib2l6T1ZUN2k5UzA1Z0o1TVBLb25VbHRLY2ZGMG8",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "marvelsparksspiderman1994revivalhopesafteranimatedseriesrumor",
-      "title": "Marvel Sparks Spider-Man 1994 Revival Hopes After Animated Series Rumor",
-      "summary": "Marvel Sparks Spider-Man 1994 Revival Hopes After Animated Series Rumor IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bHdOYXFHdXlEbTVKWFZPbklXV3hYOEpjS0FPYTBrbU5xbENjMVRtaGFQOHhWRDNsRzI2RWYyTUd6OVE0V2tLQ2N4MVREeHJ5dDEtSm8wSWxRamJYVlVDcmZPY1VFd0lF?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "TV",
-      "published_at": "2026-11-27T18:41:10+00:00",
-      "status": "rumour",
-      "tags": [
-        "Spider-Man"
-      ],
-      "related_characters": [
-        "Spider-Man"
-      ],
-      "external_id": "CBMiaEFVX3lxTE51bHdOYXFHdXlEbTVKWFZPbklXV3hYOEpjS0FPYTBrbU5xbENjMVRtaGFQOHhWRDNsRzI2RWYyTUd6OVE0V2tLQ2N4MVREeHJ5dDEtSm8wSWxRamJYVlVDcmZPY1VFd0lF",
-      "synopsis": "",
-      "synopsis_status": "pending"
     },
     {
       "id": "denisvilleneuvewasdeeplydisappointedwhenavengersdoomsdaysetitsreleasedateagainst",
@@ -1717,6 +1819,31 @@
         "Avengers"
       ],
       "external_id": "CBMiZ0FVX3lxTE9ObnNhVnB1bmVTbDZTZHhrZExyQmYzbThwZHpPV0VhYkoxNUdtLU5PX3hjY3dVaW1FRUhDTEl0aVFxeHNfX2pERmhaenZzSl9JNjFoRHlCWWotUG9fWkF4TzNFUTBERzA",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsparksspiderman1994revivalhopesafteranimatedseriesrumor",
+      "title": "Marvel Sparks Spider-Man 1994 Revival Hopes After Animated Series Rumor",
+      "summary": "Marvel Sparks Spider-Man 1994 Revival Hopes After Animated Series Rumor IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rcEVJTXVSWUtyc3dqZmotUWJFZFFxX1ZNaFk0ZUQ0OWU0d0J6aDg0M2dZci1hVm1lelllUUY2OGtwdWppbEJ2SUR3d18wbWFRc0JVTC1SN0ZxcUhZNTRtaXV5d1J4YXc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "TV",
+      "published_at": "2026-11-27T09:47:19+00:00",
+      "status": "rumour",
+      "tags": [
+        "Spider-Man"
+      ],
+      "related_characters": [
+        "Spider-Man"
+      ],
+      "external_id": "CBMiZ0FVX3lxTE1rcEVJTXVSWUtyc3dqZmotUWJFZFFxX1ZNaFk0ZUQ0OWU0d0J6aDg0M2dZci1hVm1lelllUUY2OGtwdWppbEJ2SUR3d18wbWFRc0JVTC1SN0ZxcUhZNTRtaXV5d1J4YXc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3719,131 +3846,6 @@
       "external_id": "CBMi7AJBVV95cUxQTkltNWxMMVUzemU5ZzJHWDdIRHI1ajVDVFFDV1BheVZOaHpoVjNVVVNDSGllS2JQZWhtajZEQ0dTX3AxUTBsUXZIQW5CSnN4bkhselh1WXNKOEY3RVVodHJ0bjFhenozT013SzlZYmFpM09tb1Bvekt3cGVpUXVhVDF2RnpwNEgtRk1mZlhrYjBL",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "chrishemsworthcallsworkingwithrobertdowneyjrinavengersdoomsdayoddlyunsettling",
-      "title": "Chris Hemsworth calls working with Robert Downey Jr in Avengers Doomsday ‘oddly unsettling’",
-      "summary": "Chris Hemsworth calls working with Robert Downey Jr in Avengers Doomsday ‘oddly unsettling’ The Indian Express",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEg5YW54NlBpYk9fM2ZwSEFSMjV5N25MbjVBN2tnLUtURWl4LWZjdU9feWtNRXl4SXBMODRBMktsbjZJTFExbThGcTdVQzJOaFVlN0dXRHJsQ3BRaFZUenBTLWdIaEh2QTl4S1RSWHkxUXFDOE1fU2NNa0FVMjFad3V0QmZIWFZ2Y2xxcm1SY1M2aDlSNjYtY2tGVDgyb1dMWlNfd2RvaDdTdWg0X2I5WWZlcGYxdlBlaVRDTzJ3c1ZobmpQWmpGcXoyd2NhaS0z0gHXAUFVX3lxTE8tZldtRjlkRDdvUnM3Z3M3dFlRMjRfaWdNdXhfV1RUb0t3WW1OekVwOWZGOGdFbVIzZm5SUVVZaE9XaGc0YzFnWnh1Y1RucDFGNm5HVWZVQmpabkZ2OVdXYW02MTNkR2QxMVZ2eUI1c214UjlWb3Z0QTY3Y3dpektYQ01HcUd6M2hiTHhMekVyVGd4R1F4QWFpTV9RbkZla2F1YjhTdDdMUXZzdWlDQllOYU0xVUxKOElxMUd6Q1oyd1BGMGVvVVVDZ0Y0ajBXWnZGT29fYXFF?oc=5",
-      "source": "The Indian Express",
-      "source_id": "the_indian_express",
-      "category": "Marvel",
-      "published_at": "2026-11-25T05:05:09+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi0AFBVV95cUxOTEg5YW54NlBpYk9fM2ZwSEFSMjV5N25MbjVBN2tnLUtURWl4LWZjdU9feWtNRXl4SXBMODRBMktsbjZJTFExbThGcTdVQzJOaFVlN0dXRHJsQ3BRaFZUenBTLWdIaEh2QTl4S1RSWHkxUXFDOE1fU2NNa0FVMjFad3V0QmZIWFZ2Y2xxcm1SY1M2",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "marvelrevealsspidermansofficialdebutastheavengersnewleader",
-      "title": "Marvel Reveals Spider-Man's Official Debut as the Avengers' New Leader",
-      "summary": "Marvel Reveals Spider-Man's Official Debut as the Avengers' New Leader Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WSUVmVG1hWmRvdl93amhoU1FBbW5mX1VrTTdIdEQ0aVVtRDRBdDh4V3BrNHpMZWE4b3pFMGZ2Tkg5aDUyVE1HNDJZUVlFUnZFTHFZbFQyVEU5QXlLOVAyZXh0dkI1STdMeDRBeDFGY29kRG9Y?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Announcements",
-      "published_at": "2026-11-25T04:56:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers"
-      ],
-      "external_id": "CBMidEFVX3lxTE9WSUVmVG1hWmRvdl93amhoU1FBbW5mX1VrTTdIdEQ0aVVtRDRBdDh4V3BrNHpMZWE4b3pFMGZ2Tkg5aDUyVE1HNDJZUVlFUnZFTHFZbFQyVEU5QXlLOVAyZXh0dkI1STdMeDRBeDFGY29kRG9Y",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingmarvelfilmcrossesrs60croremarkatindianboxofficeaft",
-      "title": "‘Avengers: Doomsday’ advance booking: Marvel film crosses Rs 60 crore mark at Indian box office after epi",
-      "summary": "‘Avengers: Doomsday’ advance booking: Marvel film crosses Rs 60 crore mark at Indian box office after epi The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPdkY4Y0k5TTZncVVmcVFqTXBPNkVmRWF0V2J2VGt5Qnk1SmE0Sk9Oc25uTEFFMk5zb1RNYnByODY5VjRNa2p2SFJTVVdCTHpBQ3dhTm5HRWRTa0o5SVVfZmx0c19ZRjZmckxjdUNuT2dYWUpoeV94STZ3Mkg2M0R2cHFnT2ZKOGw4bXZzTk5kamY3R0t5S1VfLVRIYWRIc0FFS1g3Wk0wX0dRRElZemNoWVRJLWRsdHNKdEpRLWJBU3JUa2RnQTRvb1lkVUhtSk5pVnlhVWoxa2d0aVRSUmFYNGdIR0FiZ1oxejZQWnI5cFYtQXpXMGFMQlNVWE9hb3FwTzBwRURWd0FuOFZ1amhFZEtMV1A4N0EwQ01QQkYtUlhCc1llQ08yQk1SYlFPLV9rVGZ1bDE1V3NjajFGd0huSjZ4eThTSW12V3NzR9IB0gJBVV95cUxPWC1HT0phOWhydndMLTNscUxuSnZnY0YzR0Rfb01GY253WjYzVjVPTHZ6djhPVWc1ZWJ4OVVrNFphM0IxbTRKbnhjZkdobVVvWHpnanY0VmRHOGNlaDE2ODRFV2tiYzRYTG02MGFCZ2NmRzJ4R0dhUld5TEFqNkg1cDBFZzNuemFFd2hzaGpTWDlLVHZ5NHdGaDFjUlRraGRLSk1lM0xILXV2VGk4MEtzUW9FWDdHMUlFWGJIdVQ0X2N6Nkl5a0lZVmRrblR2S1d3YjlaeHY3WWtJZE04WE94c2RxOUxJZUQyOGp0THFpSzV4cUJvdXhLdnFPM0F2N2toMnNPbGo4WXljcG4zM19pdEZadVJNZ21DTEtMc2JGUFM5MjJVS2hER1phQ2drbVZ1WWtMLVRaQmRIU0UwYTFKOXFBWDVfaEtrNUNCWW11MFhEZw?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Movies",
-      "published_at": "2026-11-25T04:23:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMizAJBVV95cUxPdkY4Y0k5TTZncVVmcVFqTXBPNkVmRWF0V2J2VGt5Qnk1SmE0Sk9Oc25uTEFFMk5zb1RNYnByODY5VjRNa2p2SFJTVVdCTHpBQ3dhTm5HRWRTa0o5SVVfZmx0c19ZRjZmckxjdUNuT2dYWUpoeV94STZ3Mkg2M0R2cHFnT2ZKOGw4bXZzTk5kamY3",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayfinaltrailerclocks563millionviewsin24hoursbecomessecondmostviewe",
-      "title": "'Avengers: Doomsday' final trailer clocks 563 million views in 24 hours; becomes second most-viewed movie",
-      "summary": "'Avengers: Doomsday' final trailer clocks 563 million views in 24 hours; becomes second most-viewed movie The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQMy05c0llYWVnMnRFa1kzaXVVRkxKWlFnMU1yZ3lxWGl2a3ctU3ZMTGtGX3lYTWV4aEc1ZzBKcUdGbmNydzRfR2s1SDdCXzdtS2gzWEYybmZKLVZnTW9mdXdJTjA1NWtLYWNWTkl4T2dBSDlxbEVoZ2RLZFRvMmZHOWtkS2daNmxCUkY4VkI3QmVHUHozREV3SElvLXBITnFfOEdzNlFadHhrVHE4YnlDUHVlNFpiMWplck54SWRjdkthYU9sdEk5THhWbkdHbnpWeVFGUTdfeFdvNUwyYU9ETFV3UHkxbTZQOHg1SmhNWHdtSTVNQ2J2dGQyRjV2bEVVa3lMRkg2UHp3Q09QVXBqdlgyV1lpN0NCY0FGVDBPcnRkc3laY3dkdjhUXzBlTF9YN1hOR1NFVHdWOU52bmRpWTNB0gHHAkFVX3lxTFBEWXdNOGxpclhmYUFRQnJrWXVXVTl4UE44eFFvYUpaWTRrX3M2ZzlyTzItNFktak9YUHFfWnFKYkhxTlMxSmt4M0NjZE5JZTdZdEttMWR5UTJjeWx3WmFGTnBIU0lab0p6M19oRzVETDlTTEtoQzFxallEWkYybjBzcFhFUEZEMnNKREluQ01nWnJIWmM2bzlQdmNjUnRCYllHeGl0Z0RzdEhxcUx0VWc5R05VbE9aajhHRGR5VFRXY2twd05aSS1KZWxQRkZxMzdEWm14eDhHNWYtcU13QXhxWERSYU1LODlIMjE2Q01zLXo4amNieGYta2x4NjBDZ2hYcFdvOE9JbW1NZzRoaVlMd0hjdVJmcEdZYlJwQ3JBNjhNM3Q3V3hfSmw4dE9lb3NtUEZJNFZTQ2Rfc2RLZGs5Y1FRZTBaVQ?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Trailers",
-      "published_at": "2026-11-25T03:23:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiwgJBVV95cUxQMy05c0llYWVnMnRFa1kzaXVVRkxKWlFnMU1yZ3lxWGl2a3ctU3ZMTGtGX3lYTWV4aEc1ZzBKcUdGbmNydzRfR2s1SDdCXzdtS2gzWEYybmZKLVZnTW9mdXdJTjA1NWtLYWNWTkl4T2dBSDlxbEVoZ2RLZFRvMmZHOWtkS2daNmxCUkY4VkI3QmVH",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "anthonyrussoexplainsthekeydifferencebetweendoctordoomandthanosinavengersdoomsday",
-      "title": "Anthony Russo Explains the Key Difference Between Doctor Doom and Thanos in ‘Avengers: Doomsday’",
-      "summary": "Anthony Russo Explains the Key Difference Between Doctor Doom and Thanos in ‘Avengers: Doomsday’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNC1FQzVVTnRSOGxxZnJWYjAwWXRyQXViYnA5VktmaXhvX1NaUWZFeEpFSkhhNHREYTNPNjFlTDhjRGx2OFdzcVhfc3d0SmZoelNscmt3?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-25T02:42:44+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Thanos",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Thanos",
-        "Doom"
-      ],
-      "external_id": "CBMiVkFVX3lxTE9RNC1FQzVVTnRSOGxxZnJWYjAwWXRyQXViYnA5VktmaXhvX1NaUWZFeEpFSkhhNHREYTNPNjFlTDhjRGx2OFdzcVhfc3d0SmZoelNscmt3",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
