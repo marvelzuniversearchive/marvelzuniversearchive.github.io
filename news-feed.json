@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:04:10.528865+00:00",
+  "generated_at": "2026-11-30T00:06:31.755769+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,35 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "spidermanbrandnewdayrereleaseconfirmedtofeaturenewavengersdoomsdayscene",
+      "title": "Spider-Man: Brand New Day Re-Release Confirmed To Feature New Avengers: Doomsday Scene",
+      "summary": "Spider-Man: Brand New Day Re-Release Confirmed To Feature New Avengers: Doomsday Scene IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FQkVkVHhESkF2aVQ0YWNjTVR1UWxzdWs0VUM2YlZ2dkFXX281NmxXRzBjNHg5anRndDA1ZjF4X3hjX3JZODFDOUtVVk1RYXlBR3BFU0IxOF9vREJKekJld093?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-11-29T17:01:28+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE9FQkVkVHhESkF2aVQ0YWNjTVR1UWxzdWs0VUM2YlZ2dkFXX281NmxXRzBjNHg5anRndDA1ZjF4X3hjX3JZODFDOUtVVk1RYXlBR3BFU0IxOF9vREJKekJld093",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "marvelsbestphase4moviefinallygetspromisingsequelupdate5yearslater",
       "title": "Marvel's Best Phase 4 Movie Finally Gets Promising Sequel Update 5 Years Later",
@@ -174,6 +203,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "listofmarvelmoviesandtvshowsinorderofmypersonalpreference",
+      "title": "List of Marvel Movies and TV Shows, in Order of My Personal Preference",
+      "summary": "List of Marvel Movies and TV Shows, in Order of My Personal Preference IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuQ2RrUXBnbEQzREJ6Qy1rZ19BRDhpMEpWZmJmQ1dsTTdkWmR4ak04YkNveE90dTBZWkE0T19RTVlmUFpoekVRS1pfaVA0M0JXR0RzNlNyYVQzOEI1cjl3d252Rjlndw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-11-29T06:54:14+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTFBuQ2RrUXBnbEQzREJ6Qy1rZ19BRDhpMEpWZmJmQ1dsTTdkWmR4ak04YkNveE90dTBZWkE0T19RTVlmUFpoekVRS1pfaVA0M0JXR0RzNlNyYVQzOEI1cjl3d252Rjlndw",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "charliecoxaddressespotentialdaredevilrecastingmcuexit",
       "title": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit",
       "summary": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit IMDb",
@@ -263,11 +313,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9McUVwRmJnMURUVmpQem1GUlZNUm42eThtX2ExRnM5X0NreWVJMVBEX2gxeTN3dTNKcFNTZXhRM2hoVHRkVTdhZmd4T3Vhay13Rm9yNXFkMkxRbWtCcWhleGFkTlM4MXc?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tcWdLRGR3TnFRc3VRMDJ2U09Gb1R1WlhqakZDdmQwZzVOWHREU3NROGlwRENIbTlFcm5DR2NsVzJxWnlmbldkRDNCNFBuNHV5QlJRRFBmaVVaLWJyQ2t2YQ?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-11-29T00:08:36+00:00",
+      "published_at": "2026-11-29T01:10:44+00:00",
       "status": "reported",
       "tags": [
         "Captain America",
@@ -279,7 +329,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiZ0FVX3lxTE9McUVwRmJnMURUVmpQem1GUlZNUm42eThtX2ExRnM5X0NreWVJMVBEX2gxeTN3dTNKcFNTZXhRM2hoVHRkVTdhZmd4T3Vhay13Rm9yNXFkMkxRbWtCcWhleGFkTlM4MXc",
+      "external_id": "CBMiYEFVX3lxTE8tcWdLRGR3TnFRc3VRMDJ2U09Gb1R1WlhqakZDdmQwZzVOWHREU3NROGlwRENIbTlFcm5DR2NsVzJxWnlmbldkRDNCNFBuNHV5QlJRRFBmaVVaLWJyQ2t2YQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -359,6 +409,31 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTFAtZG5hTjZodE04clhsSUwyeVlaX1cza1NndG1JNExnN2hnSkkxTW9JZ0VIeklKODJsWThhVngzVXJYYjBQREMwY3NuLTYzVHVHYXQ3U1cyWGtOMTBEdHhEczIyZmxjeUk",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "daredevilbornagainstarcastinexcitingnewthrillerseriesafterseason3endingconfirmat",
+      "title": "Daredevil: Born Again Star Cast In Exciting New Thriller Series After Season 3 Ending Confirmation",
+      "summary": "Daredevil: Born Again Star Cast In Exciting New Thriller Series After Season 3 Ending Confirmation IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ScmFwVzJqMkNOZWxMeFJtZWNkQTN6Tzc0bGxIdTlTcUxaSllVRXp3MmdQOWplMW4xa3VucGE2STlnS2pHdGZLV3g3T3ZBeElkQXhiV0VlX252bDhMYnJvVVF2T1I4ZVM4?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-11-28T20:48:53+00:00",
+      "status": "reported",
+      "tags": [
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Daredevil"
+      ],
+      "external_id": "CBMiaEFVX3lxTE5ScmFwVzJqMkNOZWxMeFJtZWNkQTN6Tzc0bGxIdTlTcUxaSllVRXp3MmdQOWplMW4xa3VucGE2STlnS2pHdGZLV3g3T3ZBeElkQXhiV0VlX252bDhMYnJvVVF2T1I4ZVM4",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -524,7 +599,7 @@
       ],
       "external_id": "CBMiYEFVX3lxTE5yM2lWVm5wNXR5VlNDYlFHeXI3U2NObEladjBUeW5WTVliYmFOQnFmbEo0LTJYNzNHUWt2d2x2c2NNYWdMRnhMMlNOSGptTUNsQ1ZqRGsyM3RBUTVFaGgxaQ",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "newavengersdoomsdaytrailerconfirmsmarvelstillhasntlearnedits5yearlesson",
@@ -694,6 +769,56 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "911nashvillesshowrunnerproducedanoverlookedmarvelseriesaboutthexmen",
+      "title": "9-1-1: Nashville's Showrunner Produced An Overlooked Marvel Series About The X-Men",
+      "summary": "9-1-1: Nashville's Showrunner Produced An Overlooked Marvel Series About The X-Men IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bzZDWXhFNGlhMkw2WFF4MkJYaDJBRjZNSTRPQ3AyT0R2dnZmdHBfZjNfWXpuc2JaU0stN3p3MTBwNjlnbXQ2U0c1Z0NKaU83MUtQSzdpZkc2aHFHdjZwMU02ZnRpUXV1?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "TV",
+      "published_at": "2026-11-28T14:21:46+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiaEFVX3lxTE16bzZDWXhFNGlhMkw2WFF4MkJYaDJBRjZNSTRPQ3AyT0R2dnZmdHBfZjNfWXpuc2JaU0stN3p3MTBwNjlnbXQ2U0c1Z0NKaU83MUtQSzdpZkc2aHFHdjZwMU02ZnRpUXV1",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "daredevilconfirmedfor2027returninsecretwarsmarvellegendsseries",
+      "title": "Daredevil Confirmed for 2027 Return in Secret Wars Marvel Legends Series",
+      "summary": "Daredevil Confirmed for 2027 Return in Secret Wars Marvel Legends Series IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3WDB0cFZXUzdrMERucFRDOHZVb1Vpak40Sjd3SmVXVDlPS1dWQlFXekdiWGpsV0MtYTUzYjJCMHNRa3VhR0VzSVJQTTd6d2xFa09tT0tWZGdVQVJkVTlIWEZSNDhqUlFU?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "TV",
+      "published_at": "2026-11-28T14:15:18+00:00",
+      "status": "reported",
+      "tags": [
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Daredevil"
+      ],
+      "external_id": "CBMiaEFVX3lxTFB3WDB0cFZXUzdrMERucFRDOHZVb1Vpak40Sjd3SmVXVDlPS1dWQlFXekdiWGpsV0MtYTUzYjJCMHNRa3VhR0VzSVJQTTd6d2xFa09tT0tWZGdVQVJkVTlIWEZSNDhqUlFU",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "avengersdoomsdaydirectorsconfirmkeyscarletwitchstoryfrommarvelcomics",
       "title": "Avengers: Doomsday Directors Confirm Key Scarlet Witch Story From Marvel Comics",
       "summary": "Avengers: Doomsday Directors Confirm Key Scarlet Witch Story From Marvel Comics IMDb",
@@ -743,6 +868,30 @@
         "Doom"
       ],
       "external_id": "CBMi1gJBVV95cUxQMldTNUxtaWhWRTd4amRUcEJRbVBVSnlkNWh6ZHlZYnR2MFBaNlJkalJ3bnNqU19EY21vZkJRczl3RVp4dUlBaDZ4X3JMdEhRWC0wRGRSTFRVN09RYm9zSkM2LWhnTUhsN2RfcFA1TlFUZmhQaXpGMlRVUG0zWHpKQUN5R2hWSXhrM04yMzRXWHps",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "chrishemsworthcallsmakingavengersdoomsdaywithdaughtermostexcitingpartexclusive",
+      "title": "Chris Hemsworth calls making ‘Avengers: Doomsday’ with daughter ‘most exciting part’ (exclusive)",
+      "summary": "Chris Hemsworth calls making ‘Avengers: Doomsday’ with daughter ‘most exciting part’ (exclusive) Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdElheUdOMmx0NmZmMk01RzFNaUwwNk9aWkcybEZXSTVlTmxZV2lKZHhGV1I3TjE2eDJ1WVdWRjRHeEgxWTJWUDlodWt6UURqVk56R01xNWUzTFFPQklpNHZVUTBCa3RzY1BKcHNnV1BpZGVZVlZXdXRoNjJWRE8ydkIwSjl0dDZQdEtLbDlnQ2I3eUQ3UmlJLTI0bXU0U3Y2V09sZ181UDRqMEtoS3c?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-11-28T13:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMirgFBVV95cUxQdElheUdOMmx0NmZmMk01RzFNaUwwNk9aWkcybEZXSTVlTmxZV2lKZHhGV1I3TjE2eDJ1WVdWRjRHeEgxWTJWUDlodWt6UURqVk56R01xNWUzTFFPQklpNHZVUTBCa3RzY1BKcHNnV1BpZGVZVlZXdXRoNjJWRE8ydkIwSjl0dDZQdEtLbDlnQ2I3",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -885,6 +1034,33 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE9Cc3FnWU5CUlAyNk5hc0N6Q1FVYnZZWjJXdnFhc2ZSQW5tN2hubGdTSW1fR0piNzkxeldWY1R6V0ZBbV9wMGFIMUJNVklSeE1mU3VIaTMzN1B1WnVWTlJnNWRsZXlyZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "with3weekstogoavengersdoomsdaybreaksnewrecordfollowingtrailerdebut",
+      "title": "With 3 Weeks to Go, Avengers: Doomsday Breaks New Record Following Trailer Debut",
+      "summary": "With 3 Weeks to Go, Avengers: Doomsday Breaks New Record Following Trailer Debut IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mQldjQmFpQmVJZTdMeklBaVBlVm1EbGlBV2R0U1ZVdFdxMElCV25XaXdBQzAwUjFCTTJOVjNqSGNTelVsNy1KNzFKQTVvVE5qUTFPZjVkZDYzYl9Nc3hxeFFn?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Trailers",
+      "published_at": "2026-11-28T00:30:10+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE1mQldjQmFpQmVJZTdMeklBaVBlVm1EbGlBV2R0U1ZVdFdxMElCV25XaXdBQzAwUjFCTTJOVjNqSGNTelVsNy1KNzFKQTVvVE5qUTFPZjVkZDYzYl9Nc3hxeFFn",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2046,6 +2222,35 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "paulbettanykeepsdodgingthequestionofvisioninavengersdoomsday",
+      "title": "Paul Bettany Keeps Dodging the Question of Vision in ‘Avengers: Doomsday’",
+      "summary": "Paul Bettany Keeps Dodging the Question of Vision in ‘Avengers: Doomsday’ IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tY2ZFaWZoZzltWkk0T0Q1NTVIYlp1c2xCOU1mVV80ZlNzTUNGcnJkb1ZXTXRpUFZtWnA5Tm5WU2pCOHplZTJPV2kyTmpaZw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-11-27T08:14:14+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Vision",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Vision",
+        "Doom"
+      ],
+      "external_id": "CBMiTkFVX3lxTE4tY2ZFaWZoZzltWkk0T0Q1NTVIYlp1c2xCOU1mVV80ZlNzTUNGcnJkb1ZXTXRpUFZtWnA5Tm5WU2pCOHplZTJPV2kyTmpaZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "chrisevansrevealsmarvelssecretnomadpitchforsteverogersafteravengersendgame",
       "title": "Chris Evans Reveals Marvel’s Secret Nomad Pitch for Steve Rogers After ‘Avengers: Endgame’",
       "summary": "Chris Evans Reveals Marvel’s Secret Nomad Pitch for Steve Rogers After ‘Avengers: Endgame’ IMDb",
@@ -2758,35 +2963,6 @@
         "Doom"
       ],
       "external_id": "CBMiwAJBVV95cUxNUTRBMGZsOUtqWmp5dU83bnhlV2Z2cDBRcWM3MzVFSUpnaFFSM2pkNFZqMnRrUUdNY1laV3E3LVV0TjNFSzU2VnAyNEVWcTV0UUtoNFJEUkhxT0ZyTlVhQVI3THVHQTRBcmFtZFBNcU9Sdm4yeFZaRVRqa19YOHJPdVBYZ3VMZmFOa3FDbVZuQ3ps",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "spidermanbrandnewdayrereleaseconfirmedtofeaturenewavengersdoomsdayscene",
-      "title": "Spider-Man: Brand New Day Re-Release Confirmed To Feature New Avengers: Doomsday Scene",
-      "summary": "Spider-Man: Brand New Day Re-Release Confirmed To Feature New Avengers: Doomsday Scene IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0eWFMMGRUY0RId1RCN1Iyamh1ellycnNUSkFfVkszMGxuV1d3R2hIckd3RmRwRTJiZWZZTlJPelZ1MDlkWlA4NHZIeUVWUE1lTXZEYTlYTDVPdFU2eVJxeE1R?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-26T15:29:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTFA0eWFMMGRUY0RId1RCN1Iyamh1ellycnNUSkFfVkszMGxuV1d3R2hIckd3RmRwRTJiZWZZTlJPelZ1MDlkWlA4NHZIeUVWUE1lTXZEYTlYTDVPdFU2eVJxeE1R",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3658,177 +3834,6 @@
         "Doom"
       ],
       "external_id": "CBMiiAFBVV95cUxOWlBGVDdEX3A5SmM0OGJPX2VWVDJLNXRrY2RDOEpUS21feVBiQ0dHTDJjOGcycUpLYjF2SFoydzlrTDVGLXJTNk1YTVpkMFFvcWpDZWxkREpNQ05ybHdXMlhKR0Z1eVdueFFONVlMUFZ4d3JSeFZESnlydmhsUlpfYXBSOTAtdy1j",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "marvelbossreactstoconnorstorrieghostriderreportsexclusive",
-      "title": "Marvel boss reacts to Connor Storrie ‘Ghost Rider’ reports (exclusive)",
-      "summary": "Marvel boss reacts to Connor Storrie ‘Ghost Rider’ reports (exclusive) Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXNETzlvQVUwV09LQXVnM2J5aVJzS3B6S0pscU5FWEJTOVlKVW1jOE9mOVBuNEtxWlU3cDEtM1gtaFU2Q2d1TVZBWkJjcnAxT3ZwaUJQTzhrUDBoYTlhV0ZQa04za0tBN0RmMXlUcURob1ZEM3JMYTJ0N0k4aHhLRHhfSUJlY21UWWh2YzZqNA?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-11-25T14:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Ghost Rider"
-      ],
-      "related_characters": [
-        "Ghost Rider"
-      ],
-      "external_id": "CBMijwFBVV95cUxOYXNETzlvQVUwV09LQXVnM2J5aVJzS3B6S0pscU5FWEJTOVlKVW1jOE9mOVBuNEtxWlU3cDEtM1gtaFU2Q2d1TVZBWkJjcnAxT3ZwaUJQTzhrUDBoYTlhV0ZQa04za0tBN0RmMXlUcURob1ZEM3JMYTJ0N0k4aHhLRHhfSUJlY21UWWh2YzZqNA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "bladerunner2099reviewprimevideoseries",
-      "title": "Blade Runner 2099 – Review | Prime Video Series",
-      "summary": "Blade Runner 2099 – Review | Prime Video Series IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IT3V4SG9ueklMOFAtQW9uWmFiajUwSDFuemQ2bEtCR2xKV01QRnYwV0RGdlJMWTB0Z01yNmxQUkR4c3JYMC1McnAta2Q1WXllRzd3YWwzS3pfT1VGTVdzMkVyREdvdFE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-11-25T13:35:02+00:00",
-      "status": "reported",
-      "tags": [
-        "Blade"
-      ],
-      "related_characters": [
-        "Blade"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE5IT3V4SG9ueklMOFAtQW9uWmFiajUwSDFuemQ2bEtCR2xKV01QRnYwV0RGdlJMWTB0Z01yNmxQUkR4c3JYMC1McnAta2Q1WXllRzd3YWwzS3pfT1VGTVdzMkVyREdvdFE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "blade",
-      "title": "Blade",
-      "summary": "Blade Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVV9CbUYtN3J6N2EwQVUzUFh4d3B0ZWNMd2drRVdDbzE1QVdsX3EyUm1nMEREdmFfcm0ycVNSRE94d2VweHBxQUJSVnloZmJScFZCYmEzX0RlUQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-11-25T12:47:34+00:00",
-      "status": "reported",
-      "tags": [
-        "Blade"
-      ],
-      "related_characters": [
-        "Blade"
-      ],
-      "external_id": "CBMiWkFVX3lxTE5KVV9CbUYtN3J6N2EwQVUzUFh4d3B0ZWNMd2drRVdDbzE1QVdsX3EyUm1nMEREdmFfcm0ycVNSRE94d2VweHBxQUJSVnloZmJScFZCYmEzX0RlUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayofficialtamiltrailer",
-      "title": "Avengers: Doomsday - Official Tamil Trailer",
-      "summary": "Avengers: Doomsday - Official Tamil Trailer The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdm5iTTh1NG5yQmgzN0dRNS00eE1CYU9hYVF3bFN1YXlqRmd2S3N5Z1ZuUWYybTFaclBkYktSNzZGQ2tiRmdiZUh2dlZmblNFYkUxOG9IZF9VcjZOTUh5eXBybUExbzhkZVJtWF8xR1ZkbGthelhfVEFHSW9fckVEU0F0THdhZ040ek16SWdxQ192ZXc5WXAxLVo1UGhTT1dhNG4tQUV0NmRXbGdZTnlab055VGhPVVBMU014QUNQTkdJSFBMVXhralRpV1Y5ZWg1OGfSAdcBQVVfeXFMUG1FWTQ4UEtWOGlFQ1lLZmo0d3NER182RTJaR0dMRjhVSWZXSnhZU19jNldabmh4N1dmSlNTZEl3LU9jbnlBZmRDcmFOTC14N3U3RjBBdXZfN3g0emNlREtndTEtM2g5cmpFUFZ5VHNoNjNkVW5sXzlRTjdrSUVkajJBbU5WbURRSXdKR0FpenQyZXNjcTRNOUoyQlFCQ2NaNGF2Mmw3SGJDRFdPVzdmV0hVa2VSaEItRE5sY0tCNFp0Smdld3hOR1BtSFZ3XzdyQWNuV2IycDA?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Trailers",
-      "published_at": "2026-11-25T10:17:03+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi0gFBVV95cUxOdm5iTTh1NG5yQmgzN0dRNS00eE1CYU9hYVF3bFN1YXlqRmd2S3N5Z1ZuUWYybTFaclBkYktSNzZGQ2tiRmdiZUh2dlZmblNFYkUxOG9IZF9VcjZOTUh5eXBybUExbzhkZVJtWF8xR1ZkbGthelhfVEFHSW9fckVEU0F0THdhZ040ek16SWdxQ192",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdayofficialtrailer",
-      "title": "Avengers: Doomsday - Official Trailer",
-      "summary": "Avengers: Doomsday - Official Trailer The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTN0b1lpUGZqMWV2cDljUW1HTEJjdTFGcTNsTnM1bzVoRjVGOGNyMjljN2s5anVsTEVCSHhhNGxwYWp6cl92SGw0WVJJRzZpTERWS0ZSMnotWk54MnNKSDA4WEl1c1d5VUFhLUlMR0tDbnVPV1d3STZUS25SbVN6dURUYjNIM3dfLWVxd0dlMHlTM1M1VVozMjY0VHRqanlvRlZQNzhWcktRbE1lbGJZQ1dFTXQ1c2Z1bWo5Rm12dGjSAcYBQVVfeXFMTlFHM2p2d0xZYXVSWTg2ZkF0c1lkY0dLRHZURGdOU0szOUhhbDA4b3dpVjBxc0ZYZzF6a2E3OElMSmFUMWJad2xYLXIzb0RzTWhCLTFXWk8wbk1Yd2pwSklVWEV0RTdybS00NWNQek5LQmRDdWhUN1pPeTVYZVB2WTJ1V0NwbjMxNnhzMXFOQURhNVhEU0pUREZSdDM0RmlKdW9RY2JxSmlUUExFTmRKOWRORXRZRDZwQ2thMnZIbGZ5Z3ZWdlR3?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Trailers",
-      "published_at": "2026-11-25T10:14:16+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiwAFBVV95cUxQaTN0b1lpUGZqMWV2cDljUW1HTEJjdTFGcTNsTnM1bzVoRjVGOGNyMjljN2s5anVsTEVCSHhhNGxwYWp6cl92SGw0WVJJRzZpTERWS0ZSMnotWk54MnNKSDA4WEl1c1d5VUFhLUlMR0tDbnVPV1d3STZUS25SbVN6dURUYjNIM3dfLWVxd0dlMHlT",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "boxofficeavengersdoomsdayalreadybecomes6thhighestgrossinghollywoodfilmof2026inin",
-      "title": "Box Office: Avengers Doomsday Already Becomes 6th Highest-Grossing Hollywood Film Of 2026 In India With 45 Crore Pre-Sales For Opening Weekend!",
-      "summary": "Box Office: Avengers Doomsday Already Becomes 6th Highest-Grossing Hollywood Film Of 2026 In India With 45 Crore Pre-Sales For Opening Weekend! IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpVmVkUmhjOHVJNWs4NV9SV1FOS1BMenhVNkRXYWs5UjlNWnc2UkcyV1JHaGphM0hQaTBfMG5lUjNBdTBYQ0RIWUJrb0Y3RnBNZDV3Y0NGb0JzZ21ZcnRkdndn?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Movies",
-      "published_at": "2026-11-25T09:39:11+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTFBpVmVkUmhjOHVJNWs4NV9SV1FOS1BMenhVNkRXYWs5UjlNWnc2UkcyV1JHaGphM0hQaTBfMG5lUjNBdTBYQ0RIWUJrb0Y3RnBNZDV3Y0NGb0JzZ21ZcnRkdndn",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "shopmarvelmusthavesprepareforavengersdoomsdaywithofficialdoctordoomtoysandmerch",
-      "title": "Shop Marvel Must Haves: Prepare for ‘Avengers: Doomsday’ with Official Doctor Doom Toys and Merch",
-      "summary": "Shop Marvel Must Haves: Prepare for ‘Avengers: Doomsday’ with Official Doctor Doom Toys and Merch Marvel.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN21jZ3U1NlpMUTliWWFrdnp3VWRmZEhIOWxkNVZLVV9xS3JSRmxIRlljSmpzTlBObFo2bEpnemNVVlY3LU1za1RtMzlwQS1iS2h6RUg2M0hnNFYyQ1hDXy1PVENyaVBpQ195TFNQQ3BlQXVpNTBhVmNPTEZLamxmT3Q2WUFvb29KSlNrLTBnb2x4MUg4NXRFbmlQaS1oS1ZhYkRxblhxQjNMTFdkaWc?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Marvel",
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "status": "official",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMirgFBVV95cUxQN21jZ3U1NlpMUTliWWFrdnp3VWRmZEhIOWxkNVZLVV9xS3JSRmxIRlljSmpzTlBObFo2bEpnemNVVlY3LU1za1RtMzlwQS1iS2h6RUg2M0hnNFYyQ1hDXy1PVENyaVBpQ195TFNQQ3BlQXVpNTBhVmNPTEZLamxmT3Q2WUFvb29KSlNrLTBnb2x4",
       "synopsis": "",
       "synopsis_status": "pending"
     }
