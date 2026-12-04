@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:54:58.933320+00:00",
+  "generated_at": "2026-12-04T22:56:28.588191+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,78 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "watchthespidermanbeyondthespiderverseteasertrailer",
+      "title": "Watch the ‘Spider-Man: Beyond the Spider-Verse’ Teaser Trailer",
+      "summary": "Watch the ‘Spider-Man: Beyond the Spider-Verse’ Teaser Trailer Marvel.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM09CcGNhV01qLXZ0RDRRT0RLR05lbWZHUDRHMXZoN1MyVjZFbzB0Zm1SQkpaTDNPYWlORGlzTWpXa1ZxdW4tSnBLWTVuZy14QXRZODhhdU11SWt3NWgyWTM0MC04WWpjRWpHcmNPMVZqdC10NGV5TTJnT01KNlYyQXpXQjlEdnFpemRWOUFObFdFa2R2cVRxX29vVQ?oc=5",
+      "source": "Marvel",
+      "source_id": "marvel",
+      "category": "Trailers",
+      "published_at": "2026-12-04T21:19:12+00:00",
+      "status": "official",
+      "tags": [
+        "Spider-Man"
+      ],
+      "related_characters": [
+        "Spider-Man"
+      ],
+      "external_id": "CBMimwFBVV95cUxQM09CcGNhV01qLXZ0RDRRT0RLR05lbWZHUDRHMXZoN1MyVjZFbzB0Zm1SQkpaTDNPYWlORGlzTWpXa1ZxdW4tSnBLWTVuZy14QXRZODhhdU11SWt3NWgyWTM0MC04WWpjRWpHcmNPMVZqdC10NGV5TTJnT01KNlYyQXpXQjlEdnFpemRWOUFObFdF",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "spidermanbrandnewdayaddsnewscenesaheadofdoomsdaydoctordoomcapturesspoilerandanxm",
+      "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+      "summary": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTUyNGJJcHdhRUl4aGZ1MEU5NXNRdWVGdEd0WHVyRzJPOUNDY1h0VFR0T3JQUkpjREpDajdpakx3ckFvczdQMURiTVBRVXhpN0lvbGdicjdVTG1SMFVIY2tpUGI0LVI2OGdkWnV2ZUhhYm04T2JKbE9qY0xORHJRVWtjNV9tcGdENjdpSkFNc3dLckV5TU9OaThna0Z4QQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-04T19:04:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man",
+        "X-Men",
+        "Doom"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "X-Men",
+        "Doom"
+      ],
+      "external_id": "CBMingFBVV95cUxNVTUyNGJJcHdhRUl4aGZ1MEU5NXNRdWVGdEd0WHVyRzJPOUNDY1h0VFR0T3JQUkpjREpDajdpakx3ckFvczdQMURiTVBRVXhpN0lvbGdicjdVTG1SMFVIY2tpUGI0LVI2OGdkWnV2ZUhhYm04T2JKbE9qY0xORHJRVWtjNV9tcGdENjdpSkFNc3dL",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "chrishemsworthchargedbycrazedfanonavengersdoomsdayredcarpetwhoawhoa",
+      "title": "Chris Hemsworth Charged by Crazed Fan on ‘Avengers: Doomsday’ Red Carpet: “Whoa, Whoa!”",
+      "summary": "Chris Hemsworth Charged by Crazed Fan on ‘Avengers: Doomsday’ Red Carpet: “Whoa, Whoa!” The Hollywood Reporter",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUFKQTNFZFg4OWp6eWtNc1hjTlk5Q2JDaW50eUpJVk5rbTdjWGVpQ1NpWWVTQTVyOGVpVjhGNkwzZ0xENnd4ck5TbDQwdnJFWjQwcXRSRm5Gd3R0VkkxT3V5ZmtHU0IwVmpEbmtHck9UbUx2MDZZUldyZlVlbFBmQlNtbF9ZY0swNVRFNG45cmRVYVJPY1kybzczRG9hVFlDMlcwdVRwSk1DSjlFY3g0ZkF2TnpGQQ?oc=5",
+      "source": "The Hollywood Reporter",
+      "source_id": "the_hollywood_reporter",
+      "category": "Marvel",
+      "published_at": "2026-12-04T17:29:22+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMitgFBVV95cUxORUFKQTNFZFg4OWp6eWtNc1hjTlk5Q2JDaW50eUpJVk5rbTdjWGVpQ1NpWWVTQTVyOGVpVjhGNkwzZ0xENnd4ck5TbDQwdnJFWjQwcXRSRm5Gd3R0VkkxT3V5ZmtHU0IwVmpEbmtHck9UbUx2MDZZUldyZlVlbFBmQlNtbF9ZY0swNVRFNG45cmRV",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengersdoomsdayunveilexclusivefootagedoomtrapsthorondestroyedlandwatch",
       "title": "Avengers Doomsday unveil exclusive footage: Doom traps Thor on destroyed land, Watch",
       "summary": "Avengers Doomsday unveil exclusive footage: Doom traps Thor on destroyed land, Watch The Indian Express",
@@ -48,6 +120,30 @@
         "Doom"
       ],
       "external_id": "CBMi5AFBVV95cUxNYVBHU3JyMWZUaDk2eTl6UklaelFsM3ZuOW9UdlJEN1dKcV9OYW9XOGFpRzNjclZUQ0ZUR2tWc0JuMFdZdEkzcU5lZ3JZSmQ5TGZ0dE43VHQ1bzFpUVlBN1phRkF5TkRaQ0FLbWNKbDlDOHh4aHpiOVJZSHRPV1FvaXFrcXJnU1UtOWRhVGI4UkFm",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "denisvilleneuvesaysheconsideredmovingdune3releasetoavoidavengersdoomsdayclash",
+      "title": "Denis Villeneuve says he considered moving ‘Dune 3’ release to avoid ‘Avengers: Doomsday’ clash",
+      "summary": "Denis Villeneuve says he considered moving ‘Dune 3’ release to avoid ‘Avengers: Doomsday’ clash Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTjVfUzA1NnF2VjJNamc4V0d1MnJxNmxCWHc1a09aek4zZzk2Y09hR2tQLU5vQTAxeGt3RHdfWEh4cTVza1Y4XzJUTjZ6U0kzck14S1BaRVFWUGRwNzNHZGNiWjlWRWdROEprM1E5OS0yMFA5QkZUYVVBcEwzeUdXeTVERzQ0aGx1aFFKUjA3OEJFM3kyWEFHSHVTMG1yTTVPdUxpNC1Fb1kycUpzQVE?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMirgFBVV95cUxNTjVfUzA1NnF2VjJNamc4V0d1MnJxNmxCWHc1a09aek4zZzk2Y09hR2tQLU5vQTAxeGt3RHdfWEh4cTVza1Y4XzJUTjZ6U0kzck14S1BaRVFWUGRwNzNHZGNiWjlWRWdROEprM1E5OS0yMFA5QkZUYVVBcEwzeUdXeTVERzQ0aGx1aFFKUjA3OEJF",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -309,7 +405,7 @@
       ],
       "external_id": "CBMijwFBVV95cUxOc241UXJITDF0QVRMOUJ2VzZmWGJCZ2ZwZEpocGN2TTJiM2xQN1lJaHRiT3RsZWIxSWZ3WUhwZHhHeTJvXzYtZ0xPZ2ZfaXo5aG1iaU4xZUtMQ1YxQzFDZ0JmZ0NCR3dDcVpuRHd1RHJHNGtjMjlzQlM5ODFpTmx3aUxlXzEzVFhOeWNPczRhSQ",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "xmenstarrebeccaromijnsaysmystiquegetsamorecomicbookaccuratelookinavengersdoomsda",
@@ -408,7 +504,7 @@
       ],
       "external_id": "CBMiX0FVX3lxTE9TakVZWTVGUzFqMzI5MkxESG5XR29zeU9KQWl6a1BfRjROcG03WjNlMnJPc0ZxTXMwczhnTkZPQklfUmkxQzJBS2ZNTWJpX05TZHQ3SUUybndSODhwZUdB",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayinchina",
@@ -540,7 +636,7 @@
       ],
       "external_id": "CBMivwFBVV95cUxNMUZMZGhvbGYxeHBKWUMzZTNTVXJYeFlUVWUxSFNZLVFkeWIyalVFaUZjVGZ3UW93MncwT3EtMzlORG9leTVVeTI2Mksxck1KM0VQbE96bDJaUlhrcnk5aFIxQ0hneXJHVHNrQ3hrRVhRY2stS2h0ZTVNV0NrcmFicFhoNXlkeUFSenc2b2NycmVr",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayrobertdowneyjrtakesoverccxpstageasdoctordoomdebutsnewfootagefeat",
@@ -588,7 +684,7 @@
       ],
       "external_id": "CBMigAFBVV95cUxPanFwdFBBdjFTdG10amlwTklTMENGQWNuYUFjRjE5REJQbVRiQUdiSXRtY0c1bzlSbzJzWmxmUzJEUWYwMlRESFRTWXh3NkxBNUUzU25TVGo3ZlZpemZRX2ZRcmRKMnJ6aGllTlFuY0RyYjI1aHVzbHNoSDFDbndueg",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayrobertdowneyjrandcastampupthecrowdwithnewfootageatbrazilevent",
@@ -834,7 +930,7 @@
       ],
       "external_id": "CBMikAFBVV95cUxQT2xoR0lWYkxoeVoteDlHbWo5a0xoQzB4Q2NEdjBPYkl1QVFISUJpSXg2aGROczZCMzRCSThQcHNhWkFkWTBENGRod0UwRDhZZ0Q1d0VDWEtwNmVfYnhvVnFwOFlFYy1icjA1LWVjMC1tWEEwbW1hZWJEWGpTUFZMNVd3SnEwNWNkU081TWM3SVo",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "jumanjiopenworldtokeepholidaymoviegoingfestivewith45mopeningasavengersdoomsdayso",
@@ -928,6 +1024,30 @@
         "Iron Man"
       ],
       "external_id": "CBMijAFBVV95cUxQczc5cUIwTk9YZUhXa2RNLWs0bmZ2dzN3ZTZhOVgwd3RKcTQzUUxiY043akZ6NWluWkFBazJKa3FRb0JOdnN3SjcxVHdDSzVNamc5SE5xUUVFZmVNY09XV0VoUk83RVVGRXVVeXlmWE5wckhXQ2dWREFaS3k3ZTFrRGhkdlBCUWtGUUJKVQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "upcomingmarvelgamesfromthenewironmangametomarvelsblade",
+      "title": "Upcoming Marvel games, from the new Iron Man game to Marvel's Blade",
+      "summary": "Upcoming Marvel games, from the new Iron Man game to Marvel's Blade GamesRadar+",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JXzQ2cGh6SmE2ak9aYVZTLXZJbThuU0JWNEpoV0hvUmFZemc4V3NvOF9BRGJ6VmdPd2x2M0llMUNDTHZ4ZjNURldISkxkcnZmZTdFWFZBTmEtbHp5Umc?oc=5",
+      "source": "GamesRadar+",
+      "source_id": "gamesradar",
+      "category": "Games",
+      "published_at": "2026-12-03T16:57:36+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man",
+        "Blade"
+      ],
+      "related_characters": [
+        "Iron Man",
+        "Blade"
+      ],
+      "external_id": "CBMiXkFVX3lxTE5JXzQ2cGh6SmE2ak9aYVZTLXZJbThuU0JWNEpoV0hvUmFZemc4V3NvOF9BRGJ6VmdPd2x2M0llMUNDTHZ4ZjNURldISkxkcnZmZTdFWFZBTmEtbHp5Umc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2193,33 +2313,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaystartswiththehigheststakesyoucouldpossiblyimagineinfirstsceneand",
-      "title": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
-      "summary": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01QU14MTBMQl9sWkMzNXdIUjQxSlN2V3dRVno0N3kwM2ZnbTA0SnB2MHBISHJweXR1ZnVFRkhqaVcwTTU1elV4SlU2cEdMWDNSMGhOS2swQ09PdXVWcGNTb0JsQmUxSkptS3c?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-01T03:03:40+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiakFVX3lxTE01QU14MTBMQl9sWkMzNXdIUjQxSlN2V3dRVno0N3kwM2ZnbTA0SnB2MHBISHJweXR1ZnVFRkhqaVcwTTU1elV4SlU2cEdMWDNSMGhOS2swQ09PdXVWcGNTb0JsQmUxSkptS3c",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "russobrothersrevealavengersdoomsdaywillopenwithhigheststakesyoucouldpossiblyimag",
       "title": "Russo Brothers reveal ‘Avengers: Doomsday’ will open with ‘highest stakes you could possibly imagine’",
       "summary": "Russo Brothers reveal ‘Avengers: Doomsday’ will open with ‘highest stakes you could possibly imagine’ The Times of India",
@@ -2242,6 +2335,30 @@
       "external_id": "CBMioAJBVV95cUxNLTJ2a2xMYy0tazRDODJEV3ZTZkg2UmFZX1FvUWZoLXhxWGwyQjE0NzNUd0VDcTFJdkhncFZSTkNsNnZ3czV4dEh5Zm9RNEh4Z3FTb0k3MkpwZGNFb3JiekhoZENHOVowQnVYMWhBRFRBS3ZDNllFTy0wQ3p5MzNidnBWaXNicVNQcnFDMm1zLVp5",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaystartswiththehigheststakesyoucouldpossiblyimagineinfirstsceneand",
+      "title": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
+      "summary": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR01WQVZzckJkZF9SUTJjVXM4bmhJbTdLUWhaMWFqeEdXa0JEalRHWjdJWDJJNnYtOFp6LVR1T2YxWlhHclVIdWJ2R1VhQ1I1OUJ4X3VJY3NxMDlVSkM0RGJENmdFX2VqdnNkTUFHZ2dWV09lY25NSVVRdXI1SjY0LXEzUEJJUFNBTGJYbUd4dkJILVBxUGI1MTJMZkluWVc5UDI4QktOVQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-01T02:17:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMipwFBVV95cUxOR01WQVZzckJkZF9SUTJjVXM4bmhJbTdLUWhaMWFqeEdXa0JEalRHWjdJWDJJNnYtOFp6LVR1T2YxWlhHclVIdWJ2R1VhQ1I1OUJ4X3VJY3NxMDlVSkM0RGJENmdFX2VqdnNkTUFHZ2dWV09lY25NSVVRdXI1SjY0LXEzUEJJUFNBTGJYbUd4dkJI",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaystartswiththehigheststakespossible",
@@ -2339,31 +2456,6 @@
         "Fantastic Four"
       ],
       "external_id": "CBMiZ0FVX3lxTE1JS3pIMEpOWVNGTE41ZHpFald1YXhSeU1nS2l2bHczS2hfS1pFdE1SOHQ5SzZoWDdLZDVWRVlSMEYySThFSmZhQ01LcERXZjRpTEs0TlpoRjA1cjMzaWc5Y2dZdXA5VFU",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "marvelsxmenrebootnewdetailsongambitbeastcastingandmistersinistersmcufuture",
-      "title": "Marvel's X-Men Reboot: New Details On Gambit, Beast Casting And Mister Sinister's MCU Future",
-      "summary": "Marvel's X-Men Reboot: New Details On Gambit, Beast Casting And Mister Sinister's MCU Future IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeVhlR1B3bnUwMTBQS2FvWHRJOEJMNVcybGhqX2ktQi1nNU8ycl9IRjJBQWlaY0ZaaWpSSjlkOWdsVzRNSWR4NzAwbU5talc4Nm1wUW1HZldXUHUwZFJLU1d2TnhNRzA?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-01T00:34:06+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiZ0FVX3lxTFBEeVhlR1B3bnUwMTBQS2FvWHRJOEJMNVcybGhqX2ktQi1nNU8ycl9IRjJBQWlaY0ZaaWpSSjlkOWdsVzRNSWR4NzAwbU5talc4Nm1wUW1HZldXUHUwZFJLU1d2TnhNRzA",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -3682,94 +3774,6 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTE9UQm5OR0VzRW5XWktxMzZRam56VFFwbW1aMWFPMi01V2YtVTRnY1IxSklkaHd4dHJFNjlsZkU0aHFuRVlDNi1ncXBYYlh2SklpOFhyeUFrSU1UcmhibWdGX2ZCaUZBcnc",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "listofmarvelmoviesandtvshowsinorderofmypersonalpreference",
-      "title": "List of Marvel Movies and TV Shows, in Order of My Personal Preference",
-      "summary": "List of Marvel Movies and TV Shows, in Order of My Personal Preference IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuQ2RrUXBnbEQzREJ6Qy1rZ19BRDhpMEpWZmJmQ1dsTTdkWmR4ak04YkNveE90dTBZWkE0T19RTVlmUFpoekVRS1pfaVA0M0JXR0RzNlNyYVQzOEI1cjl3d252Rjlndw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-29T06:54:14+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZkFVX3lxTFBuQ2RrUXBnbEQzREJ6Qy1rZ19BRDhpMEpWZmJmQ1dsTTdkWmR4ak04YkNveE90dTBZWkE0T19RTVlmUFpoekVRS1pfaVA0M0JXR0RzNlNyYVQzOEI1cjl3d252Rjlndw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "doctordoommakessurprisewwedebutaheadofavengersdoomsday",
-      "title": "Doctor Doom Makes Surprise WWE Debut Ahead of Avengers: Doomsday",
-      "summary": "Doctor Doom Makes Surprise WWE Debut Ahead of Avengers: Doomsday Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzR01EaXI4RDdUdk9jNEs0eWExV2p2d00zNk0yVmNzSWJuTTM1U2JCUFNrOHlHYkZBOUVQNjc4T2xDOVRtQjEzSjlUSkgtVXgyS0hpUVhDbzg4bEhKUG1vM0F6cnZfYzMzZGNBaVJZQXgxaThYWmF0alBR?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Marvel",
-      "published_at": "2026-11-29T04:21:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiekFVX3lxTFBzR01EaXI4RDdUdk9jNEs0eWExV2p2d00zNk0yVmNzSWJuTTM1U2JCUFNrOHlHYkZBOUVQNjc4T2xDOVRtQjEzSjlUSkgtVXgyS0hpUVhDbzg4bEhKUG1vM0F6cnZfYzMzZGNBaVJZQXgxaThYWmF0alBR",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "1dayaftermarvelreturnelizabetholsens2seasondramaiscomingtonetflix",
-      "title": "1 Day After Marvel Return, Elizabeth Olsen's 2-Season Drama Is Coming to Netflix",
-      "summary": "1 Day After Marvel Return, Elizabeth Olsen's 2-Season Drama Is Coming to Netflix Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzJmczlWUmlqWTF6UnE3dUxSN1c3VEE3STUydDB6OF9wVnJLbjBIVTAzSm96NGN2cmNBYTVYSTluZVlLdzhjNER4VnZZLWU4QlV1Z1VzV2w4d0JpV0JKNFc3aUJUZmw1Si0tTGpsY041RmQ3RmZnQS1MTVctYTd2TTVkQUJHdjdXTlQwYkNsWQ?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "TV",
-      "published_at": "2026-11-29T04:00:12+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMijwFBVV95cUxQRzJmczlWUmlqWTF6UnE3dUxSN1c3VEE3STUydDB6OF9wVnJLbjBIVTAzSm96NGN2cmNBYTVYSTluZVlLdzhjNER4VnZZLWU4QlV1Z1VzV2w4d0JpV0JKNFc3aUJUZmw1Si0tTGpsY041RmQ3RmZnQS1MTVctYTd2TTVkQUJHdjdXTlQwYkNsWQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "charliecoxaddressespotentialdaredevilrecastingmcuexit",
-      "title": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit",
-      "summary": "Charlie Cox Addresses Potential Daredevil Recasting & MCU Exit IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1NXVKQUZLZTcyVlprXzhRTWlnVzNyRnB2dkZxd1FfOHA0WmVDRU9xTF9fUHdoSFVhQnIzRGdBRm9CMU1xS0Y1VHUtd0l4bEtYV3hJMHhrQnA2UzFFVUFsN1N4Vl9udnc?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-29T03:02:25+00:00",
-      "status": "reported",
-      "tags": [
-        "Daredevil"
-      ],
-      "related_characters": [
-        "Daredevil"
-      ],
-      "external_id": "CBMiZ0FVX3lxTFA1NXVKQUZLZTcyVlprXzhRTWlnVzNyRnB2dkZxd1FfOHA0WmVDRU9xTF9fUHdoSFVhQnIzRGdBRm9CMU1xS0Y1VHUtd0l4bEtYV3hJMHhrQnA2UzFFVUFsN1N4Vl9udnc",
       "synopsis": "",
       "synopsis_status": "pending"
     }
