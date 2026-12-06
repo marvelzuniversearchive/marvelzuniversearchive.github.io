@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:53:13.955370+00:00",
+  "generated_at": "2026-12-06T18:59:28.168763+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,31 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "scarlettjohanssonsnewbladerunnerlikemoviedebutstostellarrottentomatoesaudiencesc",
+      "title": "Scarlett Johansson’s New Blade Runner-Like Movie Debuts To Stellar Rotten Tomatoes Audience Score",
+      "summary": "Scarlett Johansson’s New Blade Runner-Like Movie Debuts To Stellar Rotten Tomatoes Audience Score ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGVYU0h4RzdqVndNdVdkUUpNNnVXUUt0REVUcmVTOFM4TjU3aHQ3Mk9Odi1heFZZQ2J5cV9vNGxMZ3ZULUFDVi1SdWRSMHRTZjNoV3c5UUtMRVUzMXhBR3JJOG8wLTBFblMtT25wVkFfM09jYkVLaGcybXZjd1Z5eVVKWGY4WjJpNEE?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-06T17:37:36+00:00",
+      "status": "reported",
+      "tags": [
+        "Blade"
+      ],
+      "related_characters": [
+        "Blade"
+      ],
+      "external_id": "CBMiigFBVV95cUxORGVYU0h4RzdqVndNdVdkUUpNNnVXUUt0REVUcmVTOFM4TjU3aHQ3Mk9Odi1heFZZQ2J5cV9vNGxMZ3ZULUFDVi1SdWRSMHRTZjNoV3c5UUtMRVUzMXhBR3JJOG8wLTBFblMtT25wVkFfM09jYkVLaGcybXZjd1Z5eVVKWGY4WjJpNEE",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "avengersdoomsdayadvancebookingrobertdowneyjrstarrercrossesrs110croremarkinindiab",
       "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr starrer crosses Rs 110 crore mark in India before",
@@ -3731,24 +3756,6 @@
         "X-Men"
       ],
       "external_id": "CBMiZ0FVX3lxTE4zbnNNa2JnYllVaXVEX0F4OU9fSHN3VWJzaUxWZEQ5LWJxWF9iTlZXSnk2aGE3bHZ2d1FwRm5ldl81RHBFLXlXZzc4dmctRUhVdllzWEZtQXd1RHpEZjRGWTBfM2YxM1U",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "5mostunwatchablemcumoviesofalltime",
-      "title": "5 Most Unwatchable MCU Movies of All Time",
-      "summary": "5 Most Unwatchable MCU Movies of All Time Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kdUh4QnRxbGFsSmRPWWp2c3RLdWY4cWliYlJ3ajViX2h4RXJZRVJoOUREalhzMDU0aC1Ga0l5TDhvNm1nLUtPMEJWN0M3T2k2QkZZeDdIV0JNQ3A1?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Marvel",
-      "published_at": "2026-11-29T22:00:12+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiXEFVX3lxTE9kdUh4QnRxbGFsSmRPWWp2c3RLdWY4cWliYlJ3ajViX2h4RXJZRVJoOUREalhzMDU0aC1Ga0l5TDhvNm1nLUtPMEJWN0M3T2k2QkZZeDdIV0JNQ3A1",
       "synopsis": "",
       "synopsis_status": "pending"
     }
