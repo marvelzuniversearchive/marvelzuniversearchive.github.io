@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:23:06.019921+00:00",
+  "generated_at": "2026-12-06T02:30:51.591805+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,24 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "10bestmarvelcomicssince2010ranked",
+      "title": "10 Best Marvel Comics Since 2010, Ranked",
+      "summary": "10 Best Marvel Comics Since 2010, Ranked Comic Book Resources",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MMEI2eWdGMXBpaVJVOFJPTFU3MDBrTHNkYnlJRWtQMVJhSW02Ukc4TkQzRTZQS1kwYkhCelE4X1k1RDBnRWFDUTNtWjRNcFF4VW93U1JMUjFzdXhnTGZkbDBpcFZFZw?oc=5",
+      "source": "CBR",
+      "source_id": "cbr",
+      "category": "Comics",
+      "published_at": "2026-12-05T19:00:11+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTE1MMEI2eWdGMXBpaVJVOFJPTFU3MDBrTHNkYnlJRWtQMVJhSW02Ukc4TkQzRTZQS1kwYkhCelE4X1k1RDBnRWFDUTNtWjRNcFF4VW93U1JMUjFzdXhnTGZkbDBpcFZFZw",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "allfortniteinfiniteseason1collaborationsavengersdoomsdayshakiradrakeandmore",
       "title": "All Fortnite Infinite Season 1 collaborations: Avengers Doomsday, Shakira, Drake, and more",
@@ -264,6 +282,30 @@
         "Doom"
       ],
       "external_id": "CBMingFBVV95cUxNVTUyNGJJcHdhRUl4aGZ1MEU5NXNRdWVGdEd0WHVyRzJPOUNDY1h0VFR0T3JQUkpjREpDajdpakx3ckFvczdQMURiTVBRVXhpN0lvbGdicjdVTG1SMFVIY2tpUGI0LVI2OGdkWnV2ZUhhYm04T2JKbE9qY0xORHJRVWtjNV9tcGdENjdpSkFNc3dL",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "harrisonfordplayscoyaboutappearinginavengersdoomsdaybetterredthandead",
+      "title": "Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’",
+      "summary": "Harrison Ford Plays Coy About Appearing in ‘Avengers: Doomsday’: ‘Better Red Than Dead’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0g4bnFUR3RvZnFrVnVuU3FTdy16VEtGV0lqcFRib0xyQUg5UVRWR3BNVHNDYzREZElGTGhWREtDdDZ3aDRvMjhoMFB1Y1Z0dl8weGhnU1VpLXdKaDdxWUlrQTJKdE5aN3NRYnY1VlA2LUx2ZGh2RXlyQkM4TEhILXkwME5VZk80SHFvVzJ2dDZOZENnejRycjkxVXVJUnVfYVV2bw?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-04T18:02:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMipAFBVV95cUxNc0g4bnFUR3RvZnFrVnVuU3FTdy16VEtGV0lqcFRib0xyQUg5UVRWR3BNVHNDYzREZElGTGhWREtDdDZ3aDRvMjhoMFB1Y1Z0dl8weGhnU1VpLXdKaDdxWUlrQTJKdE5aN3NRYnY1VlA2LUx2ZGh2RXlyQkM4TEhILXkwME5VZk80SHFvVzJ2dDZO",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -3714,57 +3756,6 @@
         "Punisher"
       ],
       "external_id": "CBMiZkFVX3lxTE42QnpGQ3FiV1pmRzBRMi1VcEpQY2lYUU1QYVlwSHQ4RDQteGZqZ1BQYW1BWmhlejZhTUcyU2pka2JHOWhSeElaR0F0cy1TempSWGxfcFQ3TkFMOE5Bc1FOOFZWcmdDUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayfansareconvincedthatthefinaltrailerishidingdeadpoolinplainsight",
-      "title": "Avengers: Doomsday: Fans Are Convinced That The Final Trailer Is Hiding Deadpool In Plain Sight",
-      "summary": "Avengers: Doomsday: Fans Are Convinced That The Final Trailer Is Hiding Deadpool In Plain Sight IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sTERfR0NjYXFJVU1Xb3dRTEdOMGQ5REdHZy1kRXR3MjFtaTlLSHNzanJPaFBuMGZxRzFpWXhnZUoydWx2ZXlaSmNQbDQ3a0dsalNVVFhkX0RnU3hlWnBEMTJLWjhPenM?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Trailers",
-      "published_at": "2026-11-29T17:36:53+00:00",
-      "status": "reported",
-      "tags": [
-        "Deadpool",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Deadpool",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE5sTERfR0NjYXFJVU1Xb3dRTEdOMGQ5REdHZy1kRXR3MjFtaTlLSHNzanJPaFBuMGZxRzFpWXhnZUoydWx2ZXlaSmNQbDQ3a0dsalNVVFhkX0RnU3hlWnBEMTJLWjhPenM",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "anmcufanjustmadeapredoomsdayrecapvideothatsbetterthananythingmarvelhasreleased",
-      "title": "An MCU Fan Just Made a Pre-Doomsday Recap Video That's Better Than Anything Marvel Has Released",
-      "summary": "An MCU Fan Just Made a Pre-Doomsday Recap Video That's Better Than Anything Marvel Has Released ComicBook.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTUpGR3pmejVVV2UxeUdUcHQ1UG1vNTEzekV5bk5ORjhIeTFja2dsT3F1ZHBhdGJxR0JOUDZrT2hEWUpiX3FfYzd4LTdwQnhYMXNaUlNuOExqcjJOVFAwb0swQWdaS05kRGJ5ODlVdnRCWFRrcm9QZ09UcWtWWEFQN21MR0s3S1hiTzRIZDlZZkVGaWlGdUt2RDQ3ZThUQVVrRFdkX25tSFZiYW9SMEFNX25pX1g1LU1TTm40OEVoTWEzZ200eFJMYQ?oc=5",
-      "source": "ComicBook.com",
-      "source_id": "comicbook_com",
-      "category": "Marvel",
-      "published_at": "2026-11-29T17:04:28+00:00",
-      "status": "reported",
-      "tags": [
-        "Doom"
-      ],
-      "related_characters": [
-        "Doom"
-      ],
-      "external_id": "CBMiyAFBVV95cUxNTUpGR3pmejVVV2UxeUdUcHQ1UG1vNTEzekV5bk5ORjhIeTFja2dsT3F1ZHBhdGJxR0JOUDZrT2hEWUpiX3FfYzd4LTdwQnhYMXNaUlNuOExqcjJOVFAwb0swQWdaS05kRGJ5ODlVdnRCWFRrcm9QZ09UcWtWWEFQN21MR0s3S1hiTzRIZDlZZkVG",
       "synopsis": "",
       "synopsis_status": "pending"
     }
