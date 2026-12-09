@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:06:17.839946+00:00",
+  "generated_at": "2026-12-09T18:54:31.172820+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,70 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "spidermanofficiallyreturns5monthsbeforebeyondthespiderverse",
+      "title": "Spider-Man Officially Returns 5 Months Before Beyond The Spider-Verse",
+      "summary": "Spider-Man Officially Returns 5 Months Before Beyond The Spider-Verse ScreenRant",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVVRdms2azZXT1ZCeDdWM1ZXTkFMMUZfX3FhZjE0b3V1R0sxLVZJMnFjTDNsdnlQMWMweU0xRGljTlJGVTUzX2pycHFvbXNDekpHM1E5OUxnVkliY2dtUFFoZjVqOFh2VkVsSl9qdVJYNXFEOWVTX3JXNWNYcFUzbTBGS0FWbHN0V21jUDBKOHRKLXJFTmdEWkxCR3ZfckxfNVU4?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Marvel",
+      "published_at": "2026-12-09T17:30:19+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man"
+      ],
+      "related_characters": [
+        "Spider-Man"
+      ],
+      "external_id": "CBMiowFBVV95cUxNZVVRdms2azZXT1ZCeDdWM1ZXTkFMMUZfX3FhZjE0b3V1R0sxLVZJMnFjTDNsdnlQMWMweU0xRGljTlJGVTUzX2pycHFvbXNDekpHM1E5OUxnVkliY2dtUFFoZjVqOFh2VkVsSl9qdVJYNXFEOWVTX3JXNWNYcFUzbTBGS0FWbHN0V21jUDBKOHRK",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "russobrotherspublishletteraskingmarvelfansnottospoilavengersdoomsdaydoomdemandsy",
+      "title": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’",
+      "summary": "Russo Brothers Publish Letter Asking Marvel Fans Not to Spoil ‘Avengers: Doomsday’: ‘Doom Demands Your Silence’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnNCeVRNTHF5aWlhNW5NaDVVWWVuZDljLVBUZGVmcm5sc2hORDhZNVhXYXQzZFBNSWViSm1JV0lEUWVjQ0JaZC1LT0lEWG8xMU5aNnBXaGJyUnRwVzFCNlpnbkpwa0pZOEpNWklmX1ZHZ0w0eHZMdnNyWWNWb2h3NXNyYU5HMEpMc3ZibE5FUEFiRkNlLU82TnNaVjlfeU0?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-09T12:48:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMinwFBVV95cUxNZnNCeVRNTHF5aWlhNW5NaDVVWWVuZDljLVBUZGVmcm5sc2hORDhZNVhXYXQzZFBNSWViSm1JV0lEUWVjQ0JaZC1LT0lEWG8xMU5aNnBXaGJyUnRwVzFCNlpnbkpwa0pZOEpNWklmX1ZHZ0w0eHZMdnNyWWNWb2h3NXNyYU5HMEpMc3ZibE5FUEFi",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "marvelwillhaveitsownversionoflanternssoonerthanyouthink",
+      "title": "Marvel Will Have Its Own Version Of Lanterns Sooner Than You Think",
+      "summary": "Marvel Will Have Its Own Version Of Lanterns Sooner Than You Think ScreenRant",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ld1Z2bGhjbHRrSHVxVTBjRHk0UjFSVnBGZm41NTNBamFSYURoc0FsMGYxeXZBTjJLNmhtWDFxX0pXMWNsY2ZibU1XaTVILWhwVXZmUzVfWGt3TTV3WEJEMWtfMUd4NV9iTXBWNmllRnB4dkJhbHc?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Marvel",
+      "published_at": "2026-12-09T03:00:00+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMidkFVX3lxTE1ld1Z2bGhjbHRrSHVxVTBjRHk0UjFSVnBGZm41NTNBamFSYURoc0FsMGYxeXZBTjJLNmhtWDFxX0pXMWNsY2ZibU1XaTVILWhwVXZmUzVfWGt3TTV3WEJEMWtfMUd4NV9iTXBWNmllRnB4dkJhbHc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengersdoomsdayadvancebookingrobertdowneyjrstarrercrossesrs140croreinindiabeats",
       "title": "‘Avengers: Doomsday’ advance booking: Robert Downey Jr starrer crosses Rs 140 crore in India; beats ‘Jawa",
       "summary": "‘Avengers: Doomsday’ advance booking: Robert Downey Jr starrer crosses Rs 140 crore in India; beats ‘Jawa The Times of India",
@@ -50,26 +114,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "everythingtoknowaboutavengersdoomsday",
-      "title": "Everything to Know About ‘Avengers: Doomsday’",
-      "summary": "Everything to Know About ‘Avengers: Doomsday’ Marvel.com",
-      "coverage_tags": [],
+      "id": "avengersendgameaudiencereviews",
+      "title": "Avengers: Endgame | Audience Reviews",
+      "summary": "Avengers: Endgame | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Marvel",
-      "published_at": "2026-12-09T00:29:41+00:00",
-      "status": "official",
+      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbUljQnlYQjEtSkJ6YzAwcnVIaUE4TmstNzVGUlI2RDVXTUVRUHYzT1ViOFFpbmhicFB2NTVINVFWWEh5S3NQTEtLLUVjYmFvaE91MDlaRVM5QzVjWl92WkVWWkR1VGgzVWw2bE5pR2hYWFR3RjBPMkln?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-09T00:18:14+00:00",
+      "status": "reported",
       "tags": [
-        "Avengers",
-        "Doom"
+        "Avengers"
       ],
       "related_characters": [
-        "Avengers",
-        "Doom"
+        "Avengers"
       ],
-      "external_id": "CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ",
+      "external_id": "CBMiekFVX3lxTFBmbUljQnlYQjEtSkJ6YzAwcnVIaUE4TmstNzVGUlI2RDVXTUVRUHYzT1ViOFFpbmhicFB2NTVINVFWWEh5S3NQTEtLLUVjYmFvaE91MDlaRVM5QzVjWl92WkVWWkR1VGgzVWw2bE5pR2hYWFR3RjBPMkln",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -147,6 +212,24 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "marvelremembersthelegendaryfrankmiller",
+      "title": "Marvel Remembers the Legendary Frank Miller",
+      "summary": "Marvel Remembers the Legendary Frank Miller Marvel.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwaXQtY0lSOW1QWEdUNXFuUk91MnpfMWcyUEJ3ZF9pMl9kTHpXVWJGVlZlVDZWbHgtM1NZWFlYX1ZhNFFBRUhXdTdROTVPQlNBTkFhenJYd1BKN3Y5eV85Mk5FNTJjaGx6N0FyVjdPaUdsX05mR3Vn?oc=5",
+      "source": "Marvel",
+      "source_id": "marvel",
+      "category": "Marvel",
+      "published_at": "2026-12-08T19:52:50+00:00",
+      "status": "official",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMid0FVX3lxTFBwaXQtY0lSOW1QWEdUNXFuUk91MnpfMWcyUEJ3ZF9pMl9kTHpXVWJGVlZlVDZWbHgtM1NZWFlYX1ZhNFFBRUhXdTdROTVPQlNBTkFhenJYd1BKN3Y5eV85Mk5FNTJjaGx6N0FyVjdPaUdsX05mR3Vn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengersdoomsdayavengersdoomsdaymovieclipdidyoudothisvictor",
       "title": "Avengers: Doomsday: Avengers: Doomsday: Movie Clip - Did You Do This Victor",
       "summary": "Avengers: Doomsday: Avengers: Doomsday: Movie Clip - Did You Do This Victor Rotten Tomatoes",
@@ -174,6 +257,31 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-08T19:14:44+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "spidermanistheclearstarofmarvels2027movietvreleaseslate",
       "title": "Spider-Man Is The Clear Star Of Marvel’s 2027 Movie & TV Release Slate",
       "summary": "Spider-Man Is The Clear Star Of Marvel’s 2027 Movie & TV Release Slate The Direct",
@@ -193,7 +301,7 @@
       ],
       "external_id": "CBMibkFVX3lxTFBVbEJ2NW5vQk5rUlhjajNWZXkxcGhUNHJPUjhSOWlOd3dDYlcwYVZSUTBJc0FHRmNyRFBDQlNROUVMdFdWbzhsM2N4eUd1ZWxycWxqbDRfWmd6QkdpRmFrbm05RVJianFIRUZqRkh3",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaystarrobertdowneyjrsaysdoctordoomandsuestormhavehistoryteasespedr",
@@ -217,7 +325,7 @@
       ],
       "external_id": "CBMivgFBVV95cUxNUnpIWVJqdDEwLUNqRzR3aG41MU5Da19UVGJRUW1YNWcxNnNmemE0QU5yQlE1ckhyZ3NMa3VZTTQxV2gyRlRxQlJ0ZzdhTFhwYUxXTEVfSF90ZjBHbnZfMTUxX3RlZXY0NkUxQ2tQamRiR2owTzZiYlMtZlZYS1J1eWIyT2JITV9BX0NGTDhRcEpX",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "robertdowneyjrteasesdoomsuereedhistoryinavengersdoomsday",
@@ -241,57 +349,31 @@
       ],
       "external_id": "CBMiqAFBVV95cUxOeEVJQ0FsMUhXQnp0OG1mNnJsVlZBTHByYnUtZmY2Sk1Od2tGUEs1R2NuaEdQNWxHVHlJeVlvVV9VLTl3dGpLZzQySDJibkpCX21Db1lHbHlTUHh2TWxiQVVmUXNXMzgzLWdaeVpLRFN1X3FGMDlDdTNnS1F0bVdHZ2xjZDNfSkp0RHJYNGVMejM2",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
+      "id": "everythingtoknowaboutavengersdoomsday",
+      "title": "Everything to Know About ‘Avengers: Doomsday’",
+      "summary": "Everything to Know About ‘Avengers: Doomsday’ Marvel.com",
+      "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
+      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ?oc=5",
+      "source": "Marvel",
+      "source_id": "marvel",
       "category": "Marvel",
-      "published_at": "2026-12-08T07:23:05+00:00",
-      "status": "reported",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "status": "official",
       "tags": [
-        "Iron Man"
+        "Avengers",
+        "Doom"
       ],
       "related_characters": [
-        "Iron Man"
+        "Avengers",
+        "Doom"
       ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "external_id": "CBMigAFBVV95cUxOMTNNaXFkMzFaRnBYRFZDWGF5UGQtMmMyd0hKNTlXOWxxOHotQ1paZkJSNUJCV3EtTFIzVDcwdXVLWWl0UWRHYmhybTUzOXdQR2J6NDhQV1lLaWFiX25FdW5mRk5fdjRfT1F0RzN5b2N3U1lWM2daSDUwMFF3QktRNQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersendgameaudiencereviews",
-      "title": "Avengers: Endgame | Audience Reviews",
-      "summary": "Avengers: Endgame | Audience Reviews Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbUljQnlYQjEtSkJ6YzAwcnVIaUE4TmstNzVGUlI2RDVXTUVRUHYzT1ViOFFpbmhicFB2NTVINVFWWEh5S3NQTEtLLUVjYmFvaE91MDlaRVM5QzVjWl92WkVWWkR1VGgzVWw2bE5pR2hYWFR3RjBPMkln?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Ratings",
-      "published_at": "2026-12-08T04:03:53+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers"
-      ],
-      "related_characters": [
-        "Avengers"
-      ],
-      "external_id": "CBMiekFVX3lxTFBmbUljQnlYQjEtSkJ6YzAwcnVIaUE4TmstNzVGUlI2RDVXTUVRUHYzT1ViOFFpbmhicFB2NTVINVFWWEh5S3NQTEtLLUVjYmFvaE91MDlaRVM5QzVjWl92WkVWWkR1VGgzVWw2bE5pR2hYWFR3RjBPMkln",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelbossofficiallyconfirmsavengerssecretwarsfilmingstartamidreleasedelayrumors",
@@ -313,7 +395,7 @@
       ],
       "external_id": "CBMilwFBVV95cUxNZFN6a3VIQ3RLTzE3SWhzVlNyMnJXX3h2MVVSUHl5ZjdsUXdKdU82SzA3eWZ4aVpETlIyQlQ1V2lvZjR2ZmxrVm84cmtqU3I2cVlpNXEzRkxGYldXUllwT184UzBidnVqaXVsZWlhSm56d1Q2TXI1RmI5b09OZnQwaktENHVOamVFQVUtM1d5WnN0",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "obsessiondirectorofficiallycastsavengersdoomsdaystarinhisnexthorrormovie",
@@ -435,7 +517,7 @@
       ],
       "external_id": "CBMiYEFVX3lxTE5ndTh1M1RSRV9WSGNIdnotLTNZSVduZEtiaGFCejg2MmRrdkd6R2Nwd2RKS1BKa0taemtoaUw5MGZQYkFRSVN6SHNkQ0dmY2VZOUtTeGlKRHluLWREc0FCTA",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelbossconfirmswhetheravengerssecretwarsreleasedateisdelayedafterfilmingsetba",
@@ -566,6 +648,30 @@
       "source": "Screen Rant",
       "source_id": "screen_rant",
       "category": "Movies",
+      "published_at": "2026-12-06T18:30:19+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man",
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "Daredevil"
+      ],
+      "external_id": "CBMif0FVX3lxTE9EWWNZLVoxODFIUzFaYkUta3ZhQnJqWDU5bFotdDlRWHRFaVlLc3htMUd3OUU0MWtuVjlGQUd5c3dScHJYa0JyNDVsdzhibmdMTTBBa3U1dGFpaGQ2NE85RmVOUzJaaFlYaU1YZFRyTTA1RjVTTU5PMmZJMlR2aHc",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "spidermananddaredevilsnextmarvelstudioscomicteamupofficiallyrevealed",
+      "title": "Spider-Man And Daredevil’s Next Marvel Studios Comic Team-Up Officially Revealed",
+      "summary": "Spider-Man And Daredevil’s Next Marvel Studios Comic Team-Up Officially Revealed ScreenRant",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWWNZLVoxODFIUzFaYkUta3ZhQnJqWDU5bFotdDlRWHRFaVlLc3htMUd3OUU0MWtuVjlGQUd5c3dScHJYa0JyNDVsdzhibmdMTTBBa3U1dGFpaGQ2NE85RmVOUzJaaFlYaU1YZFRyTTA1RjVTTU5PMmZJMlR2aHc?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Comics",
       "published_at": "2026-12-06T18:30:19+00:00",
       "status": "reported",
       "tags": [
@@ -3589,135 +3695,6 @@
         "Doom"
       ],
       "external_id": "CBMibkFVX3lxTE9US25SaERBQXBLTUU3N19HMV9BZmcxNUNLOHIxekJCbDBGRzh4LXUxUDhEOXpRdTduWW9Lc1VIX2tDYXo2Zno3ZWp2cXRueElxcWg5VUFsX0lyZTZpcGVtbTctVnVodW5HWGVBZkFn",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaydirectordropsanominousclueaboutthemoviesopeningscene",
-      "title": "Avengers: Doomsday Director Drops An Ominous Clue About The Movie’s Opening Scene",
-      "summary": "Avengers: Doomsday Director Drops An Ominous Clue About The Movie’s Opening Scene ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVJmdldkN0lVazE1SjNTUkZWeDJ0a3YtZ01PX1lZWFlNa29pZVVuaENuT0htNDFOQkhSRWFtM2ZZeGQ3S1dlczc1d0pHNGVOUVc3MkpodC1tV2VPVWZ2TXE4bHJyVFoyTGlBWUVrQ2c5UEJta1gyVTlpQjF2a2xpTVlLY1dCY0k?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Movies",
-      "published_at": "2026-11-30T23:45:07+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMihwFBVV95cUxNUVJmdldkN0lVazE1SjNTUkZWeDJ0a3YtZ01PX1lZWFlNa29pZVVuaENuT0htNDFOQkhSRWFtM2ZZeGQ3S1dlczc1d0pHNGVOUVc3MkpodC1tV2VPVWZ2TXE4bHJyVFoyTGlBWUVrQ2c5UEJta1gyVTlpQjF2a2xpTVlLY1dCY0k",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "marvelsbiggestdirectorisofficiallyreadytoadapthouseofmafteravengersdoomsday",
-      "title": "Marvel’s Biggest Director Is Officially Ready to Adapt ‘House of M’ After ‘Avengers: Doomsday’",
-      "summary": "Marvel’s Biggest Director Is Officially Ready to Adapt ‘House of M’ After ‘Avengers: Doomsday’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMYmJ3OFJoaktTMTBfZVJFOFNBQmRxVVVvN3dmZ21JYWNBd1RyRE9ueGJyQlExdFYyRkdmTjR3WHZWNEw1THJjaDFkVTlLU2t3ME1CV25oZTBpYlVzT3pqX2l6Y0xsSW8?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-30T22:22:33+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTFBMYmJ3OFJoaktTMTBfZVJFOFNBQmRxVVVvN3dmZ21JYWNBd1RyRE9ueGJyQlExdFYyRkdmTjR3WHZWNEw1THJjaDFkVTlLU2t3ME1CV25oZTBpYlVzT3pqX2l6Y0xsSW8",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "spidermanscocreatoralsodesignedtonystarksironmanarmorasweknowit",
-      "title": "Spider-Man's Co-Creator Also Designed Tony Stark's Iron Man Armor As We Know It",
-      "summary": "Spider-Man's Co-Creator Also Designed Tony Stark's Iron Man Armor As We Know It IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HVjd3RndXNW93YUI0VG5QeU9rMWp4N2lmODNwRFlicHF6dGJXWU9GVlJtZGhGMDFmRVI1dXdTVUxKYXBCRXdVYmNodU1kYjZabGl0TlE4cGFWQ013QkRqVzFwTTdvUk5TNWc?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-30T21:47:58+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Iron Man"
-      ],
-      "external_id": "CBMiakFVX3lxTE1HVjd3RndXNW93YUI0VG5QeU9rMWp4N2lmODNwRFlicHF6dGJXWU9GVlJtZGhGMDFmRVI1dXdTVUxKYXBCRXdVYmNodU1kYjZabGl0TlE4cGFWQ013QkRqVzFwTTdvUk5TNWc",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "iscillianmurphyplayingdoctordoominavengersdoomsdaymarvelrumorsexplained",
-      "title": "Is Cillian Murphy Playing Doctor Doom In Avengers: Doomsday? Marvel Rumors Explained",
-      "summary": "Is Cillian Murphy Playing Doctor Doom In Avengers: Doomsday? Marvel Rumors Explained IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ydGctZl9mZW5qanRhcDdOZ1VRblhqNHExYjUwaW81WmVIcS1VdFB1MXVJZWQxaUNWLUd3LUJRVml6dWtBWG1YNmxJV1pNeEF6WnctZFRiT0hrdlJEd0lEMzRlOTZVbW1xcHc?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-11-30T21:47:29+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiakFVX3lxTE1ydGctZl9mZW5qanRhcDdOZ1VRblhqNHExYjUwaW81WmVIcS1VdFB1MXVJZWQxaUNWLUd3LUJRVml6dWtBWG1YNmxJV1pNeEF6WnctZFRiT0hrdlJEd0lEMzRlOTZVbW1xcHc",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdirectorexplains1yearmarvelmoviegapbetweendoomsdaysecretwars",
-      "title": "Avengers Director Explains 1-year Marvel Movie Gap Between Doomsday, Secret Wars",
-      "summary": "Avengers Director Explains 1-year Marvel Movie Gap Between Doomsday, Secret Wars Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDdJVjNtWFNlWjIzbEJJVHZOai1vaVNfci1ldWpHdHFIU0l1cDVuM0JHUURSYUhyN0hTZ0N0dVgwQzNBQ0dzRHlMY0VCd0R0TmFUek1VZDJmQmxRNWZMU25ZOTh4WmVGcjVvUm1OY05XQnZ3dkRqY21MZWhWbDV3a2h1WDU5Z2tWVGgwemJ1ZFAxcVBjMzQ0Mg?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Movies",
-      "published_at": "2026-11-30T21:39:53+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimAFBVV95cUxQaDdJVjNtWFNlWjIzbEJJVHZOai1vaVNfci1ldWpHdHFIU0l1cDVuM0JHUURSYUhyN0hTZ0N0dVgwQzNBQ0dzRHlMY0VCd0R0TmFUek1VZDJmQmxRNWZMU25ZOTh4WmVGcjVvUm1OY05XQnZ3dkRqY21MZWhWbDV3a2h1WDU5Z2tWVGgwemJ1ZFAx",
       "synopsis": "",
       "synopsis_status": "pending"
     }
