@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:38:02.892820+00:00",
+  "generated_at": "2026-12-17T22:29:00.204873+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,51 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "msmarvelseason1",
+      "title": "Ms. Marvel: Season 1",
+      "summary": "Ms. Marvel: Season 1 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-17T21:30:51+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "boxofficeavengersdoomsdaycrosses100millioninternationallyonopeningday",
+      "title": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
+      "summary": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT25lcXZJUy0xWUI0RnM0TzZrd0lvUTFhOGN1eDk3WERsOVBEZ0pZdVIzREF0Ykg5cVo5SmNxUEpFbkUwYnRza196Vk41cnplVEhtRFM0dGxwc2o3a1k1dVFJMmVlbUR3eE9rTHZCaHNLX3FEY0plUm5VVXI0d3c2M1JtT0NmNF83Z05yaVZlYlh6UXNZSnhkcF9uUlRWUWs5dVlGWjBoNzB1UWJvb294QWNSMlk3RGdwelVkdTNB?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-17T19:51:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMivgFBVV95cUxQT25lcXZJUy0xWUI0RnM0TzZrd0lvUTFhOGN1eDk3WERsOVBEZ0pZdVIzREF0Ykg5cVo5SmNxUEpFbkUwYnRza196Vk41cnplVEhtRFM0dGxwc2o3a1k1dVFJMmVlbUR3eE9rTHZCaHNLX3FEY0plUm5VVXI0d3c2M1JtT0NmNF83Z05yaVZlYlh6",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "ironman2",
       "title": "Iron Man 2",
       "summary": "Iron Man 2 Rotten Tomatoes",
@@ -38,7 +83,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-17T16:00:49+00:00",
+      "published_at": "2026-12-17T19:01:27+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -83,7 +128,7 @@
       "summary": "Avengers Doomsday movie review: Robert Downey Jr returns in a confusing heap of fire, dust, ash The Indian Express",
       "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcUYzTVhsOFE5MUNkUmNITWxJclRYZlRFOXAzWnloRVdkRHF3aTA4ZHMzcFJONktHWEVSYjNVU2drbFA2Vmp0ajV4QmFrMi1ycDAtQnFON3FINF9XS2VXYjhrV1VpRlItRkNKVW9uSXpDS0JoR2ZSMGl1QkVXb2hac0FNbzludFpjVUpmX2czcVhwVmxVMmlGZko1azV2UXdFbFY5VVhmU01ISlVBMU1UMXItWWtWc0xyTjhhaXY5UGJyQjd5VTBFOFJUbXR5VDBWTEg2cWlHOEhCR2oxR3NWOGFJNETSAesBQVVfeXFMTnhWTUtaWlJnMVRVc1JaYlUzWUs4bnhYWE1DVFl5OG9uNzFEYTZ2c3hmN0k5eEp3V1pQOXNNbnN0MGhkam1iZFo1VFo5b1RIc0xzOG1Rd1dOdS1hMFdTZk9GTFctUkhXMm9FeVVLbnJycmduT3BFTzNKSE1iNFVFVUFqVnhtUksxdWVLdHBrcnRHR1pDQlMyOGJ5X2hfWlRjem12RmN1OW8yMlNYdU95WHFiODUybVBzZ1lQQUR4THZTellUSGdVV0pHU3RTQzVyU0FqaHZBX3ljMi1pQUhZRHpQQjRpSmRDSXNXYw?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcUYzTVhsOFE5MUNkUmNITWxJclRYZlRFOXAzWnloRVdkRHF3aTA4ZHMzcFJONktHWEVSYjNVU2drbFA2Vmp0ajV4QmFrMi1ycDAtQnFON3FINF9XS2VXYjhrV1VpRlItRkNKVW9uSXpDS0JoR2ZSMGl1QkVXb2hac0FNbzludFpjVUpmX2czcVhwVmxVMmlGZko1azV2UXdFbFY5VVhmU01ISlVBMU1UMXItWWtWc0xyTjhhaXY5UGJyQjd5VTBFOFJUbXR5VDBWTEg2cWlHOEhCR2oxR3NWOGFJNEQ?oc=5",
       "source": "The Indian Express",
       "source_id": "the_indian_express",
       "category": "Ratings",
@@ -176,27 +221,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "msmarvelseason1",
-      "title": "Ms. Marvel: Season 1",
-      "summary": "Ms. Marvel: Season 1 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-17T05:39:50+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "avengersdoomsdaymoviereviewanentertainingalbeitrushedresurrectionthatrideshighon",
       "title": "Avengers: Doomsday Movie Review: An entertaining, albeit rushed, resurrection that rides high on nostalgia",
       "summary": "Avengers: Doomsday Movie Review: An entertaining, albeit rushed, resurrection that rides high on nostalgia The Times of India",
@@ -264,7 +288,7 @@
       ],
       "external_id": "CBMiuAFBVV95cUxNb1N4QThxcmJCTmFqWWR3Qk1mZDgzZEpnM21VSzVnWmdQcE5GU0duclJ4TkVPQWNEbHlySjF1SkRLa3FPTEZRM20yN1E4TUtKNkpqTHZhRzhuMzJxY2oyd1d0UkVEaHlVT09helRYTzZfcXB6em5CMHNXTHlTQXJUMkF4LUpySkhNSU11c2xxMFVO",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayfallstolowestcriticsscoreofanymarvelmovieever",
@@ -451,31 +475,6 @@
         "Doom"
       ],
       "external_id": "CBMikAFBVV95cUxNWWVYYkQ0U0h3QXd6V1VsZlQ1SElGdWR2S0oybVdmYV9TSGZ2XzliUjlKazJENnV4bFhrQS1FSndQOFY4T005MjBYc1NZTDNIdXdhWDNNdURLNnlEa21IQXljMm02dUYyLXVUeG0tVzctSFdlQ20zemo5MVV4V25ZTVJzTjQ4T05ZMHpfNnBwY3E",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-16T17:00:04+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -891,33 +890,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayreviewshereswhatcriticsaresaying",
-      "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
-      "summary": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kLWNmRXpya3FQR3g0NF90Z0NTRXZxOF95aEl2dFlkVHVlRGxKT19rSVBZUU85UUx2bUhvLXBsRTdVdkR6TVIxTVJ2YVBUWG9xZDVjQVJOTm5YMjBONWZ2dkZQM2loUQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-16T02:26:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE9kLWNmRXpya3FQR3g0NF90Z0NTRXZxOF95aEl2dFlkVHVlRGxKT19rSVBZUU85UUx2bUhvLXBsRTdVdkR6TVIxTVJ2YVBUWG9xZDVjQVJOTm5YMjBONWZ2dkZQM2loUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdayreviewrobertdowneyjrsdoctordoomischillingbuttherestofmarvelsrepo",
       "title": "Avengers: Doomsday Review – Robert Downey Jr.’s Doctor Doom Is Chilling, But the Rest of Marvel’s Reported $400 Million Event Feels Hollow",
       "summary": "Avengers: Doomsday Review – Robert Downey Jr.’s Doctor Doom Is Chilling, But the Rest of Marvel’s Reported $400 Million Event Feels Hollow IMDb",
@@ -941,6 +913,30 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTE9ENjBNaXhGQlRHY3p4RHRVallSYjlvNHFGNnI5d21TYkFPNzFiSzF4RC1LVEVLVUlZazRTYmw1RmNYb2tQWUhzbE1EVU1hMFBFOHZDTlNmMzM0UnI4V1dyVElkcWNEV2c",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayreviewshereswhatcriticsaresaying",
+      "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "summary": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying The Hollywood Reporter",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVC1PRE9ULU5oTWNZWUpobGtPbjRBQ014X2wyeXFfTEpWalpGVHhFeWdXdi1qT2c4YWk2Qm1GNXNTUUFJLWU5YlRvZFpRZm1WT2E3NUdXbGVJdGZJQ3NFc0pzN1RpMTZ3M21rWkR1U1dBXzZyeWRGLWNaaEJSTG85NGZ4SHQyRU5HQk1BbWJWZzNZTmJ1RTJ3Z01tdDlVd2NBaDA4TmREWnY?oc=5",
+      "source": "The Hollywood Reporter",
+      "source_id": "the_hollywood_reporter",
+      "category": "Ratings",
+      "published_at": "2026-12-16T02:08:13+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiqAFBVV95cUxQVC1PRE9ULU5oTWNZWUpobGtPbjRBQ014X2wyeXFfTEpWalpGVHhFeWdXdi1qT2c4YWk2Qm1GNXNTUUFJLWU5YlRvZFpRZm1WT2E3NUdXbGVJdGZJQ3NFc0pzN1RpMTZ3M21rWkR1U1dBXzZyeWRGLWNaaEJSTG85NGZ4SHQyRU5HQk1BbWJWZzNZ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1451,6 +1447,31 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-15T21:00:10+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "gamblingsitesuspendsavengersdoomsdaypropbetsafterpotentialplotleaks",
       "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
       "summary": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks Variety",
@@ -1906,14 +1927,17 @@
     {
       "id": "avengersdoomsdaylapremierephotosbestoftheredcarpetfromtheintuitdome",
       "title": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome",
-      "summary": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome Deadline",
-      "coverage_tags": [],
+      "summary": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2FSSk5ibUhkUHRlX01HMlc0bVpTMzRWQ056cWlBNE9iM3VVQmdQTDhkSGFMdk9NaWs1c0FHNjRkS1FocXNWZzdaaEpOUWVFNkwxbTUwYVpCR2xLdUlWUDlNT2ZVb19BMVRZekhWd3lYN3gwa0RkckFSOU9vVEEzTnpBN1dfOXR0NzM1V0cyejQ5UQ?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
+      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGUUxrWDJjR29EcjJKaWZKM0ZBWDlWVklVR0c2T0pKWWZTUW0zQjJUZ0VjWWo5dlJmNGtyYzFNRWRZM3pOMVlrTjJVVWpkdjM2clU5elJOeUNQa3BuTUZjeg?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-15T01:35:00+00:00",
+      "published_at": "2026-12-15T01:44:07+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -1923,7 +1947,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMikgFBVV95cUxQR2FSSk5ibUhkUHRlX01HMlc0bVpTMzRWQ056cWlBNE9iM3VVQmdQTDhkSGFMdk9NaWs1c0FHNjRkS1FocXNWZzdaaEpOUWVFNkwxbTUwYVpCR2xLdUlWUDlNT2ZVb19BMVRZekhWd3lYN3gwa0RkckFSOU9vVEEzTnpBN1dfOXR0NzM1V0cyejQ5",
+      "external_id": "CBMiYEFVX3lxTFBGUUxrWDJjR29EcjJKaWZKM0ZBWDlWVklVR0c2T0pKWWZTUW0zQjJUZ0VjWWo5dlJmNGtyYzFNRWRZM3pOMVlrTjJVVWpkdjM2clU5elJOeUNQa3BuTUZjeg",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1997,6 +2021,33 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE5XZkh5WVR4MDNsN2JCZU9ZQlZCaE1Ub1NycmxKLXQyVlJWQ2VUOXZaaFZQTm5mR19QZnBucTdZbzEtMXNHSHhzaldLX1YxQktVTU1ORHJjcjlUaUdNQ0hoQ0NDaTBHdw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "anthonymackiesebastianstanmoreavengersdoomsdaystarsreacttokaicenatschaoticlivest",
+      "title": "Anthony Mackie, Sebastian Stan & More ‘Avengers: Doomsday’ Stars React to Kai Cenat’s Chaotic Livestream",
+      "summary": "Anthony Mackie, Sebastian Stan & More ‘Avengers: Doomsday’ Stars React to Kai Cenat’s Chaotic Livestream IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UFBySjFjVEoxNnFsZUZ5RTlmeTJNTzZwQlhZU2xzRGhFUkoxTGJ6Q0ZXQVBwZWRlcGZjMDRJTEtaRU9xZlpZbXlQU1FPek5ObVhYbjFLVENmLUQ3UzJBVTZfSnpLaFU4WlE?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-14T20:26:58+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiakFVX3lxTFA3UFBySjFjVEoxNnFsZUZ5RTlmeTJNTzZwQlhZU2xzRGhFUkoxTGJ6Q0ZXQVBwZWRlcGZjMDRJTEtaRU9xZlpZbXlQU1FPek5ObVhYbjFLVENmLUQ3UzJBVTZfSnpLaFU4WlE",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2097,6 +2148,33 @@
       "external_id": "CBMiZkFVX3lxTE1LcWNEM3FQM0xGa3ZwZkFtRzNIQnF1RkIwMnF6M1RYNFhhQVVTT3ZvZ0F4QlcteWRZcjIyLUNzMWdOczAxZ29GSmF4OHhEaHhlWkM1M0k3NzNmSFg2bXdYd2x1SXEtdw",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "kelseygrammersexwifedefendshimagainstavengersdoomsdaycostarsshadeishetonedeafabs",
+      "title": "Kelsey Grammer’s Ex-Wife Defends Him Against ‘Avengers: Doomsday’ Co-Stars’ Shade: ‘Is He Tone-Deaf? Absolutely’",
+      "summary": "Kelsey Grammer’s Ex-Wife Defends Him Against ‘Avengers: Doomsday’ Co-Stars’ Shade: ‘Is He Tone-Deaf? Absolutely’ IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TS3I3MHBjVUs2YmMzOWtUekc4VDRudS1pNHVGNDlYQV8tLTdNVkt1WlFLbTNCY3RtS0F5OTREWEhNZEJGcDZ6UnhOaVBUeHNBT0VzNWhfMDR0Z1VZSkdCVW1Ka1JuUQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-14T15:45:48+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZkFVX3lxTE5TS3I3MHBjVUs2YmMzOWtUekc4VDRudS1pNHVGNDlYQV8tLTdNVkt1WlFLbTNCY3RtS0F5OTREWEhNZEJGcDZ6UnhOaVBUeHNBT0VzNWhfMDR0Z1VZSkdCVW1Ka1JuUQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "watchyourfriendlyneighborhoodspidermanseason2ondisney",
@@ -2689,6 +2767,33 @@
       "id": "avengersvsdoctordoomshort202643shortaction",
       "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.3 | Short, Action",
       "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.3 | Short, Action IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-12T01:03:08+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersvsdoctordoomshort202642shortaction",
+      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.2 | Short, Action",
+      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.2 | Short, Action IMDb",
       "coverage_tags": [
         "Ratings & Reviews",
         "IMDb"
@@ -3593,102 +3698,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMid0FVX3lxTFBwaXQtY0lSOW1QWEdUNXFuUk91MnpfMWcyUEJ3ZF9pMl9kTHpXVWJGVlZlVDZWbHgtM1NZWFlYX1ZhNFFBRUhXdTdROTVPQlNBTkFhenJYd1BKN3Y5eV85Mk5FNTJjaGx6N0FyVjdPaUdsX05mR3Vn",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayavengersdoomsdaymovieclipdidyoudothisvictor",
-      "title": "Avengers: Doomsday: Avengers: Doomsday: Movie Clip - Did You Do This Victor",
-      "summary": "Avengers: Doomsday: Avengers: Doomsday: Movie Clip - Did You Do This Victor Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDbEpmQzJNcjlra2ExZlJoem5qZG03SlBUb2dRbHMzZ0RmZVlzVlJPcDFKSnhlNFd1NHBGbVZrM215UXlzZmZCeVZZdUE3TmtrSDdSV1BoT0lXWS1sTTlIUXpSMUJZWWtnb3EteHZrX05meGtDM1FJQ2J3?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Trailers",
-      "published_at": "2026-12-08T19:19:20+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiekFVX3lxTFBDbEpmQzJNcjlra2ExZlJoem5qZG03SlBUb2dRbHMzZ0RmZVlzVlJPcDFKSnhlNFd1NHBGbVZrM215UXlzZmZCeVZZdUE3TmtrSDdSV1BoT0lXWS1sTTlIUXpSMUJZWWtnb3EteHZrX05meGtDM1FJQ2J3",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "8mcumoviesthatare1010masterpieces",
-      "title": "8 MCU Movies that Are 10/10 Masterpieces",
-      "summary": "8 MCU Movies that Are 10/10 Masterpieces Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1odHFHSS1pOWg5ZmVoZUltT3FnVk4yN2xpY1VtQ1piSzZvY3ktc240OFlSNTRheFg1TkFSelRmbThKNEFJZzcwTGp2aUhxQWlKS2gxQmRMbw?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Marvel",
-      "published_at": "2026-12-08T19:00:12+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiV0FVX3lxTE1odHFHSS1pOWg5ZmVoZUltT3FnVk4yN2xpY1VtQ1piSzZvY3ktc240OFlSNTRheFg1TkFSelRmbThKNEFJZzcwTGp2aUhxQWlKS2gxQmRMbw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "spidermanistheclearstarofmarvels2027movietvreleaseslate",
-      "title": "Spider-Man Is The Clear Star Of Marvel’s 2027 Movie & TV Release Slate",
-      "summary": "Spider-Man Is The Clear Star Of Marvel’s 2027 Movie & TV Release Slate The Direct",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbEJ2NW5vQk5rUlhjajNWZXkxcGhUNHJPUjhSOWlOd3dDYlcwYVZSUTBJc0FHRmNyRFBDQlNROUVMdFdWbzhsM2N4eUd1ZWxycWxqbDRfWmd6QkdpRmFrbm05RVJianFIRUZqRkh3?oc=5",
-      "source": "The Direct",
-      "source_id": "the_direct",
-      "category": "Movies",
-      "published_at": "2026-12-08T16:17:45+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man"
-      ],
-      "related_characters": [
-        "Spider-Man"
-      ],
-      "external_id": "CBMibkFVX3lxTFBVbEJ2NW5vQk5rUlhjajNWZXkxcGhUNHJPUjhSOWlOd3dDYlcwYVZSUTBJc0FHRmNyRFBDQlNROUVMdFdWbzhsM2N4eUd1ZWxycWxqbDRfWmd6QkdpRmFrbm05RVJianFIRUZqRkh3",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "hughjackmanseeminglyconfirmedforavengersdoomsdaybyblackpantherstar",
-      "title": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star",
-      "summary": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84Z2NfRUZhNkw2LWh3b0pPWHo1Qnk2REViMjAzZXRMenVIRTlPUEhpNm1ZN0JIREtUNjVNTHZ1c1hCUk1Cc0FTbUFrZHdpTGN0eHJJUDctZkM5ZUZmbnU1UXNn?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-08T15:07:15+00:00",
-      "status": "reported",
-      "tags": [
-        "Black Panther",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Black Panther",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTE84Z2NfRUZhNkw2LWh3b0pPWHo1Qnk2REViMjAzZXRMenVIRTlPUEhpNm1ZN0JIREtUNjVNTHZ1c1hCUk1Cc0FTbUFrZHdpTGN0eHJJUDctZkM5ZUZmbnU1UXNn",
       "synopsis": "",
       "synopsis_status": "pending"
     }
