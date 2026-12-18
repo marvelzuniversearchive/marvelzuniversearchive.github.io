@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:32:51.500726+00:00",
+  "generated_at": "2026-12-18T22:26:11.503526+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,27 +26,50 @@
   "article_count": 150,
   "articles": [
     {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
+      "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
+      "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start",
+      "summary": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start Deadline",
+      "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
+      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
       "category": "Marvel",
-      "published_at": "2026-12-18T17:01:10+00:00",
+      "published_at": "2026-12-18T21:01:00+00:00",
       "status": "reported",
       "tags": [
-        "Iron Man"
+        "Avengers",
+        "Doom"
       ],
       "related_characters": [
-        "Iron Man"
+        "Avengers",
+        "Doom"
       ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "external_id": "CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaycameosnoshowssurprisegueststonotableabsences",
+      "title": "‘Avengers: Doomsday’ Cameos & No-Shows: Surprise Guests To Notable Absences",
+      "summary": "‘Avengers: Doomsday’ Cameos & No-Shows: Surprise Guests To Notable Absences Deadline",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTN3ZVVvQ0RmZjZMSnc4ZldYTDVuU1FNOVBUMHU5TFY5Vm5qd2RIOGI3X2pFTDNnMnd0VjNKa3FqVHFMd2tvNU1GN2EwZTdiYThMLXJweGNRaVl0QmFPa01YQlRkYTBvRnQxcUxvV003TUhoTWpkX09OYW5TenItZVZxREZhUQ?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
+      "category": "Marvel",
+      "published_at": "2026-12-18T18:24:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMihgFBVV95cUxPUTN3ZVVvQ0RmZjZMSnc4ZldYTDVuU1FNOVBUMHU5TFY5Vm5qd2RIOGI3X2pFTDNnMnd0VjNKa3FqVHFMd2tvNU1GN2EwZTdiYThMLXJweGNRaVl0QmFPa01YQlRkYTBvRnQxcUxvV003TUhoTWpkX09OYW5TenItZVZxREZhUQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -63,7 +86,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-18T16:59:09+00:00",
+      "published_at": "2026-12-18T17:38:03+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four"
@@ -72,6 +95,52 @@
         "Fantastic Four"
       ],
       "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-18T17:28:05+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "msmarvelseason1",
+      "title": "Ms. Marvel: Season 1",
+      "summary": "Ms. Marvel: Season 1 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-18T17:13:38+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -263,31 +332,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-18T03:42:27+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "avengersdoomsdayrussosqawhosmoreevildoomorthanos",
       "title": "'Avengers: Doomsday' Russos Q&A: Who's More Evil..Doom or Thanos?",
       "summary": "'Avengers: Doomsday' Russos Q&A: Who's More Evil..Doom or Thanos? Deadline",
@@ -334,6 +378,31 @@
         "Doom"
       ],
       "external_id": "CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-18T03:16:44+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -435,27 +504,6 @@
       "external_id": "CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA",
       "synopsis": "",
       "synopsis_status": "pending"
-    },
-    {
-      "id": "msmarvelseason1",
-      "title": "Ms. Marvel: Season 1",
-      "summary": "Ms. Marvel: Season 1 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-17T21:39:50+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiW0FVX3lxTE9iWTFIc1hna3lNWWFPeGlhenppeUxkSy0xTm96YTgtVjRBYmxBYTFVVGY3NVdsZFlGOEFUWEJRb0FvQ1g1aS1kRVcwRHVIZG5lc2pCbXBSOTlxdHc",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "boxofficeavengersdoomsdaycrosses100millioninternationallyonopeningday",
@@ -1637,7 +1685,7 @@
       "source": "IGN",
       "source_id": "ign",
       "category": "Marvel",
-      "published_at": "2026-12-16T01:02:37+00:00",
+      "published_at": "2026-12-16T01:02:00+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -3709,48 +3757,6 @@
       "external_id": "CBMi8gJBVV95cUxNSU9heFhFVVJuTFBkc0lTV3RuYVd5X3hwZEdKS1c0Q1J5T0MwWWRsdldfQ2pNal9hS3VFYTVvejN1T25qaHJIT1Itd1lOMDNINUtuZTJPazVxdlVhOXdlQVRCRkFqNkxxTHFldkliUk9CWUpGa0E3RHhTYXlwV2xya3lxWm14TFc2Wi1fWlN0RVZX",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdayofficiallyconfirmsanothermcuherosreturn8daysbeforerelease",
-      "title": "Avengers: Doomsday Officially Confirms Another MCU Hero's Return 8 Days Before Release",
-      "summary": "Avengers: Doomsday Officially Confirms Another MCU Hero's Return 8 Days Before Release Comic Book Resources",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Marvel",
-      "published_at": "2026-12-10T21:48:04+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiigFBVV95cUxNQi1Sb29UTXNvMFpYSThOdy1xcWdqT0htekNaTDltUXQ3VktaTE83S0xxVUsydzc3Z01SczR4N2dnSVZOTldUd1FvSVZGemp0dzMwTGJZQ0pmZ3dzSk9WWjZFMzRudEhqQmptLWMwMWhiT1V0ZmdVcl9TeTRpNEtxUzhrZ2g0UHBSb2c",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "indianajonesandthecultoftheimpalerbeginsaneweraofindianajonesstorytellingatmarve",
-      "title": "‘Indiana Jones and the Cult of the Impaler’ Begins a New Era of ‘Indiana Jones’ Storytelling at Marvel Comics",
-      "summary": "‘Indiana Jones and the Cult of the Impaler’ Begins a New Era of ‘Indiana Jones’ Storytelling at Marvel Comics Marvel.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXlfU0wtRHZYbFRFTVBYa1BPazh5d3VlbXRzX1kzQm95YzNYZnZyc01rOEZEU2k2TzNSYzI5eEE4U2NtYTNaQlJwUVJWVG1QZzRHak5nUVhxNWhtRXdORy1mQUNLZHRkZVdaci0waTRkb0Zia3JzOHExbEZMTVkwOElzOWZEWmJHTm9TMm4zamFoT0VadUtVU0xkcTZvNlIwZTU1bVRaYktjdlhhSFNVOHhZbTVMdnJE?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Comics",
-      "published_at": "2026-12-10T21:35:51+00:00",
-      "status": "official",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiuAFBVV95cUxPYXlfU0wtRHZYbFRFTVBYa1BPazh5d3VlbXRzX1kzQm95YzNYZnZyc01rOEZEU2k2TzNSYzI5eEE4U2NtYTNaQlJwUVJWVG1QZzRHak5nUVhxNWhtRXdORy1mQUNLZHRkZVdaci0waTRkb0Zia3JzOHExbEZMTVkwOElzOWZEWmJHTm9TMm4zamFo",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
