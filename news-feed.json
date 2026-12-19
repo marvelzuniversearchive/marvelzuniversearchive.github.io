@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:46:56.656806+00:00",
+  "generated_at": "2026-12-19T12:53:47.322837+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -38,7 +38,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T01:44:06+00:00",
+      "published_at": "2026-12-19T01:44:44+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -88,7 +88,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T01:20:10+00:00",
+      "published_at": "2026-12-19T01:22:38+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -457,6 +457,33 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "avengersdoomsdaysrottentomatoesaudiencescoreunveiledfollowinghistoricmcurecord",
+      "title": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record",
+      "summary": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-18T14:08:20+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviewscores",
       "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
       "summary": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores IMDb",
@@ -505,6 +532,31 @@
         "Doom"
       ],
       "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-18T06:43:43+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -582,31 +634,6 @@
         "Doom"
       ],
       "external_id": "CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-18T03:16:44+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -760,6 +787,24 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "everyupcomingmarvelmoviefullmcuphase6listbeyond",
+      "title": "Every Upcoming Marvel Movie: Full MCU Phase 6 List (& Beyond)",
+      "summary": "Every Upcoming Marvel Movie: Full MCU Phase 6 List (& Beyond) ScreenRant",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PX0F3aVZhN01IWl9GOFRGeFZiVEpFakhza1o2dGdTanVXTl9mWUFDNF84NV8wcFlzRlJhenVYZ0lITGpvMDg5TmhfbjAycHlKV0FLN0YzZk1OOUpXX2x4aS1kV3F1OGozaHlXOGZUTUZYVFE?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Movies",
+      "published_at": "2026-12-17T15:31:04+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMic0FVX3lxTE9PX0F3aVZhN01IWl9GOFRGeFZiVEpFakhza1o2dGdTanVXTl9mWUFDNF84NV8wcFlzRlJhenVYZ0lITGpvMDg5TmhfbjAycHlKV0FLN0YzZk1OOUpXX2x4aS1kV3F1OGozaHlXOGZUTUZYVFE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "avengersendgameencore",
       "title": "Avengers Endgame: Encore",
       "summary": "Avengers Endgame: Encore Rotten Tomatoes",
@@ -832,6 +877,27 @@
         "Doom"
       ],
       "external_id": "CBMi5AFBVV95cUxOcUYzTVhsOFE5MUNkUmNITWxJclRYZlRFOXAzWnloRVdkRHF3aTA4ZHMzcFJONktHWEVSYjNVU2drbFA2Vmp0ajV4QmFrMi1ycDAtQnFON3FINF9XS2VXYjhrV1VpRlItRkNKVW9uSXpDS0JoR2ZSMGl1QkVXb2hac0FNbzludFpjVUpmX2czcVhw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "all39marvelmcumoviesranked",
+      "title": "All 39 Marvel MCU Movies Ranked",
+      "summary": "All 39 Marvel MCU Movies Ranked Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXJYTG1zWlRjUThKLTVWYkFXSU9Pd1JQNlh4NW8wbTZGQjJkcVIyREY0eC1VMkIyNG56NVBrV2taVDVsYk9qejJzeWxUeFZ1ZWd2Wkl4VnVsMWExeXE5ZTJYd0dsZ2VCXzVpT3hjS18tXzlsNklkaTNqdFZsUm0zT0tEbEVDRjJfeGUyeUxJLWo?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMikAFBVV95cUxOcXJYTG1zWlRjUThKLTVWYkFXSU9Pd1JQNlh4NW8wbTZGQjJkcVIyREY0eC1VMkIyNG56NVBrV2taVDVsYk9qejJzeWxUeFZ1ZWd2Wkl4VnVsMWExeXE5ZTJYd0dsZ2VCXzVpT3hjS18tXzlsNklkaTNqdFZsUm0zT0tEbEVDRjJfeGUyeUxJLWo",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3703,85 +3769,6 @@
         "Doom"
       ],
       "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersvsdoctordoomshort202640shortaction",
-      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.0 | Short, Action",
-      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.0 | Short, Action IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-12T01:03:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersvsdoctordoomshort202641shortaction",
-      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.1 | Short, Action",
-      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.1 | Short, Action IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-12T01:03:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "marvelfansdubvanessakirbythenewmarkruffaloandtomhollandafterseeminglydroppingado",
-      "title": "Marvel Fans Dub Vanessa Kirby the ‘New’ Mark Ruffalo and Tom Holland After Seemingly Dropping a ‘Doomsday’ Spoiler",
-      "summary": "Marvel Fans Dub Vanessa Kirby the ‘New’ Mark Ruffalo and Tom Holland After Seemingly Dropping a ‘Doomsday’ Spoiler IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PVzdMTTgzWlhTWlhPbFl6VGZTVVJqSTR0WFBka3dtakVpa0tpaXJQbC1wSjVlVFA1NEswdUJZYlVaWjhOT1NMZVpuZTNSQW9uSGREU01YeHpwM0F1OHQzYXRfM212UQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-11T23:26:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Doom"
-      ],
-      "related_characters": [
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE9PVzdMTTgzWlhTWlhPbFl6VGZTVVJqSTR0WFBka3dtakVpa0tpaXJQbC1wSjVlVFA1NEswdUJZYlVaWjhOT1NMZVpuZTNSQW9uSGREU01YeHpwM0F1OHQzYXRfM212UQ",
       "synopsis": "",
       "synopsis_status": "pending"
     }
