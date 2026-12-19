@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:24:30.453075+00:00",
+  "generated_at": "2026-12-19T23:15:02.109048+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,31 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "firsttimewatchingxmendaysoffuturepastgroupreaction",
+      "title": "FIRST TIME WATCHING!!! X-Men: Days of Future Past | Group Reaction",
+      "summary": "FIRST TIME WATCHING!!! X-Men: Days of Future Past | Group Reaction IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16R1ZNeXNXSWI1NDMtN0lUbEtrYjRlMDFUallXclRkdmJnbWFMa0ZTNkIyTXlnRGtLRU1ER2lEMVU0bkxnMmVoR2xEVW5jcjhlOWpQZVFmWnhxbXc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-19T20:26:31+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiW0FVX3lxTE16R1ZNeXNXSWI1NDMtN0lUbEtrYjRlMDFUallXclRkdmJnbWFMa0ZTNkIyTXlnRGtLRU1ER2lEMVU0bkxnMmVoR2xEVW5jcjhlOWpQZVFmWnhxbXc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "avengersdoomsdayfliestorecord180mopeningdaytoppingspidermanbrandnewday",
       "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
@@ -194,7 +219,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T13:24:34+00:00",
+      "published_at": "2026-12-19T13:27:44+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -219,7 +244,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T01:52:03+00:00",
+      "published_at": "2026-12-19T01:54:15+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -407,6 +432,31 @@
         "Doom"
       ],
       "external_id": "CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-18T22:18:39+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -712,31 +762,6 @@
         "Doom"
       ],
       "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-18T06:43:43+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3748,27 +3773,6 @@
         "Doom"
       ],
       "external_id": "CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAx",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "mcufilms",
-      "title": "MCU Films",
-      "summary": "MCU Films IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiTkFSY0V4WXdhOW9mOTMwbnFkVHpVWDQwYWtwT3FINC0xTzE2blYwUXluUkdXdEttVHJXV3FVaF9CQzdxNU90bEtYNFM1WHJkTm9ZY2swRXpxUFlYY0NNdzdDdw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-13T01:00:58+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiY0FVX3lxTFBiTkFSY0V4WXdhOW9mOTMwbnFkVHpVWDQwYWtwT3FINC0xTzE2blYwUXluUkdXdEttVHJXV3FVaF9CQzdxNU90bEtYNFM1WHJkTm9ZY2swRXpxUFlYY0NNdzdDdw",
       "synopsis": "",
       "synopsis_status": "pending"
     }
