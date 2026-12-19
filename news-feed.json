@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:26:11.503526+00:00",
+  "generated_at": "2026-12-19T01:29:11.065814+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,111 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "avengersdoomsday",
+      "title": "Avengers: Doomsday",
+      "summary": "Avengers: Doomsday Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-19T00:14:18+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "meetthecastofavengersdoomsdayfromdoctordoomtothexmen",
+      "title": "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men",
+      "summary": "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men Marvel.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA?oc=5",
+      "source": "Marvel",
+      "source_id": "marvel",
+      "category": "Casting",
+      "published_at": "2026-12-18T23:19:10+00:00",
+      "status": "official",
+      "tags": [
+        "Avengers",
+        "X-Men",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "X-Men",
+        "Doom"
+      ],
+      "external_id": "CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdayisnowthelowestratedmcufilmwhatthismeansforitsboxofficerun",
+      "title": "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run",
+      "summary": "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Movies",
+      "published_at": "2026-12-18T23:11:30+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfour2015",
+      "title": "Fantastic Four (2015)",
+      "summary": "Fantastic Four (2015) Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-18T22:41:14+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four"
+      ],
+      "related_characters": [
+        "Fantastic Four"
+      ],
+      "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
       "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start",
       "summary": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start Deadline",
@@ -46,6 +151,28 @@
         "Doom"
       ],
       "external_id": "CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "samuelljacksonisconfusedbythelackofnickfuryinavengersfilmstheyknowhowifeelabouti",
+      "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
+      "summary": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’ Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhNZmlTaEV2LXU0eDJPZ016REFpQnZfSXRIT05rYTNSeHlMdjNMZGIzXzJiSUU2UWpjMHNmN3pVZ0xHbDJUVkV5c0dYM0Z0VXItWnMxSUxpbjNMaVRBbnNTUjNNWEJqWWNFTlc1OU9ER2c4QnBSU04yTjQyY0JEb0tKaVVrRWJFUlE?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-18T20:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMiigFBVV95cUxQbmhNZmlTaEV2LXU0eDJPZ016REFpQnZfSXRIT05rYTNSeHlMdjNMZGIzXzJiSUU2UWpjMHNmN3pVZ0xHbDJUVkV5c0dYM0Z0VXItWnMxSUxpbjNMaVRBbnNTUjNNWEJqWWNFTlc1OU9ER2c4QnBSU04yTjQyY0JEb0tKaVVrRWJFUlE",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -74,31 +201,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "fantasticfour2015",
-      "title": "Fantastic Four (2015)",
-      "summary": "Fantastic Four (2015) Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-18T17:38:03+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four"
-      ],
-      "related_characters": [
-        "Fantastic Four"
-      ],
-      "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "ironman2",
       "title": "Iron Man 2",
       "summary": "Iron Man 2 Rotten Tomatoes",
@@ -111,7 +213,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-18T17:28:05+00:00",
+      "published_at": "2026-12-18T17:16:42+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -3658,105 +3760,6 @@
       "external_id": "CBMilgFBVV95cUxQZHBJdlJZTmFlOXBsWVpObGdMbjAxRHBaWTU5Vkd0cTNFXzlDR1h6b2xQRWtENk1xSW5JdDM5SXZvZEJBQVZjRmlkXzdJV2syQlNkeXNjdjhNeTNDb3hObkdld0dub0ZoeGJsU2w0SzNpdzNkU0JvblFMaXFaNXFIYmJydHVYM2JtTDViNnNuRlNF",
       "synopsis": "",
       "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayisbreakinga14yearavengersmovietradition",
-      "title": "Avengers: Doomsday Is Breaking A 14-Year Avengers Movie Tradition",
-      "summary": "Avengers: Doomsday Is Breaking A 14-Year Avengers Movie Tradition ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2IzTmc1dl9BOEYtWFdJOHBZb2h4Q3FEX1JnekVwWEFpRjVkV3BZTC1mUXFnb1dta1RKU3ZzNDhONy14clczbFRPMHlVWGJVMXlsQjhfcDAxYjlUdjJCckhGZFhpQ1FUS3UwNlBFVURNREdleGxUaHJBN0kwSWl2alZB?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Movies",
-      "published_at": "2026-12-11T13:00:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiggFBVV95cUxNZ2IzTmc1dl9BOEYtWFdJOHBZb2h4Q3FEX1JnekVwWEFpRjVkV3BZTC1mUXFnb1dta1RKU3ZzNDhONy14clczbFRPMHlVWGJVMXlsQjhfcDAxYjlUdjJCckhGZFhpQ1FUS3UwNlBFVURNREdleGxUaHJBN0kwSWl2alZB",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdayaddsimanvellaniasmsmarvelassemblingyoungavengersteam",
-      "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
-      "summary": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tWXJxRzN5N2FSVGFmcW1obnVEWk5Na1daTkttUkY2dGNnWjFYbDR6b1hrNnRfbzVQWmFxVVY4Zm9yT091LVlDX1R6U05Lc2tUT1A5c2ZmRkJ6LWZMQ3loVFJWVmZnZw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-11T06:52:59+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE8tWXJxRzN5N2FSVGFmcW1obnVEWk5Na1daTkttUkY2dGNnWjFYbDR6b1hrNnRfbzVQWmFxVVY4Zm9yT091LVlDX1R6U05Lc2tUT1A5c2ZmRkJ6LWZMQ3loVFJWVmZnZw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "dunepartthreescreeningsbeingremovedtomakeroomforavengersdoomsdayaheadofboxoffice",
-      "title": "‘Dune: Part Three’ screenings being REMOVED to make room for ‘Avengers: Doomsday’ ahead of box office cla",
-      "summary": "‘Dune: Part Three’ screenings being REMOVED to make room for ‘Avengers: Doomsday’ ahead of box office cla The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPa1o5Z2thZ1RRY0d4WWVxbXVtOENJN3BBN2Fvb2FXYnRfTDVoYVFzRkxLUjBWdk5pbE5zVHhFcG55T3E5OFVxZEd1Z2pENzlwbnI5UjFWYl9vTFJlMGpmVlAwYmZPQS1MSjBQbmNlVG1welY3SnpZNlAxVkNHVWM2LURjeVIxUWp2aVVEdzRmRG5hNW5rSzZnNmUtUmVuLVRoNzNqMjhNck5nWDFWdFd5TW1kd21rMk5FSHhsR21nc29QUHk1Y0Z6WUoweGtya3cxTGN6LXp3VWZOUzRRS1ZLb180U2x1RTVzQUF5WC1vY2hJSGIxX0dJc0pwa2htTEdPMXZDUEc0YTlpc1lFLWRFazBnRmFGZU1kbkNWcExCa0VKV0FVSU9La0llUzFreDFTT2fSAbcCQVVfeXFMTVNCSWV5NjdSLTN0OEZRRFlDT3lmbEpncV9ndXc0c2xXY0lKbllCTHdMcEozOGJXYlpBUW9XWVFQUDN4bjlhVXpHbE1SbFBrTjhkSmZvWnYyYzBlUVN6WlhkNGstcDBIeUpQZkpWbk9lQV9xdlJpUklHSVVoOHhhZk9La3oteUNhQTdWZk5PS1FvTEVkbnZHMjZ1N2xxY2Y2QTZKR010LUhqUE5qUkVIY2xPWTgxaHphSzVOZ0JUbnIwU1REdDNCS013aGpDWmhEcXVEbEZ4Vi12WklIUEppSDJvLXR1R0oyTVZwMW1pTVJBRXhOU2FPbElSanZzdkdpcFdiRktLRVExSXBGM1BiRWlpNHdvMUN6WENkbVRKaTUyaVN6Nmh6cWtGVTdXSEhfQTFNNGRSLUk?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Movies",
-      "published_at": "2026-12-11T05:02:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMisgJBVV95cUxPa1o5Z2thZ1RRY0d4WWVxbXVtOENJN3BBN2Fvb2FXYnRfTDVoYVFzRkxLUjBWdk5pbE5zVHhFcG55T3E5OFVxZEd1Z2pENzlwbnI5UjFWYl9vTFJlMGpmVlAwYmZPQS1MSjBQbmNlVG1welY3SnpZNlAxVkNHVWM2LURjeVIxUWp2aVVEdzRmRG5h",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingrobertdowneyjrandchrisevansstarrereyesrs200crorema",
-      "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer eyes Rs 200 crore mark; cl",
-      "summary": "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer eyes Rs 200 crore mark; cl The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNSU9heFhFVVJuTFBkc0lTV3RuYVd5X3hwZEdKS1c0Q1J5T0MwWWRsdldfQ2pNal9hS3VFYTVvejN1T25qaHJIT1Itd1lOMDNINUtuZTJPazVxdlVhOXdlQVRCRkFqNkxxTHFldkliUk9CWUpGa0E3RHhTYXlwV2xya3lxWm14TFc2Wi1fWlN0RVZXa0JBYV9SckRKOERaaHJwUDdCaXJ4azM3X28zLXluckx5TUZoRjU1R3hvV1RXelRwOGszYVJLUHJKTFdQbmdLcjlFSnlrV0ltb1FCM0g2R3c2MC0ydEtRRGRRZUdlSFhBZ05MRzdwUkNTNF9KWnRYWmVzOUtxT1FhUF8wZFZ2dlBsdEUzeEJ6NmlzTmRRbG1rMzRnWURCbUxINks0bDMzcHY0WHpBaWllZ3hZNEFDMno2ZTlFZW51ZzRmMjZETDlQdWZ1NENXVVA0cDNaa2gwVHZlUVlhM0hkc1Q1MXRFUzd30gH3AkFVX3lxTE9maXlubjc2QS1lVmhlN2dUR25RbEJuRVJxOVFScWRBQ1ptaGdfOGRpaHh4NWJ1WjA0OE5aSE45aE55YkZZV1d4cXIweTRNYy1WZnIzeXlSemhwUG53aFNkdmxRdVFWNWctYllSWE1GR2ZDR3ZJTG1QeFlSNFphbnB4WjFQN0otaVMyMGR3NWQ3YWZ1UmxoSlBfV2pqcHYtUF9pVUphMmlSUlZnaG1VT214Y3MwRVBMOEpUZTVxZ1FGQW9famk1a2F4RG9aTXZqNjZqalBiejNqY25iazRaTWhTVkFHWkNuWGdvYXBRek9RaEYwMTJZWFdDT0RpNThUbUlsOTFVS3NLaWtxUFpvU0RrOV9XVGw0YWtOeUhLU0stYWZuME5ENEVHOHNLei02N0lneTljaUVYTDl4Z0V3T0UwcjhKRE9PbGNvRjBENk5jREswYnVBOXp4M0ZIM0MzTkhhYURnOEZ0dnJSWW9ITHY5bjc1TmtmNA?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Marvel",
-      "published_at": "2026-12-11T03:43:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi8gJBVV95cUxNSU9heFhFVVJuTFBkc0lTV3RuYVd5X3hwZEdKS1c0Q1J5T0MwWWRsdldfQ2pNal9hS3VFYTVvejN1T25qaHJIT1Itd1lOMDNINUtuZTJPazVxdlVhOXdlQVRCRkFqNkxxTHFldkliUk9CWUpGa0E3RHhTYXlwV2xya3lxWm14TFc2Wi1fWlN0RVZX",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
