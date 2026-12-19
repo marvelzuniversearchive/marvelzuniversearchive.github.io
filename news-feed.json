@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:53:47.322837+00:00",
+  "generated_at": "2026-12-19T17:25:09.043950+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,58 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "everymajormarvelcharactermissingfromavengersdoomsday",
+      "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
+      "summary": "Every Major Marvel Character Missing From Avengers: Doomsday IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-19T16:10:38+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-19T13:24:51+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "xmen",
       "title": "X-Men",
@@ -72,31 +124,6 @@
         "Fantastic Four"
       ],
       "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-19T01:22:38+00:00",
-      "status": "reported",
-      "tags": [
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Iron Man"
-      ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -203,6 +230,30 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "samuelljacksononmissingavengersdoomsdayandendgamewtf",
+      "title": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF",
+      "summary": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-18T23:11:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRj",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -533,7 +584,7 @@
       ],
       "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "xmen97season2",
@@ -558,7 +609,34 @@
       ],
       "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaycastofficiallyaddsimanvellaniasmsmarvel",
+      "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
+      "summary": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lUVlrbS1XQ1dEQkNrdWdYT1dtMGtFdlpnSGJpX09YeFZCODZ1SnprMFJlcmJZYWpuUVdVX1g1cFgyM091T1FSZUhlOWNBRDRCZEE?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-12-18T06:05:54+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiUkFVX3lxTE9lUVlrbS1XQ1dEQkNrdWdYT1dtMGtFdlpnSGJpX09YeFZCODZ1SnprMFJlcmJZYWpuUVdVX1g1cFgyM091T1FSZUhlOWNBRDRCZEE",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaycastplayshilariousmostlikelytogameaheadoftonightspreviews",
@@ -3668,87 +3746,6 @@
       "id": "avengersvsdoctordoomshort202649shortaction",
       "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.9 | Short, Action",
       "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.9 | Short, Action IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-12T01:03:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersvsdoctordoomshort202644shortaction",
-      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.4 | Short, Action",
-      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.4 | Short, Action IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-12T01:03:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersvsdoctordoomshort202643shortaction",
-      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.3 | Short, Action",
-      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.3 | Short, Action IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-12T01:03:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiT0FVX3lxTE12b3JZRFpzRFg2Z3hwNi1rdWNVUFB6WDNEZmdpYXhEUExnb2syQVFMcWVsaG45Vng4NWRPWVkwVkJNc092cTQ1X0VnNmJ6d00",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersvsdoctordoomshort202642shortaction",
-      "title": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.2 | Short, Action",
-      "summary": "Avengers vs Doctor Doom (Short 2026) ⭐ 4.2 | Short, Action IMDb",
       "coverage_tags": [
         "Ratings & Reviews",
         "IMDb"
