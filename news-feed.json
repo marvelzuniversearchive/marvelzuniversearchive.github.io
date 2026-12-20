@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:15:02.109048+00:00",
+  "generated_at": "2026-12-20T01:57:23.462964+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -219,7 +219,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T13:27:44+00:00",
+      "published_at": "2026-12-19T13:28:55+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -244,7 +244,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T01:54:15+00:00",
+      "published_at": "2026-12-19T02:05:23+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
