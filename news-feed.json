@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:35:50.938179+00:00",
+  "generated_at": "2026-12-20T13:46:41.023241+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -72,6 +72,33 @@
         "Iron Man"
       ],
       "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaytheresacomicsexplanationforthatweirdvibebetweennamorandsuestorm",
+      "title": "‘Avengers: Doomsday’: There’s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm",
+      "summary": "‘Avengers: Doomsday’: There’s a Comics Explanation for That Weird Vibe Between Namor and Sue Storm IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UbEg1eXdFaENNc0NwOEhvdW5ZbFNHVmE2Q0lPSzVQelhoMUcwLXFXaVpBVTJPNjQ4YVViZFpfUy02b19KX0FnS2tfVG4tNUhWWUtfaU13QW85RlIxaWIyTXFzRzB2QQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-20T03:22:40+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZkFVX3lxTE9UbEg1eXdFaENNc0NwOEhvdW5ZbFNHVmE2Q0lPSzVQelhoMUcwLXFXaVpBVTJPNjQ4YVViZFpfUy02b19KX0FnS2tfVG4tNUhWWUtfaU13QW85RlIxaWIyTXFzRzB2QQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -332,6 +359,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "actorsinboththemcuandmonsterverse",
+      "title": "Actors in Both the MCU and MonsterVerse",
+      "summary": "Actors in Both the MCU and MonsterVerse IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zaGdHU2VuODB6SmZJWFQ1aUpfU2w3VTFNbmM2YlRsU3AybWg5QS1hQWN3aWZLVk1QRjZkd2s5SUNOLXJ1NmlneUdEdG5QMXhiX184SFR6ckh0MjRnSFExcGloZzI?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-19T00:28:35+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZEFVX3lxTE1zaGdHU2VuODB6SmZJWFQ1aUpfU2w3VTFNbmM2YlRsU3AybWg5QS1hQWN3aWZLVk1QRjZkd2s5SUNOLXJ1NmlneUdEdG5QMXhiX184SFR6ckh0MjRnSFExcGloZzI",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengersdoomsday",
       "title": "Avengers: Doomsday",
       "summary": "Avengers: Doomsday Rotten Tomatoes",
@@ -408,7 +456,7 @@
       ],
       "external_id": "CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayisnowthelowestratedmcufilmwhatthismeansforitsboxofficerun",
@@ -483,7 +531,7 @@
       ],
       "external_id": "CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayaudiencereviewstheavengersshineinamovieaschaoticasthemultiverse",
@@ -510,7 +558,7 @@
       ],
       "external_id": "CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
@@ -626,6 +674,24 @@
         "Doom"
       ],
       "external_id": "CBMingFBVV95cUxOdW90cmJmTV9xcVo5WGtxbnlKRTd1b2p5T1VuZEl3WUFya1BWNjhxdDlxTC1PaVFTZTFEUWFWNm9hWVltV2trV3NVd2JYMnotODVSeURqNnZPVGVxSlFfcDhOWlcyYVNtbzIyTGc1YnJiZFdHLVRfVFVNZnlCS0xaQ3pWenpKeEdHYXlHTVJJZHpD",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "upcomingnewmarvelmoviesfor2027andbeyond",
+      "title": "Upcoming New Marvel Movies for 2027 and Beyond",
+      "summary": "Upcoming New Marvel Movies for 2027 and Beyond IGN",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlJhZGYtR1RlQmNxbDRDNnZIOHhjaENhQ3lmb1piRmFHSHFtaExvZEE3b3dLX1lwdDNCNFozOU5nRS1lVWV2SE1lVFlMSGJiNGlFSHJ4aXpxT1BfMGtHRjdNX2o4RVdfMlA4b2RHYkxpbkVIQzVrdmxoUl9zVHlJNXRMQzRUbEVNSk1UWmR0blJ3Zw?oc=5",
+      "source": "IGN",
+      "source_id": "ign",
+      "category": "Marvel",
+      "published_at": "2026-12-18T15:54:06+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMikgFBVV95cUxNMlJhZGYtR1RlQmNxbDRDNnZIOHhjaENhQ3lmb1piRmFHSHFtaExvZEE3b3dLX1lwdDNCNFozOU5nRS1lVWV2SE1lVFlMSGJiNGlFSHJ4aXpxT1BfMGtHRjdNX2o4RVdfMlA4b2RHYkxpbkVIQzVrdmxoUl9zVHlJNXRMQzRUbEVNSk1UWmR0blJ3",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1159,33 +1225,25 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaychinaboxofficebeatsspidermanbrandnewdayscores2ndbiggesthollywood",
-      "title": "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-covid!",
-      "summary": "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-covid! IMDb",
+      "id": "themostfrustratingthingaboutmcumoviesaccordingtosebastianstan",
+      "title": "The Most Frustrating Thing About MCU Movies According To Sebastian Stan",
+      "summary": "The Most Frustrating Thing About MCU Movies According To Sebastian Stan IMDb",
       "coverage_tags": [
         "Ratings & Reviews",
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4SHhfVXZpZGNGX2F1TUNXVnBtOURCcU1kRVhrcU5PbUpzQ0ZhVHBjSDAyX1pyNEpkQ05wWTQzdnlXbU1OWFU4UkdjcWFMLS1JNUNuU3o2b2NaaHRzMHpNU213?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SmZFWUJ0SmdnQ2JfV3RxNGhlOFl6VXVWQnhtWE5CWTBZWnk4U0c4UjMwdGhBaG1oSkt5TlhnWGtTaXBRVGRRVzlpNXV6c0p0ZHVPdU1rSzg1OUtuYjFKVlp6T1c?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
-      "category": "Movies",
-      "published_at": "2026-12-17T07:30:00+00:00",
+      "category": "Marvel",
+      "published_at": "2026-12-17T06:27:40+00:00",
       "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTFA4SHhfVXZpZGNGX2F1TUNXVnBtOURCcU1kRVhrcU5PbUpzQ0ZhVHBjSDAyX1pyNEpkQ05wWTQzdnlXbU1OWFU4UkdjcWFMLS1JNUNuU3o2b2NaaHRzMHpNU213",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZEFVX3lxTE02SmZFWUJ0SmdnQ2JfV3RxNGhlOFl6VXVWQnhtWE5CWTBZWnk4U0c4UjMwdGhBaG1oSkt5TlhnWGtTaXBRVGRRVzlpNXV6c0p0ZHVPdU1rSzg1OUtuYjFKVlp6T1c",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayismcuslowestratedeverat44hereareworstreviewedmarvelfilms",
@@ -1212,23 +1270,31 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "themostfrustratingthingaboutmcumoviesaccordingtosebastianstan",
-      "title": "The Most Frustrating Thing About MCU Movies According To Sebastian Stan",
-      "summary": "The Most Frustrating Thing About MCU Movies According To Sebastian Stan IMDb",
+      "id": "avengersdoomsdaychinaboxofficebeatsspidermanbrandnewdayscores2ndbiggesthollywood",
+      "title": "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-covid!",
+      "summary": "Avengers: Doomsday China Box Office: Beats Spider-Man: Brand New Day, Scores 2nd Biggest Hollywood Opening Post-covid! IMDb",
       "coverage_tags": [
         "Ratings & Reviews",
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Nmh0a3JnYzM1VklMMHA3NlljV1pLQnhrY3RTdGNrZmN4SS1UQTlWS0hVbmZ2QVlYSTJKYzRxaE9DRFVCVm1WQjh4ZnNmNmlUYks5dlhKV2lZUFdNUEhZWg?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMTDlodHMyWmpmRFpqOVdhUGhfTGNJSW1QX3JaX1FDc0xlcjRtN3Jua3hLenJ0eXlDOWZucDRSek9aeG1CUTJnOU5EbF9mRnB1cVZLVFlHb1hYd1Ewb2NJcEltdnpnVVE?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-17T06:21:54+00:00",
+      "category": "Movies",
+      "published_at": "2026-12-17T06:25:18+00:00",
       "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiYEFVX3lxTE41Nmh0a3JnYzM1VklMMHA3NlljV1pLQnhrY3RTdGNrZmN4SS1UQTlWS0hVbmZ2QVlYSTJKYzRxaE9DRFVCVm1WQjh4ZnNmNmlUYks5dlhKV2lZUFdNUEhZWg",
+      "tags": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZ0FVX3lxTFBMTDlodHMyWmpmRFpqOVdhUGhfTGNJSW1QX3JaX1FDc0xlcjRtN3Jua3hLenJ0eXlDOWZucDRSek9aeG1CUTJnOU5EbF9mRnB1cVZLVFlHb1hYd1Ewb2NJcEltdnpnVVE",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1311,11 +1377,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfLTF2d0x2eWNGZXBCMUEzUzlCaVpwQ3Bsalc3NXJseHVVRVZ2R1d5Wnp4d3N4cWFscEc1TjhJNGU3QnJvbXpjUkxFZUVaWFlkZUY3MWlxaG5OelhaOXdVUXR5ZWdEdw?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcUUwd2N4anJ1VXp5RzJZZ0F0dmY4R3BWaWNGX0NkVEVTRW1pM3BtNDhhVkk4ZFNPakdQcUFnOWU3UF9QS3FZT3BwNXd2N1l1ODJoZ3lENVVEeHRXYkN5STYyUHg1am9tZ3c?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Ratings",
-      "published_at": "2026-12-17T01:14:06+00:00",
+      "published_at": "2026-12-17T01:13:21+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -1325,9 +1391,9 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiZkFVX3lxTFBfLTF2d0x2eWNGZXBCMUEzUzlCaVpwQ3Bsalc3NXJseHVVRVZ2R1d5Wnp4d3N4cWFscEc1TjhJNGU3QnJvbXpjUkxFZUVaWFlkZUY3MWlxaG5OelhaOXdVUXR5ZWdEdw",
+      "external_id": "CBMiakFVX3lxTE5pcUUwd2N4anJ1VXp5RzJZZ0F0dmY4R3BWaWNGX0NkVEVTRW1pM3BtNDhhVkk4ZFNPakdQcUFnOWU3UF9QS3FZT3BwNXd2N1l1ODJoZ3lENVVEeHRXYkN5STYyUHg1am9tZ3c",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaysinkstomcuslowestrottentomatoesscoreeverat45onnightbeforefirstsh",
@@ -1353,6 +1419,35 @@
         "Doom"
       ],
       "external_id": "CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4z",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "antmansspongecakerecipefromavengersdoomsdayhowtomakeyourownversionathome",
+      "title": "Ant-Man’s Sponge Cake Recipe From ‘Avengers: Doomsday’: How to Make Your Own Version at Home",
+      "summary": "Ant-Man’s Sponge Cake Recipe From ‘Avengers: Doomsday’: How to Make Your Own Version at Home IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCeDdEcEtNWWdaV3ktQmxuSy1GenFSV3hjNFlobVAxNFRQSnNTYng3RnBoSEVOTzRLNHJRZGV3SEhkampxSU9xNjRPbEhLZWluc1AzUzlia2JtdjJKT0ZFWFZsSGlGVXZtSnc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-16T23:12:47+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Ant-Man",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Ant-Man",
+        "Doom"
+      ],
+      "external_id": "CBMiakFVX3lxTFBCeDdEcEtNWWdaV3ktQmxuSy1GenFSV3hjNFlobVAxNFRQSnNTYng3RnBoSEVOTzRLNHJRZGV3SEhkampxSU9xNjRPbEhLZWluc1AzUzlia2JtdjJKT0ZFWFZsSGlGVXZtSnc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2444,11 +2539,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mQlZ2dXBDSVdUbmlOSllwXzNrekhfRVFjQ2VVUGZPM0d1VjluTFpTVVZNN19WUTRsdll5amRVM2hrVmxrSlpBck9ydC0xMXN5U3dMMGZ3NXJSbFc0eXlXSVRaMFh0Q0xxcHFMa3NR?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWlJjMUh3VDh5TlRQemxSaDhSdm9aWFJVdk5hZ2tfSDR5bk5jYVltVkJjSTU1N2ZrWEh5UG0xbUFQaXNLRk45VmVuNExmSDQwY3JIUzlNMkpNSEdPZ0NxSEtoMlBxRldmd3c?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Ratings",
-      "published_at": "2026-12-15T23:50:46+00:00",
+      "published_at": "2026-12-15T23:49:25+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -2458,7 +2553,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMibkFVX3lxTE9mQlZ2dXBDSVdUbmlOSllwXzNrekhfRVFjQ2VVUGZPM0d1VjluTFpTVVZNN19WUTRsdll5amRVM2hrVmxrSlpBck9ydC0xMXN5U3dMMGZ3NXJSbFc0eXlXSVRaMFh0Q0xxcHFMa3NR",
+      "external_id": "CBMiakFVX3lxTE5FWlJjMUh3VDh5TlRQemxSaDhSdm9aWFJVdk5hZ2tfSDR5bk5jYVltVkJjSTU1N2ZrWEh5UG0xbUFQaXNLRk45VmVuNExmSDQwY3JIUzlNMkpNSEdPZ0NxSEtoMlBxRldmd3c",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3672,106 +3767,6 @@
         "Doom"
       ],
       "external_id": "CBMiTkFVX3lxTE0yeExtN1VxSmVJNGxmMi1tNTFFTEd1SEs1ekJtZmZzWFlqRDZvb05QM080NnJpVTh5TTZxcFJvYXpnUE9WMWtueGNtZnJfdw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingmarvelfilmcrossesrs190croreinindiapresales",
-      "title": "Avengers Doomsday advance booking: Marvel film crosses Rs 190 crore in India pre-sales",
-      "summary": "Avengers Doomsday advance booking: Marvel film crosses Rs 190 crore in India pre-sales The Indian Express",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0xuTWo0czkzQ3FjV3hNaUFRNjRXaGNIaTBnY3pEdEh0dWxRWGtxUWhfN01Wazg5Ym1EZFhINURtV3NlQkNPZm5JLWkwcVJVLS1SRmZkWTU4QzBJWW0zLWRDdmhhUnozUE56V2lMeWcxUE1CV2JvWWFTR085cHl0UnFub3l3cTVPZnc1a2M5QVFGbTFWVWc4SVBSbElEczZibEEteEQzdjVsUWNmcnFZLXBIWmZZQlRSaUc1UjJHd3ZHOXdZdWVlXzUzTWhBQWc4bVlHWW9GV2t1UlRuT29XMWR0U2tsaEdy0gHvAUFVX3lxTE1aZ2c0aUJ5Q3ZWeEplM0o2LS1BLTVLbmVrNmhGU1V3SFQ5ZF9OV1J0cU12bWJpSVNzX1BGWmdiVW5wR0F0NV8wd2tsb3VpbUNyaWloc2VFM1pBdFl4dzN1V3JCbTZLYkpQNGlpVHBWTl9QdkpVc29DYWhGbm5tcm1uZndtSzg1WVA5QVJpdFZGT3V2SV9IbHBvMXRWajJmLVdacWtmSnM2Mlc2eWl2TkM1Qnc0S0FkUjJ2d0d5LUh2UVIwczJycE1xeDlkaGdBaDk5Szd3emF0VzUtbVRYN3B2WFZqTF9FTnUtS3c4RmJB?oc=5",
-      "source": "The Indian Express",
-      "source_id": "the_indian_express",
-      "category": "Movies",
-      "published_at": "2026-12-13T11:31:01+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi6AFBVV95cUxQR0xuTWo0czkzQ3FjV3hNaUFRNjRXaGNIaTBnY3pEdEh0dWxRWGtxUWhfN01Wazg5Ym1EZFhINURtV3NlQkNPZm5JLWkwcVJVLS1SRmZkWTU4QzBJWW0zLWRDdmhhUnozUE56V2lMeWcxUE1CV2JvWWFTR085cHl0UnFub3l3cTVPZnc1a2M5QVFG",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "yourfriendlyneighborhoodspidermanseason2addsanothericonicpeterparkeractortoitsca",
-      "title": "Your Friendly Neighborhood Spider-Man Season 2 Adds Another Iconic Peter Parker Actor To Its Cast",
-      "summary": "Your Friendly Neighborhood Spider-Man Season 2 Adds Another Iconic Peter Parker Actor To Its Cast IMDb",
-      "coverage_tags": [
-        "Series: Your Friendly Neighborhood Spider-Man — Season 2",
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DWjA1UEY1NjR0VXlrcWI2RThkYm9sMENRZTdvWlc3LTJtZlFqRUtMM3JENWdxcWJKOS1CMU50MzZVQUNkMkFlR0JpR1hWNHNpU3liZ0ZuTE9OSU5pZmNmN3RxbnpDZ0E?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-13T09:06:21+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man"
-      ],
-      "related_characters": [
-        "Spider-Man"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE1DWjA1UEY1NjR0VXlrcWI2RThkYm9sMENRZTdvWlc3LTJtZlFqRUtMM3JENWdxcWJKOS1CMU50MzZVQUNkMkFlR0JpR1hWNHNpU3liZ0ZuTE9OSU5pZmNmN3RxbnpDZ0E",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingrobertdowneyjrchrisevanschrishemsworthsfilmsells38",
-      "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr, Chris Evans, Chris Hemsworth's film sells 38.41 l",
-      "summary": "'Avengers: Doomsday' advance booking: Robert Downey Jr, Chris Evans, Chris Hemsworth's film sells 38.41 l The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOc0FoYlIxejZ2cHBTbW9mWHVXMmdNMGtZR0N1WFdzaU1XWHdDV0lTdmJTMFo4dWwweE5aUE1kcmJsWmNCbGN4SFBzTWhWeXZjZlVOdnRDcURxMElpRFNnYUhDalJKSkVJOUJ0RFEzOHlmeUJFeVMtRDkzczZQSVRJOWpnMlo0bmJ2cVlBaGlaNy1KRnZMOHpvVUt0VHVZeUhpd0ZJc1dBenJCYUt4eDlRUXlEbTlLYXhhamoyNTI2RlBXd0hVM0FnRFFUbUVJeHBPTkRzencyd01VRTF6SkdldXdOYnRaRjVwSWpXSTkxSnNPVmVzOVZQY0F0N0RwdzZOZGlSV3V5dFZwTC00Smt5Y0E3TDF1VXJKSnJiUlhoR2tuLXQ0MDhGTFV1TWhZaTBpR0Y3NU9wYWJEY2dkckplWTA4a0Vua29jWUlvME9zWDRFN0syOFNoUHNlSEpYOVpkQlUtdGwtajZuQk04ZDVGRzVWTThZM3YzVGhpWTVjQ0RqN3BM0gGKA0FVX3lxTE1DVmtNUFlpTEg2TVRYRzhDSHljd21XSUExaHFDNVdzZDZrUFlKOWUwZ041bHhJaW9HSmUzeWFDVDc4M045Tl9BMHNUVDc1S0NTcUcyUm9hMTBLS09RZjloOG5RYUlwQmJrWVlZMm5JcnVOX2ttcUwtSG85aGZoVjBKblZaX0cyQS1sUl9lSC1kTmJrSTdISzRZQk5aSDRZNzcyTkZoQi03bmxlbm1pb1BmQUlHTjVIak1zRHByQTdoYWYwakF3UnllelF1RGJRQm5OZUpJSl9rdHRDUFY1NUliam9OT3dIUzM5aWNMZDQyNmhjMjZaWUdVQks5VW9QVmVUdXFLTFRQYWh4YXdZNFJIcVRka0YxOW14OGtwM3NuU3JaSWpoSTZhUGVhOVZwczNTcUtMQ1puSUFDR2dHeV9XQl9qX052bElPV0xRSEo3VDZUZld3RzJXdV96TEM4bkxRZEdUTUtkeDJjMWZkSkhGZVBoRlVyTVBCY01vQV80TWx4WHJhU0Rua0E?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Movies",
-      "published_at": "2026-12-13T01:12:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMihANBVV95cUxOc0FoYlIxejZ2cHBTbW9mWHVXMmdNMGtZR0N1WFdzaU1XWHdDV0lTdmJTMFo4dWwweE5aUE1kcmJsWmNCbGN4SFBzTWhWeXZjZlVOdnRDcURxMElpRFNnYUhDalJKSkVJOUJ0RFEzOHlmeUJFeVMtRDkzczZQSVRJOWpnMlo0bmJ2cVlBaGlaNy1K",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdaysbiggestspidermanmysterygetsanresponsefromkevinfeige",
-      "title": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets An Response From Kevin Feige",
-      "summary": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets An Response From Kevin Feige ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAxSEhxVnBKajR3?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Marvel",
-      "published_at": "2026-12-13T01:08:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAx",
       "synopsis": "",
       "synopsis_status": "pending"
     }
