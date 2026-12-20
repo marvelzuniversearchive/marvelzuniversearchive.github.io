@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:57:23.462964+00:00",
+  "generated_at": "2026-12-20T07:35:50.938179+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,56 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "thorthedarkworld",
+      "title": "Thor: The Dark World",
+      "summary": "Thor: The Dark World Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-20T05:16:11+00:00",
+      "status": "reported",
+      "tags": [
+        "Thor"
+      ],
+      "related_characters": [
+        "Thor"
+      ],
+      "external_id": "CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-20T04:31:53+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "firsttimewatchingxmendaysoffuturepastgroupreaction",
       "title": "FIRST TIME WATCHING!!! X-Men: Days of Future Past | Group Reaction",
@@ -207,31 +257,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-19T13:28:55+00:00",
-      "status": "reported",
-      "tags": [
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Iron Man"
-      ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "xmen",
       "title": "X-Men",
       "summary": "X-Men Rotten Tomatoes",
@@ -244,7 +269,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-19T02:05:23+00:00",
+      "published_at": "2026-12-19T03:05:16+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -255,6 +280,31 @@
       "external_id": "CBMiTkFVX3lxTE1BUFU2Q3UwQWpLY3Fiem5lcm5DaEhka1VET0ZCWmhKTXJ4cGpGTFJTX2ZBdXBwcHlXVFBZR2gyM0wwcGpKa1hxUGt6Mm9MQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-19T03:05:03+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "fantasticfour2015",
@@ -358,7 +408,7 @@
       ],
       "external_id": "CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayisnowthelowestratedmcufilmwhatthismeansforitsboxofficerun",
@@ -432,31 +482,6 @@
         "Doom"
       ],
       "external_id": "CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-18T22:18:39+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -711,7 +736,7 @@
       ],
       "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviewscores",
@@ -2419,11 +2444,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5leUJPVFFsUkhvQzIxOXRFcDVIVmRaUTFxY1otcXNmNTNsOGV6T1U2OFczaEpjbDJtRldzZGFFbDE3TG0xWFVDdUlzQjNQT2g5U3ZYQXNoZTVwLWd4aEg3clZWY3NkUQ?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mQlZ2dXBDSVdUbmlOSllwXzNrekhfRVFjQ2VVUGZPM0d1VjluTFpTVVZNN19WUTRsdll5amRVM2hrVmxrSlpBck9ydC0xMXN5U3dMMGZ3NXJSbFc0eXlXSVRaMFh0Q0xxcHFMa3NR?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Ratings",
-      "published_at": "2026-12-15T23:24:33+00:00",
+      "published_at": "2026-12-15T23:50:46+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -2433,7 +2458,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiZkFVX3lxTE5leUJPVFFsUkhvQzIxOXRFcDVIVmRaUTFxY1otcXNmNTNsOGV6T1U2OFczaEpjbDJtRldzZGFFbDE3TG0xWFVDdUlzQjNQT2g5U3ZYQXNoZTVwLWd4aEg3clZWY3NkUQ",
+      "external_id": "CBMibkFVX3lxTE9mQlZ2dXBDSVdUbmlOSllwXzNrekhfRVFjQ2VVUGZPM0d1VjluTFpTVVZNN19WUTRsdll5amRVM2hrVmxrSlpBck9ydC0xMXN5U3dMMGZ3NXJSbFc0eXlXSVRaMFh0Q0xxcHFMa3NR",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3728,32 +3753,6 @@
       "id": "avengersdoomsdaysbiggestspidermanmysterygetsanresponsefromkevinfeige",
       "title": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets An Response From Kevin Feige",
       "summary": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets An Response From Kevin Feige ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAxSEhxVnBKajR3?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Marvel",
-      "published_at": "2026-12-13T01:08:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAx",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaysbiggestspidermanmysterygetsaresponsefromkevinfeige",
-      "title": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets A Response From Kevin Feige",
-      "summary": "Avengers: Doomsday’s Biggest Spider-Man Mystery Gets A Response From Kevin Feige ScreenRant",
       "coverage_tags": [],
       "image_url": "",
       "article_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUhWRXhqVVlsUzZTYzdDcTJLQ3JKZjBoZTIzbnczT3VXVkxfT2xvdUdLdzhnakh5bkhFczBLcGFqdXlCcDFGbUt2QklZeklXTG5neUhYNEpPdzl5WnVJQVJUVGRwSWRPYld5TGxKTzFIakRPaWtRZ3NIcW0wQUF4anBRcEdrMGZ6SDEyN1gzblAxSEhxVnBKajR3?oc=5",
