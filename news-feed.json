@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:46:41.023241+00:00",
+  "generated_at": "2026-12-20T18:05:26.062897+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,27 +26,26 @@
   "article_count": 150,
   "articles": [
     {
-      "id": "thorthedarkworld",
-      "title": "Thor: The Dark World",
-      "summary": "Thor: The Dark World Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
+      "id": "boxofficeavengersdoomsdayassemblessecondbiggestglobaldebuteverwith975million",
+      "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+      "summary": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million Variety",
+      "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-20T05:16:11+00:00",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-20T17:23:00+00:00",
       "status": "reported",
       "tags": [
-        "Thor"
+        "Avengers",
+        "Doom"
       ],
       "related_characters": [
-        "Thor"
+        "Avengers",
+        "Doom"
       ],
-      "external_id": "CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln",
+      "external_id": "CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -63,7 +62,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-20T04:31:53+00:00",
+      "published_at": "2026-12-20T17:21:04+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -72,6 +71,79 @@
         "Iron Man"
       ],
       "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaybreaksopeningweekendrecordwith365million",
+      "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
+      "summary": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-20T16:38:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsday365musopeningrecord975mww2ndbestdune3opensto181mww",
+      "title": "‘Avengers: Doomsday’ $365M U.S. Opening Record, $975M WW 2nd Best; 'Dune 3' Opens To $181M WW",
+      "summary": "‘Avengers: Doomsday’ $365M U.S. Opening Record, $975M WW 2nd Best; 'Dune 3' Opens To $181M WW Deadline",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
+      "category": "Marvel",
+      "published_at": "2026-12-20T16:17:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "thorthedarkworld",
+      "title": "Thor: The Dark World",
+      "summary": "Thor: The Dark World Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-20T05:21:43+00:00",
+      "status": "reported",
+      "tags": [
+        "Thor"
+      ],
+      "related_characters": [
+        "Thor"
+      ],
+      "external_id": "CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -309,31 +381,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-19T03:05:03+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "fantasticfour2015",
       "title": "Fantastic Four (2015)",
       "summary": "Fantastic Four (2015) Rotten Tomatoes",
@@ -456,7 +503,7 @@
       ],
       "external_id": "CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayisnowthelowestratedmcufilmwhatthismeansforitsboxofficerun",
@@ -531,7 +578,7 @@
       ],
       "external_id": "CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayaudiencereviewstheavengersshineinamovieaschaoticasthemultiverse",
@@ -558,7 +605,7 @@
       ],
       "external_id": "CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
@@ -828,6 +875,31 @@
       "external_id": "CBMiakFVX3lxTE1TMGdSN1ljZVd3MEktMU45U0lRTlB4Qmh3WmZseGN4dmdyNW5nOV9nV1F2LWFDM3NlR3ZDUlNyM2cxVml5Mmlob0MtRVZGLVA1UVZFWXdyTUN3N2I3Y1VRZVJWVndEcUlCNFE",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-18T11:01:03+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "9avengersdoomsdaycameosrevealedeveryhiddenmarvelcharacterfromthetrailers",
@@ -1502,6 +1574,33 @@
         "Doom"
       ],
       "external_id": "CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayspoorrottentomatoesscoreraisesalarmformcusfutureaccordingtoexper",
+      "title": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert",
+      "summary": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEzYWljQlA5TQ?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-16T21:37:05+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEz",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3664,109 +3763,6 @@
         "Doom"
       ],
       "external_id": "CBMiwwFBVV95cUxNVmRCNndkMHBRcUs5QUY5SU5HcHNPNzNHYWFjUXVyMjIxZHBQSEJLc1V1LUFPYVNNb2lsZjNXa3RiTm54STNGc0QtNFc2M2pKdmx6VjI0MEJvUnZ0cjQ2aC1saWtYc0ZKcWxSMVROQU5FamlBQzVKYlFKdDhmb3k1T052dEpZMkpiUk13UV82YTdO",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "visibleregretwhytheavengersdoomsdaycastskaicenatstreamwasadisasterformarvel",
-      "title": "“Visible Regret”: Why the Avengers: Doomsday Cast’s Kai Cenat Stream Was a Disaster for Marvel",
-      "summary": "“Visible Regret”: Why the Avengers: Doomsday Cast’s Kai Cenat Stream Was a Disaster for Marvel IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42UlN4clJZWmNkeFlfa0FqMlJQaW1hWFdFRjRoUUg1bjdKZzI3NTlBVDJlTE5iWlBPZ1YtMnVkOGdFaWFTTnZfSEVTOC1DankxdTc2X3FOemQyeE5VVGN5Z3Vfd002TUk?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-13T21:21:36+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE42UlN4clJZWmNkeFlfa0FqMlJQaW1hWFdFRjRoUUg1bjdKZzI3NTlBVDJlTE5iWlBPZ1YtMnVkOGdFaWFTTnZfSEVTOC1DankxdTc2X3FOemQyeE5VVGN5Z3Vfd002TUk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "watchtheavengersdoomsdayworldpremiereliveondisney",
-      "title": "Watch the ‘Avengers: Doomsday’ World Premiere Live on Disney+",
-      "summary": "Watch the ‘Avengers: Doomsday’ World Premiere Live on Disney+ Marvel.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Marvel",
-      "published_at": "2026-12-13T21:21:05+00:00",
-      "status": "official",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "bladerunner2099limitedseries",
-      "title": "Blade Runner 2099: Limited Series",
-      "summary": "Blade Runner 2099: Limited Series Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVE40TEVWckdSdkxlYnRyaUt2U2xqQlVpZ05CTjhFZXZNc0dQRmp3OUZQQTZ3TFBzS1BSb3hnOGNBSG9lUEZXdnZla2JzVWJQUkluME9JYUZUZkxKeFBlVHQxdzdRdw?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-13T14:11:46+00:00",
-      "status": "reported",
-      "tags": [
-        "Blade"
-      ],
-      "related_characters": [
-        "Blade"
-      ],
-      "external_id": "CBMiZkFVX3lxTE1SVE40TEVWckdSdkxlYnRyaUt2U2xqQlVpZ05CTjhFZXZNc0dQRmp3OUZQQTZ3TFBzS1BSb3hnOGNBSG9lUEZXdnZla2JzVWJQUkluME9JYUZUZkxKeFBlVHQxdzdRdw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayscringekaicenatcollabsparksbacklashasstreamertellscasttoshutthef",
-      "title": "Avengers: Doomsday's \"Cringe\" Kai Cenat Collab Sparks Backlash As Streamer Tells Cast To \"Shut The F**** Up\"",
-      "summary": "Avengers: Doomsday's \"Cringe\" Kai Cenat Collab Sparks Backlash As Streamer Tells Cast To \"Shut The F**** Up\" IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yeExtN1VxSmVJNGxmMi1tNTFFTEd1SEs1ekJtZmZzWFlqRDZvb05QM080NnJpVTh5TTZxcFJvYXpnUE9WMWtueGNtZnJfdw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-13T13:50:27+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiTkFVX3lxTE0yeExtN1VxSmVJNGxmMi1tNTFFTEd1SEs1ekJtZmZzWFlqRDZvb05QM080NnJpVTh5TTZxcFJvYXpnUE9WMWtueGNtZnJfdw",
       "synopsis": "",
       "synopsis_status": "pending"
     }
