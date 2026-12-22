@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:38:30.541494+00:00",
+  "generated_at": "2026-12-22T10:46:53.049284+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -180,6 +180,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "marvelcinematicuniverseinreleaseorder",
+      "title": "Marvel cinematic universe in release order",
+      "summary": "Marvel cinematic universe in release order IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ndlktMHRpdXhMQlctRHcxVUZVa2VvU1R3NXdndERjQnAtUW5xbm1MR2Zxd0E3c19lNFNqckJDaVJOeEVMSmZkNVhGdlFYcElPY0JSTUlwV0luRXp0OWFmRFZENA?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-21T13:37:43+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiY0FVX3lxTE5ndlktMHRpdXhMQlctRHcxVUZVa2VvU1R3NXdndERjQnAtUW5xbm1MR2Zxd0E3c19lNFNqckJDaVJOeEVMSmZkNVhGdlFYcElPY0JSTUlwV0luRXp0OWFmRFZENA",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "fantasticfour",
       "title": "Fantastic Four",
       "summary": "Fantastic Four Rotten Tomatoes",
@@ -192,7 +213,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-21T10:57:52+00:00",
+      "published_at": "2026-12-21T10:59:14+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four"
@@ -241,7 +262,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-21T05:24:46+00:00",
+      "published_at": "2026-12-21T06:36:07+00:00",
       "status": "reported",
       "tags": [
         "Daredevil"
@@ -302,6 +323,31 @@
         "Thor"
       ],
       "external_id": "CBMiTkFVX3lxTE5VRHNNbHFjUkkzdUtHVnlZeFVTLU1kWXRCS3g2NVFMY09MSFpBbTA5NUN6UFR5Z2tqVjBjcEFTYXg4SEhtMGxSYzk4dGpZQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-21T03:24:03+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -428,31 +474,6 @@
         "Doom"
       ],
       "external_id": "CBMiwAFBVV95cUxOUFExWFVEZUJvS0VPbDU4MmVCSU9lYWlROXR3ZFI4UEs4WWNrZG9QcmRqQzVkeHhYdEliaU5nSWFxRkVyZTllV2RLWXJrMUNXRThUUTBwaG5mQ3hSLU5MNmVIanIxaGJJU29HTDRqa25KV3MwMjY4aWtZakF4aXF1TnJQZG1JRm1rNTRaS3VpTlNK",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-20T19:01:22+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -889,11 +910,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-19T15:59:09+00:00",
+      "published_at": "2026-12-19T16:10:38+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -903,7 +924,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ",
+      "external_id": "CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3745,30 +3766,6 @@
       "external_id": "CBMipgFBVV95cUxOX1dTazZmcjg5ZVpEQ1JBSldPXzVQZTl6UW00cEpGN1NkWlRiODVTdzBOa2JBazdSLXYwUU9IbThLV3o4T1ZjWFZuY3g4eG1EZjVFdWZwMmRuVEtST1JoMktBd3NuT0sxdFRsOFE3dkp3UTdvOEtqVEVtZzVGYlZHWUZuTlM0azEzWHQydFhMX0Q5",
       "synopsis": "",
       "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingcrossesrs225croreinindiasetforhistoricrs100croreop",
-      "title": "'Avengers: Doomsday' advance booking crosses Rs 225 crore in India; set for historic Rs 100 crore opening",
-      "summary": "'Avengers: Doomsday' advance booking crosses Rs 225 crore in India; set for historic Rs 100 crore opening The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNNndmR3pyd3RuajRTV2E1aGY5ZzJaS195RHZLUGdYZnU1OGdGa3E0ajN0alFxV3hDanF4NkJ0cUNmQ0ZuS1hwdTFUWXlmOVh0M3FsYUJCbFR6TktYMjVGVGR4WDFKUEZpMEdtT1ZwWnR6ZG5aWUh3cHEzSktubzREVVRiT3Naa3IxdDFnN1hwV3hkNnotUmZYb0dKQWdxNmFFalhkUE1RRDgycmlnb0FRS2E2OVNhdzZoaS1kUXNuMW1ydWRrcHpfZk1fU0M1UnN6X1ZVd1BMOTlvcjFiSnVxSS02VnVDbGFyWEp1ZDk1b056ME45XzdEdGNMcktjVU8zZXZxNUpGTUt6SlFxR1dpYzNvZTRJT2VzQUpWbnF0aWI5YWVLVXhJ0gGsAkFVX3lxTE15VVJsTzB5WFJxT3FweXJfMnBHOS1WZWEycWdqWE9IMzZWUTBPUG1sOUdWOFYyVXh1enVxUlFuOWxLOVZibHBMREFYUUxMT1NMWDhsVXhtMERWencxeFFPTHBTQjUteTdyd3dFZWZvelV3YVFfLXhfUzVrN29rMU5aVmh0MERUVzBlZUNPaEpiN09mYjNYejRQNHgybFVLQjQ2ak5ESHM5RnpnWExmTlgzSlphajFEc0p5WlV1RFFoaWJmdkFOWkRGWlVjTHpaYWFMWUwyd0F0NGM3VUpwYjBuVC0wRXRLbkxBZlgweWtnZDZIRG8teWx2OTAzeTRRR0R4bEpVcEtDWE1OVlZtUVpNMlptYzhiQy1PS1ZaRkx0MHNJbzZoSlZ0Z3VVNQ?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Marvel",
-      "published_at": "2026-12-15T03:25:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMipwJBVV95cUxNNndmR3pyd3RuajRTV2E1aGY5ZzJaS195RHZLUGdYZnU1OGdGa3E0ajN0alFxV3hDanF4NkJ0cUNmQ0ZuS1hwdTFUWXlmOVh0M3FsYUJCbFR6TktYMjVGVGR4WDFKUEZpMEdtT1ZwWnR6ZG5aWUh3cHEzSktubzREVVRiT3Naa3IxdDFnN1hwV3hk",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
