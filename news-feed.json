@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:48:39.216251+00:00",
+  "generated_at": "2026-12-22T03:38:30.541494+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,57 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "avengersdoomsday",
+      "title": "Avengers: Doomsday",
+      "summary": "Avengers: Doomsday Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-22T03:29:11+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaypostcreditssceneaddedtoallshowingsafterfanpushback",
+      "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
+      "summary": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback The Hollywood Reporter",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMXNnSVJTOHFQdnp0bEJpYnR2MUZuM1BUVVJrVG00Q1NBRnoyQnAtY1pPaXd0OFdWdFJ0N3RiUEZ1WlZrTFdJbloya2dzVFhRemZUb003Qkd2V3VZLTZrZ3RYYThsa0NWTDV4Vm4yUWphZ2U2SDFoSEVNMkNSdlJ1N2pOVW8tLWplZUliaWoweENlRVZvdW9NZGE3alFKaGVUbkFubUZteXZNTENRZGo5RmhuY3hoejdQcGdRVFBzNA?oc=5",
+      "source": "The Hollywood Reporter",
+      "source_id": "the_hollywood_reporter",
+      "category": "Marvel",
+      "published_at": "2026-12-22T02:08:35+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMivwFBVV95cUxQMXNnSVJTOHFQdnp0bEJpYnR2MUZuM1BUVVJrVG00Q1NBRnoyQnAtY1pPaXd0OFdWdFJ0N3RiUEZ1WlZrTFdJbloya2dzVFhRemZUb003Qkd2V3VZLTZrZ3RYYThsa0NWTDV4Vm4yUWphZ2U2SDFoSEVNMkNSdlJ1N2pOVW8tLWplZUliaWoweENl",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "avengersdoomsdaytherussobrotherspaytributetopatrickstewartaheadofavengersdoomsda",
       "title": "Avengers: Doomsday: The Russo Brothers Pay Tribute to Patrick Stewart Ahead of 'Avengers: Doomsday'",
@@ -129,33 +180,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "avengersdoomsday",
-      "title": "Avengers: Doomsday",
-      "summary": "Avengers: Doomsday Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-21T15:35:23+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "fantasticfour",
       "title": "Fantastic Four",
       "summary": "Fantastic Four Rotten Tomatoes",
@@ -217,7 +241,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-21T05:42:03+00:00",
+      "published_at": "2026-12-21T05:24:46+00:00",
       "status": "reported",
       "tags": [
         "Daredevil"
@@ -430,7 +454,7 @@
       ],
       "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "ironman3",
@@ -690,7 +714,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-19T20:43:38+00:00",
+      "published_at": "2026-12-19T23:46:20+00:00",
       "status": "reported",
       "tags": [
         "Blade"
@@ -865,11 +889,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-19T16:10:38+00:00",
+      "published_at": "2026-12-19T15:59:09+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -879,7 +903,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn",
+      "external_id": "CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2588,6 +2612,33 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "avengersdoomsdayreviewsareinandsofaritsthelowestratedavengers",
+      "title": "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers",
+      "summary": "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5UVhsNGg2aTNONjBLTzJEajZyQWhnZndiTjVsYzY0LTlZMGV0MENJNkdydzZfTEpET012YlBPWTd3bk9kcUZtamdaRUhBUQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Ratings",
+      "published_at": "2026-12-16T05:26:58+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiTkFVX3lxTFA5UVhsNGg2aTNONjBLTzJEajZyQWhnZndiTjVsYzY0LTlZMGV0MENJNkdydzZfTEpET012YlBPWTd3bk9kcUZtamdaRUhBUQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "charliecoxonwhydisneydaredevilbornagaincancellationdiffersfromnetflix",
       "title": "Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix",
       "summary": "Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix Deadline",
@@ -3718,54 +3769,6 @@
       "external_id": "CBMipwJBVV95cUxNNndmR3pyd3RuajRTV2E1aGY5ZzJaS195RHZLUGdYZnU1OGdGa3E0ajN0alFxV3hDanF4NkJ0cUNmQ0ZuS1hwdTFUWXlmOVh0M3FsYUJCbFR6TktYMjVGVGR4WDFKUEZpMEdtT1ZwWnR6ZG5aWUh3cHEzSktubzREVVRiT3Naa3IxdDFnN1hwV3hk",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdaylapremierephotosbestoftheredcarpetfromtheintuitdome",
-      "title": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome",
-      "summary": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2FSSk5ibUhkUHRlX01HMlc0bVpTMzRWQ056cWlBNE9iM3VVQmdQTDhkSGFMdk9NaWs1c0FHNjRkS1FocXNWZzdaaEpOUWVFNkwxbTUwYVpCR2xLdUlWUDlNT2ZVb19BMVRZekhWd3lYN3gwa0RkckFSOU9vVEEzTnpBN1dfOXR0NzM1V0cyejQ5UQ?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-15T01:35:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMikgFBVV95cUxQR2FSSk5ibUhkUHRlX01HMlc0bVpTMzRWQ056cWlBNE9iM3VVQmdQTDhkSGFMdk9NaWs1c0FHNjRkS1FocXNWZzdaaEpOUWVFNkwxbTUwYVpCR2xLdUlWUDlNT2ZVb19BMVRZekhWd3lYN3gwa0RkckFSOU9vVEEzTnpBN1dfOXR0NzM1V0cyejQ5",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaypremierephotosrobertdowneyjrchrisevansandmoreassemble",
-      "title": "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
-      "summary": "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEdQUlZKTVJra2ZEMlpCODFJYTl5R1BQS0xfU05NVmJCQUR2bHJrbE1QTFktQTFCYl9FN1d6TFRzX0MtcXZIbm9sZVAzaEhVZWVpa3gxdkk4MGxKMlQxVE5RSllKNmo2NWFhbDVPVnFEdEdrak1ZdzlrQ0l0WW91em1GMDk3M2E0bjQzdGRta0U1NXQ5aVE?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Marvel",
-      "published_at": "2026-12-15T01:31:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMilgFBVV95cUxPTEdQUlZKTVJra2ZEMlpCODFJYTl5R1BQS0xfU05NVmJCQUR2bHJrbE1QTFktQTFCYl9FN1d6TFRzX0MtcXZIbm9sZVAzaEhVZWVpa3gxdkk4MGxKMlQxVE5RSllKNmo2NWFhbDVPVnFEdEdrak1ZdzlrQ0l0WW91em1GMDk3M2E0bjQzdGRta0U1",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
