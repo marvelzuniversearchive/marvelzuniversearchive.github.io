@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:47:32.789451+00:00",
+  "generated_at": "2026-12-23T21:45:01.589916+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,30 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "afterdoomsdayonly4marvelprojectswillbereleasedbeforeavengerssecretwars",
+      "title": "After Doomsday, Only 4 Marvel Projects Will Be Released Before Avengers: Secret Wars",
+      "summary": "After Doomsday, Only 4 Marvel Projects Will Be Released Before Avengers: Secret Wars ComicBook.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9xUDRNWWpEcGQwcGpyd2kwMDE1UEFqMDdMdXdCMmRvWFdxY2REYmhBLXpIVw?oc=5",
+      "source": "ComicBook.com",
+      "source_id": "comicbook_com",
+      "category": "Marvel",
+      "published_at": "2026-12-23T21:06:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9x",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "russobrothersofficiallyaddressapossibleavengersdoomsdaydirectorscut",
       "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
       "summary": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut Comic Book Resources",
@@ -35,7 +59,7 @@
       "source": "CBR",
       "source_id": "cbr",
       "category": "Marvel",
-      "published_at": "2026-12-23T14:11:23+00:00",
+      "published_at": "2026-12-23T19:00:12+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -46,6 +70,80 @@
         "Doom"
       ],
       "external_id": "CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
+      "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+      "summary": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVKYW1UaGpqMTdMWkxOaGJLbFpyajdCWVIwRnNw?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-23T16:29:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
+      "title": "Moon Knight's Fate Seemingly Sealed After Avengers: Doomsday",
+      "summary": "Moon Knight's Fate Seemingly Sealed After Avengers: Doomsday ScreenRant",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sV2xuRkt2cFIwV1RaUkNJQmd1dUdsUEsya1RibUlGaG5tSlo5X3Ficlp3WHN0bDdIU1dCaXBYUVhrSzRzYk5fTVVJV0pkQUJvcnZsMFhiQ1ROaDZhNUthYlJOQ21QcVZlTkE1NWpYT0YwTFlQblFqc041Q0RwQQ?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Marvel",
+      "published_at": "2026-12-23T15:01:20+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Moon Knight",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Moon Knight",
+        "Doom"
+      ],
+      "external_id": "CBMifkFVX3lxTE5sV2xuRkt2cFIwV1RaUkNJQmd1dUdsUEsya1RibUlGaG5tSlo5X3Ficlp3WHN0bDdIU1dCaXBYUVhrSzRzYk5fTVVJV0pkQUJvcnZsMFhiQ1ROaDZhNUthYlJOQ21QcVZlTkE1NWpYT0YwTFlQblFqc041Q0RwQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "behindthose2longtimeavengersverypainfuldeathsindoomsdayitjustendedupfeelingright",
+      "title": "Behind those 2 longtime Avengers’ ‘very painful’ deaths in Doomsday : ‘It just ended up feeling right’",
+      "summary": "Behind those 2 longtime Avengers’ ‘very painful’ deaths in Doomsday : ‘It just ended up feeling right’ Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnZSalRnR3NSalYyUm5nNXVlU1R3MkVqbEl6dzVBS3VkaTNwTzJHVDhXeGVMQ3Z2THhNZWVqLWhEUmtmcWVnQ0ptek42Qm8wV0VvT3hRdzE4ZkYyTTBxNGNNTHQzYTJpQ1owV1VKYWpIbXdaM3JLZDFteW5vV1YtT1ppN1M?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMihAFBVV95cUxNRnZSalRnR3NSalYyUm5nNXVlU1R3MkVqbEl6dzVBS3VkaTNwTzJHVDhXeGVMQ3Z2THhNZWVqLWhEUmtmcWVnQ0ptek42Qm8wV0VvT3hRdzE4ZkYyTTBxNGNNTHQzYTJpQ1owV1VKYWpIbXdaM3JLZDFteW5vV1YtT1ppN1M",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -137,7 +235,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-23T06:18:13+00:00",
+      "published_at": "2026-12-23T06:14:44+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -199,7 +297,7 @@
       ],
       "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "all6marvelmoviescomingoutafteravengersdoomsday",
@@ -223,7 +321,7 @@
       ],
       "external_id": "CBMicEFVX3lxTFA3QzBEZXd0Yk1TMkxjRUhoM3QzeUJURnIxRF85aHV4NU9tSlZxS3ZBN0VjVjRQbmstSWpsU2o5N1F1UC1GOEUzZFhIRlYyZW94RDN2R0VnRDIwWFNjVTByRXdVM19TYVpnRTFZUURDdVI",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsday",
@@ -272,7 +370,7 @@
       ],
       "external_id": "CBMisAFBVV95cUxQRGtSZ2lCSUlNbjliSVhaa1FnTzcxU1JSdFMwS2pnX2RJUDUtc3FUb0R1RGNZU3d1WThrVEhGa3ZsUXJkTUpnVDlrXzItLXNfdThILW9VLU44QnQyUlRvdmV1MFdoR0p5ZGZPUDFVNDYxdzRsX1RiWHRTdnBLelBmeUtmSm84VjVrZzRnV1o0SnBF",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaycrosses1bin6daysasitsrecordmondayboxofficetopsspidermanbrandnewd",
@@ -298,7 +396,7 @@
       ],
       "external_id": "CBMivgFBVV95cUxOME5XcFIxV1JCRXFmUDFyVTB1bC1Qcy1Kc2lmYUg5RlM0ZnJ6U2h3MjlFc1pKQ3B2VnVCQ1FOcGo0cGYzSkstMUttdlhmVU02cmx4dUl2WEgzTVRpUHVqMFQyanNUXzVDMGNnQ01nXzloclBOV1l5cTMzNUdleWVYRG9LVFZmR25Xd1B3TXNOU0xT",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "idneverseenanavengersmoviesoistartedwithdoomsday",
@@ -373,6 +471,32 @@
       "external_id": "CBMivwFBVV95cUxQMXNnSVJTOHFQdnp0bEJpYnR2MUZuM1BUVVJrVG00Q1NBRnoyQnAtY1pPaXd0OFdWdFJ0N3RiUEZ1WlZrTFdJbloya2dzVFhRemZUb003Qkd2V3VZLTZrZ3RYYThsa0NWTDV4Vm4yUWphZ2U2SDFoSEVNMkNSdlJ1N2pOVW8tLWplZUliaWoweENl",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaypostcreditsceneaddedtoallshowingsafterinfinityvisionexclusivity",
+      "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "summary": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMi00SW9rSTNoT09aQ0VDdzhSbkt3cVNuVXhnNDNOSnQwclJKYzJjZW9xQjdLNE53Tng3ZDh6Ui1QR2hVNXg3TDFkamJfVzRyNmZ1QmZLQ1FVdzM2TWV5dVlDcVZfblBvVnNHTno2YktjeGhvcWhETzVnWi1lNkowSGRJanZUQVVla01GR3A1ZjlZUE9OLVg4TU5qZXl4OVJ6N084?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-22T01:33:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Vision",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Vision",
+        "Doom"
+      ],
+      "external_id": "CBMiowFBVV95cUxOMi00SW9rSTNoT09aQ0VDdzhSbkt3cVNuVXhnNDNOSnQwclJKYzJjZW9xQjdLNE53Tng3ZDh6Ui1QR2hVNXg3TDFkamJfVzRyNmZ1QmZLQ1FVdzM2TWV5dVlDcVZfblBvVnNHTno2YktjeGhvcWhETzVnWi1lNkowSGRJanZUQVVla01GR3A1ZjlZ",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelstudiosconfirms14yearmcuroadmapbeyondavengerssecretwars",
@@ -707,7 +831,7 @@
       ],
       "external_id": "CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tj",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayfansreacttomcuslowestrottentomatoesscore",
@@ -1756,33 +1880,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaycastofficiallyaddsimanvellaniasmsmarvel",
-      "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
-      "summary": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lUVlrbS1XQ1dEQkNrdWdYT1dtMGtFdlpnSGJpX09YeFZCODZ1SnprMFJlcmJZYWpuUVdVX1g1cFgyM091T1FSZUhlOWNBRDRCZEE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-18T06:05:54+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiUkFVX3lxTE9lUVlrbS1XQ1dEQkNrdWdYT1dtMGtFdlpnSGJpX09YeFZCODZ1SnprMFJlcmJZYWpuUVdVX1g1cFgyM091T1FSZUhlOWNBRDRCZEE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaycastplayshilariousmostlikelytogameaheadoftonightspreviews",
       "title": "Avengers: Doomsday Cast Plays Hilarious \"Most Likely To\" Game Ahead Of Tonight's Previews",
       "summary": "Avengers: Doomsday Cast Plays Hilarious \"Most Likely To\" Game Ahead Of Tonight's Previews IMDb",
@@ -2152,7 +2249,7 @@
       "summary": "Avengers: Doomsday is MCU’s lowest-rated ever at 44%; here are worst-reviewed Marvel films The Indian Express",
       "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcmFTd0ludzBUUWRXSXBISUcxaEE3b3NRcDFLZUd2aGV4ZjNGNU5BblVaUU1YWnBTbG1zcnhPMGRuUDRDcWJPYlBmNUcwcWZPLS1tTjhsR28tM1lPR2xzN0ZUeEN0aFo5UkEyaWhHNldZay1HdmhHSEJwMFBpenJGd3d0NVFwYVhYc1pNMjdwSGlvem5neElWX09XWjFvYUhYSHgzMjVNZXhSU3cwV2xBNVl3ZmhPZzRUc0doTU4xRTg2ZXZIeGlyYTNaM0p5cWlYQVRUajNBWlYxS1BLVS1UUHhFTE5pbWRGUjBkdFZB?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcmFTd0ludzBUUWRXSXBISUcxaEE3b3NRcDFLZUd2aGV4ZjNGNU5BblVaUU1YWnBTbG1zcnhPMGRuUDRDcWJPYlBmNUcwcWZPLS1tTjhsR28tM1lPR2xzN0ZUeEN0aFo5UkEyaWhHNldZay1HdmhHSEJwMFBpenJGd3d0NVFwYVhYc1pNMjdwSGlvem5neElWX09XWjFvYUhYSHgzMjVNZXhSU3cwV2xBNVl3ZmhPZzRUc0doTU4xRTg2ZXZIeGlyYTNaM0p5cWlYQVRUajNBWlYxS1BLVS1UUHhFTE5pbWRGUjBkdFZB0gH0AUFVX3lxTE9WOFpkei1zOHZQa2d1Q0pfeklfMmEzcnhhMHQ1c1ZZMGVEQkZUV0pFTE1Ibk5TVXBUUTJKMVlrQzhneGNvLWxDcmxqMnN2NGs3cVpTTVJpM1EwWnEtWG1fVmt4emstd0UyYWNOSF9nejhsbmRVWUJLZ1dCeVFrcWF2elgwVnBHU0lRNFpScFRQY0FhWVU5WnZGbzNqUEJ6YnMxZDBrUHNyVXB5ZFl5dUxvNjRwY3IzcHZjU0ZfaUlUQW1zSld2dXBFNFRXSjFNSTBJcUVtNE5ta1FyaDFMQjBPSHEzNUt3VDBVVXYxVU9TdEhQOU0?oc=5",
       "source": "The Indian Express",
       "source_id": "the_indian_express",
       "category": "Marvel",
@@ -3352,33 +3449,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayfirstreviewsmessyandoverstuffedbutpackedwithactionandmemorablemo",
-      "title": "Avengers: Doomsday First Reviews: Messy and Overstuffed, but Packed with Action and Memorable Moments",
-      "summary": "Avengers: Doomsday First Reviews: Messy and Overstuffed, but Packed with Action and Memorable Moments Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1FqRjlWbVZMVEtYZnlWSUd6dmRwd0xFbkdyMmpXUFM5bU1ZRE5DVGFEMktOVGlhbTlyTFBVZXd6ak1pcTdMSzMwYjV3aVpfcVc4REVjNnNhQWRMNzRFYVZWSERycmdZSVE2NG85UEVySDQ4TmtxMjE4dEtNZE9FUGtuUQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Ratings",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMigwFBVV95cUxNa1FqRjlWbVZMVEtYZnlWSUd6dmRwd0xFbkdyMmpXUFM5bU1ZRE5DVGFEMktOVGlhbTlyTFBVZXd6ak1pcTdMSzMwYjV3aVpfcVc4REVjNnNhQWRMNzRFYVZWSERycmdZSVE2NG85UEVySDQ4TmtxMjE4dEtNZE9FUGtuUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaysetsalltimemcurottentomatoesscorerecord",
       "title": "Avengers: Doomsday Sets All-Time MCU Rotten Tomatoes Score Record",
       "summary": "Avengers: Doomsday Sets All-Time MCU Rotten Tomatoes Score Record ScreenRant",
@@ -3686,84 +3756,6 @@
       "external_id": "CBMiZ0FVX3lxTE5MSUVwN0I2V2RnS3pnS2lybnFucWZQZmZLWDV5YXRZQWNVNnJSNjRrZjVqaG9kMjVWcVRHTlV1NktMbXB0aUx4emZrcjBxTklCT29zVGE4S2JmU1d3ekpUOExrYjh5S1E",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdayfirstreactionsmixedafterlosangelesworldpremiere",
-      "title": "Avengers: Doomsday First Reactions Mixed After Los Angeles World Premiere",
-      "summary": "Avengers: Doomsday First Reactions Mixed After Los Angeles World Premiere IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fOTR5Tmo5TjYwdWN6N0tlUDRiMXR2MU4wcDY5RjBMcVVjMGlqcS1tZDFZdm16YVBPWXpNdEpJWmk3ZW9EZlRqV1NJUjRsTTdkYUdETUNlY1J0eVNWMTdMc213?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T08:44:49+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTE1fOTR5Tmo5TjYwdWN6N0tlUDRiMXR2MU4wcDY5RjBMcVVjMGlqcS1tZDFZdm16YVBPWXpNdEpJWmk3ZW9EZlRqV1NJUjRsTTdkYUdETUNlY1J0eVNWMTdMc213",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaycastassemblesinlosangelesforworldpremiere",
-      "title": "“Avengers: Doomsday” Cast Assembles in Los Angeles for World Premiere",
-      "summary": "“Avengers: Doomsday” Cast Assembles in Los Angeles for World Premiere IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XYlN6M21CaDc2WGtjNWdaWjZFQm01bjJleW45S2dCLU5seEp1OXU1Z3lZRVRoRVdOa1hKUUpScVR4Y29PTUV4ZHNxS0hMcmd4ZnNXUUp3TGFDRUl2RHNEeg?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-15T08:37:30+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYEFVX3lxTE1XYlN6M21CaDc2WGtjNWdaWjZFQm01bjJleW45S2dCLU5seEp1OXU1Z3lZRVRoRVdOa1hKUUpScVR4Y29PTUV4ZHNxS0hMcmd4ZnNXUUp3TGFDRUl2RHNEeg",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewchrisevansandthemarvelgangreturn",
-      "title": "'Avengers: Doomsday' Review: Chris Evans and the Marvel Gang Return",
-      "summary": "'Avengers: Doomsday' Review: Chris Evans and the Marvel Gang Return The Hollywood Reporter",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1FkMXZGeWFUQ2JwUEtpdFNsT0stSHJObURlS2FFYUFGRkFrY2hjTFZvRmtuS1FOUHFpZVIzZXRMcnd3dENVUmx0ZlROUnBFNHdYTC1LRV9tWmxFdGMxOXZZUWZuZ0FSX29mbl9Ham9VVUZHTDg0VjVROGl0UDF6blBzaXJaR2lYdGFFWENueVFaWTd5OVFJcFVxSUtZeTdyczY2cVktemJrRkVUbWh2ZmNNcURQQmFsUVcxYw?oc=5",
-      "source": "The Hollywood Reporter",
-      "source_id": "the_hollywood_reporter",
-      "category": "Ratings",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMivAFBVV95cUxPd1FkMXZGeWFUQ2JwUEtpdFNsT0stSHJObURlS2FFYUFGRkFrY2hjTFZvRmtuS1FOUHFpZVIzZXRMcnd3dENVUmx0ZlROUnBFNHdYTC1LRV9tWmxFdGMxOXZZUWZuZ0FSX29mbl9Ham9VVUZHTDg0VjVROGl0UDF6blBzaXJaR2lYdGFFWENueVFa",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
