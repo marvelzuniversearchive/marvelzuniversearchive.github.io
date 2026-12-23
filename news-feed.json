@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:40:01.237070+00:00",
+  "generated_at": "2026-12-23T02:55:23.467696+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -38,7 +38,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-22T22:24:14+00:00",
+      "published_at": "2026-12-23T02:35:40+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -49,6 +49,28 @@
         "Doom"
       ],
       "external_id": "CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "mcuwillsimplifydowntoasingularuniverseafteravengerssecretwarsresetvowsmarvelboss",
+      "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+      "summary": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGtSZ2lCSUlNbjliSVhaa1FnTzcxU1JSdFMwS2pnX2RJUDUtc3FUb0R1RGNZU3d1WThrVEhGa3ZsUXJkTUpnVDlrXzItLXNfdThILW9VLU44QnQyUlRvdmV1MFdoR0p5ZGZPUDFVNDYxdzRsX1RiWHRTdnBLelBmeUtmSm84VjVrZzRnV1o0SnBFaTZSNk1Qbm92QlVuTnh3ZmNheHlfY2RBTndWZGlOdg?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-22T21:38:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMisAFBVV95cUxQRGtSZ2lCSUlNbjliSVhaa1FnTzcxU1JSdFMwS2pnX2RJUDUtc3FUb0R1RGNZU3d1WThrVEhGa3ZsUXJkTUpnVDlrXzItLXNfdThILW9VLU44QnQyUlRvdmV1MFdoR0p5ZGZPUDFVNDYxdzRsX1RiWHRTdnBLelBmeUtmSm84VjVrZzRnV1o0SnBF",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -125,6 +147,31 @@
         "Doom"
       ],
       "external_id": "CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhq",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfour",
+      "title": "Fantastic Four",
+      "summary": "Fantastic Four Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-22T02:20:34+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four"
+      ],
+      "related_characters": [
+        "Fantastic Four"
+      ],
+      "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -298,31 +345,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiY0FVX3lxTE5ndlktMHRpdXhMQlctRHcxVUZVa2VvU1R3NXdndERjQnAtUW5xbm1MR2Zxd0E3c19lNFNqckJDaVJOeEVMSmZkNVhGdlFYcElPY0JSTUlwV0luRXp0OWFmRFZENA",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "fantasticfour",
-      "title": "Fantastic Four",
-      "summary": "Fantastic Four Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-21T10:59:14+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four"
-      ],
-      "related_characters": [
-        "Fantastic Four"
-      ],
-      "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -525,7 +547,7 @@
       ],
       "external_id": "CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxh",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdayscoresbiggestweekendeverwith365mbeatingspidermanbrandnewday",
@@ -986,11 +1008,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-19T16:10:38+00:00",
+      "published_at": "2026-12-19T15:59:09+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -1000,7 +1022,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiYkFVX3lxTE0xTklwNUk4azdydGt1aTF6ZVQ1THQwTUg1anJ3OXFma19YVXd1TjY4cjJOQWlqd1RrSDFCNjBFT2xBdXJoa3p5aFhsVDJ6cm8wRHNPX0JfMmY0cGQ0SU42Wmtn",
+      "external_id": "CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1981,6 +2003,33 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTFBMTDlodHMyWmpmRFpqOVdhUGhfTGNJSW1QX3JaX1FDc0xlcjRtN3Jua3hLenJ0eXlDOWZucDRSek9aeG1CUTJnOU5EbF9mRnB1cVZLVFlHb1hYd1Ewb2NJcEltdnpnVVE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayimdbrating7110beatsdune3by6xinkoreanfootfallsbutlosestheaudience",
+      "title": "Avengers Doomsday IMDb Rating: 7.1/10; Beats Dune 3 by 6x in Korean Footfalls but Loses the Audience Rating Battle",
+      "summary": "Avengers Doomsday IMDb Rating: 7.1/10; Beats Dune 3 by 6x in Korean Footfalls but Loses the Audience Rating Battle IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MU3hLNmtjRHZDLXNfZFlvZzBjdk53MS0yeXJXNkhZaTM1MWRjRGFGemh0cnRNd1l4dUlmWVVMUkNHdjFNalFNQU52Q2ktTmpqX2w5ZkpnaGlZVW9CVnEtUERn?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Ratings",
+      "published_at": "2026-12-17T06:24:01+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE9MU3hLNmtjRHZDLXNfZFlvZzBjdk53MS0yeXJXNkhZaTM1MWRjRGFGemh0cnRNd1l4dUlmWVVMUkNHdjFNalFNQU52Q2ktTmpqX2w5ZkpnaGlZVW9CVnEtUERn",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3714,54 +3763,6 @@
         "Doom"
       ],
       "external_id": "CBMiggFBVV95cUxPbjBjRlhQenBlVldDN3RmMVNkRW5xOHJsSy1uZGhIUGJ6YnE5S2lSRHBUUWtTci1qRTRFV3lfMWpkaGFTeXd3b3E3V1pQNExSTHg4c3NNS181Q2hlTkM5MmNsNWl2eTFHaFJmZTZqeWd1TkwyLU10X1hMVzJwelBhZTdn",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "marvelcinematicuniversefilmsrankedbyimdbrating",
-      "title": "Marvel Cinematic Universe films ranked by IMDb rating",
-      "summary": "Marvel Cinematic Universe films ranked by IMDb rating IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tcmRxd0VjaDU3SU9ORVJWUEJYTVBuMWlMeS1pamZQZ0E4bC1oZTNqOEZsU21uRjJQeE5vYXhmM3ZMT3otRGtWZ0hnc29HelE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiT0FVX3lxTE0tcmRxd0VjaDU3SU9ORVJWUEJYTVBuMWlMeS1pamZQZ0E4bC1oZTNqOEZsU21uRjJQeE5vYXhmM3ZMT3otRGtWZ0hnc29HelE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayofficiallymakesmcuhistoryasoneofthefranchisesworstratedmovies",
-      "title": "‘Avengers: Doomsday’ Officially Makes MCU History as One of the Franchise’s Worst-Rated Movies",
-      "summary": "‘Avengers: Doomsday’ Officially Makes MCU History as One of the Franchise’s Worst-Rated Movies IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mY3l5NTRyQkMxWkdEWkpEcWcyYWJRY0dwaUU2YV9TakQtazU0a0RhSzY5WUZhVE91b3FYVG5aRXlfcmt5b1JCX0xXSGJxZ1JhSEpxeXRKTXhxT1VaMnV0STdpMm93SmM?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE1mY3l5NTRyQkMxWkdEWkpEcWcyYWJRY0dwaUU2YV9TakQtazU0a0RhSzY5WUZhVE91b3FYVG5aRXlfcmt5b1JCX0xXSGJxZ1JhSEpxeXRKTXhxT1VaMnV0STdpMm93SmM",
       "synopsis": "",
       "synopsis_status": "pending"
     }
