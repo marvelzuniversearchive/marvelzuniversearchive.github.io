@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:49:02.648391+00:00",
+  "generated_at": "2026-12-24T20:58:04.846146+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,33 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "kangsavengersdoomsdayfateaddressedbyformermcustar",
+      "title": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star",
+      "summary": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tNXFZU1czaGlzR2JpZFlZbjJ0cXV6d3FWOUFrMlBET3BVZUwwZmNOeG4tQmFRQVRKNVlaZHlKaUNfUmREeDBnT0R6RmI5aWhZTGw1eGRKSjE2aGI1dl9TMUNR?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T16:53:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTE5tNXFZU1czaGlzR2JpZFlZbjJ0cXV6d3FWOUFrMlBET3BVZUwwZmNOeG4tQmFRQVRKNVlaZHlKaUNfUmREeDBnT0R6RmI5aWhZTGw1eGRKSjE2aGI1dl9TMUNR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "xmen97season2",
       "title": "X-Men '97: Season 2",
@@ -291,7 +318,7 @@
       ],
       "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
@@ -317,7 +344,7 @@
       ],
       "external_id": "CBMifkFVX3lxTE5sV2xuRkt2cFIwV1RaUkNJQmd1dUdsUEsya1RibUlGaG5tSlo5X3Ficlp3WHN0bDdIU1dCaXBYUVhrSzRzYk5fTVVJV0pkQUJvcnZsMFhiQ1ROaDZhNUthYlJOQ21QcVZlTkE1NWpYT0YwTFlQblFqc041Q0RwQQ",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "behindthose2longtimeavengersverypainfuldeathsindoomsdayitjustendedupfeelingright",
@@ -341,7 +368,7 @@
       ],
       "external_id": "CBMihAFBVV95cUxNRnZSalRnR3NSalYyUm5nNXVlU1R3MkVqbEl6dzVBS3VkaTNwTzJHVDhXeGVMQ3Z2THhNZWVqLWhEUmtmcWVnQ0ptek42Qm8wV0VvT3hRdzE4ZkYyTTBxNGNNTHQzYTJpQ1owV1VKYWpIbXdaM3JLZDFteW5vV1YtT1ppN1M",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "msmarvelseason1",
@@ -563,6 +590,30 @@
         "Doom"
       ],
       "external_id": "CBMikAFBVV95cUxPaDhicEpaWFdyN2czNUZFX0RreFc1UG5IRHo4WFZOTG9hNEsxbW9iSHpRWk5ZVFhCSTZWZ1M1OXdtSlM4OXNzRmc3dE94N281cU02dnk4U2staFlvdlZaU2ZqZjROa2dKUUx0YjBOV1FEbXZCWmhEZjhoY0RFdE92VGZGV0hTZHZzQVIydTlwWTI",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayreviewmessybutdivertingdystopianfanservice",
+      "title": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
+      "summary": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUc3UVRlTXdoUDhFdDU0cy15VGh1WmYwZFpJZVFsUHZZMWhiY2pWYnJZc0N1VzhuZDBzb0JxNTRfaDZhbXNZTkJ5bUxhQktlQUVCZ0tCeU1HRXhacHN3RFl1bElvcktBU3dEZUdUU0c5LV9JcGJOSHp2TWNGTmVGRFBYd2s4WW5QLWRzOWtUVk1Ib2Znd3M1b0ktTGhBZ01hbHItb3BUMC1oYkU?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Ratings",
+      "published_at": "2026-12-22T18:46:32+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiqwFBVV95cUxQWUc3UVRlTXdoUDhFdDU0cy15VGh1WmYwZFpJZVFsUHZZMWhiY2pWYnJZc0N1VzhuZDBzb0JxNTRfaDZhbXNZTkJ5bUxhQktlQUVCZ0tCeU1HRXhacHN3RFl1bElvcktBU3dEZUdUU0c5LV9JcGJOSHp2TWNGTmVGRFBYd2s4WW5QLWRzOWtUVk1I",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2959,30 +3010,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaynegativereviewsraiseconcernsfromwallstreetanalystthismuchmoneyan",
-      "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
-      "summary": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’ Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzZZOTJnSF9VRkZRUjhnMkhlcWctYldBLVJocXhDTkVlUkpnMjVGSGpMNE1naGxNQnFRZ1JCT3N2UGFYeEVMZ0V2TkZ3YV95c3c4MXdlTXgyMEdQcnJMbW9ONUxHUVp3VUYwVFM5bGdtWGNlbTJhQ2VQeG5ia2RaMEoxSlg2WjM2T3JsaklPZ2s1MHQwWEI0WXhaV3VtdW1WTFhSTkliMFN5bC1Ia3k4VHlpWkVsWEdwaENzMU13?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Ratings",
-      "published_at": "2026-12-16T15:54:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMivgFBVV95cUxQZzZZOTJnSF9VRkZRUjhnMkhlcWctYldBLVJocXhDTkVlUkpnMjVGSGpMNE1naGxNQnFRZ1JCT3N2UGFYeEVMZ0V2TkZ3YV95c3c4MXdlTXgyMEdQcnJMbW9ONUxHUVp3VUYwVFM5bGdtWGNlbTJhQ2VQeG5ia2RaMEoxSlg2WjM2T3JsaklPZ2s1",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "charliecoxsaysdaredevilbornagainbeingcanceleddiffersfromnetflixaxingtheoriginals",
       "title": "Charlie Cox Says ‘Daredevil: Born Again’ Being Canceled Differs From Netflix Axing the Original Series: ‘We Ended on Our Terms’",
       "summary": "Charlie Cox Says ‘Daredevil: Born Again’ Being Canceled Differs From Netflix Axing the Original Series: ‘We Ended on Our Terms’ Variety",
@@ -3192,6 +3219,30 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE95cXR1ZXZseUJINGtLRUxsT0FCY3djbFVQd0Q2R05xZlFUa3dQZ1ZZSGdiZ19nRjhqaDBGWXdVQVhqWHUybkZ2OVpUVUVMdzRRWlhQc3lHeWVUcWxSZm9JSnYxUXVSZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaynegativereviewsraiseconcernsfromwallstreetanalystthismuchmoneyan",
+      "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
+      "summary": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzZZOTJnSF9VRkZRUjhnMkhlcWctYldBLVJocXhDTkVlUkpnMjVGSGpMNE1naGxNQnFRZ1JCT3N2UGFYeEVMZ0V2TkZ3YV95c3c4MXdlTXgyMEdQcnJMbW9ONUxHUVp3VUYwVFM5bGdtWGNlbTJhQ2VQeG5ia2RaMEoxSlg2WjM2T3JsaklPZ2s1MHQwWEI0WXhaV3VtdW1WTFhSTkliMFN5bC1Ia3k4VHlpWkVsWEdwaENzMU13?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMivgFBVV95cUxQZzZZOTJnSF9VRkZRUjhnMkhlcWctYldBLVJocXhDTkVlUkpnMjVGSGpMNE1naGxNQnFRZ1JCT3N2UGFYeEVMZ0V2TkZ3YV95c3c4MXdlTXgyMEdQcnJMbW9ONUxHUVp3VUYwVFM5bGdtWGNlbTJhQ2VQeG5ia2RaMEoxSlg2WjM2T3JsaklPZ2s1",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3694,57 +3745,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiZ0FVX3lxTE5xcTF4dFE1QzB0dV9iLXNmUG84dzVfVTEtZHh1a2ZZdEplZ3dVX1VvNTVjRUhscE1KNHhJclUwNlE0MkR3ZDRRZmZ1TXh0QWtNV0JMa2Q3MlR2UjJaRVI5Nmg1T180Zjg",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayadvancebookingrobertdowneyjrandchrisevansstarrerhitsrs250crorein",
-      "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs 250 crore in India",
-      "summary": "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs 250 crore in India The Times of India",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQdW9aRU50T3FYbnlRVjdOR0cyYkZtdnk4U191RTF2dnVNZHFzSGpNdmxSX0wtZUxyanRzM243dVcxTGhCa1NEb1ljTFBCOHhBSVZRNklJYWZmdElLbFQ3NjZfczQ2alJ0aHhCcm03SzVibF9TbkkxZ0NxNGtWaTg3WC1LVll3ZGJIMmpSOEJHQ0Q4Y0djWUt3cFQyeEhkY1ZQZjJtUndoTkNGYUh0Si1ma29WcjNZSEZjWE5TOWx3a1RMNXBFMWVzQnBEcmdXdlRKNFFYSFcxZDYxR0xRT2R5aXB5RTI0TnIyY0RidXh2NWhNUnpBbXpTVXRKaWpuQUx4Z3dvM2hPVlJYQUVEOXA0THduZDZ3SXV6aWdidkFQbUhhbkRXOTZ0N2IxTXY5WkFhZFlsS3ZTRmFjQzRWZzhzQndQT3c0VS1HTUFoZHpweGlvRzVrejJPMkg1SWQ3aHFvTzRjcThYY2hZNnFxT2h2b0l4X0VTdVFE0gH-AkFVX3lxTE9yY0lRVl9mcHV2czZLMVRFWUxZR29ELXEzSVl4YllEdDRUc25zdzJVSXpqSGZRaTJJemYzQkJsVm5SM3E2UjAzb2VLQVFobzlkX2VjV084SEFlTkxqd3JSTHVHOUV6OWhQOE13UktseDVPZlA1VmROM3kza2NkVzFNX2Z5bXJydTVUZnBIQkhURGw0TXBSZjhyZlZvYmItek1nT2NUU0w2XzFzVUhFZF9QSnFISTg2VkVDOWlYb0ZvVk5sU0FzUExCaWM5SUd2SzU3OTVJRDVXcDJHOTloWmxvLUZCeGlXSWVmYWJESnNsVUNOT3FvMFA5ekJRRHc5YTQ2SUdZdGdIQUdSZi0zRFdWRTBaU1AxdEpsQ05vQWFSRVBQZkUtaGNPRTRGcGRHWG1OTEtoRFZzNFVULUI1QnAzRUhCYU82MlFrSnQ5c202eEFEeW9mcjJzaE9hR3JIeTdKOEFYcFdjRkFDbXhTQzNxZWF2b2RyUXNxbkEyQ0E?oc=5",
-      "source": "Times of India",
-      "source_id": "times_of_india",
-      "category": "Marvel",
-      "published_at": "2026-12-16T00:58:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi-AJBVV95cUxQdW9aRU50T3FYbnlRVjdOR0cyYkZtdnk4U191RTF2dnVNZHFzSGpNdmxSX0wtZUxyanRzM243dVcxTGhCa1NEb1ljTFBCOHhBSVZRNklJYWZmdElLbFQ3NjZfczQ2alJ0aHhCcm03SzVibF9TbkkxZ0NxNGtWaTg3WC1LVll3ZGJIMmpSOEJHQ0Q4",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "doesavengersdoomsdayhaveapostcreditssceneaspoilerfreeguide",
-      "title": "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide",
-      "summary": "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZ0JYT3FaRUVyajBOY2Y0T1Z4NG1vR2pxUVp6M3RMay0xOEQ5R3BNS0QwbE9LR2tqNTFrUVhBUXB2OUhCVFNmamRDYjNUTjZsU1BTQU1ETTBiMEZ3NkNDTHdMZ01XMWNpX1E?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-16T00:48:10+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiakFVX3lxTFBZZ0JYT3FaRUVyajBOY2Y0T1Z4NG1vR2pxUVp6M3RMay0xOEQ5R3BNS0QwbE9LR2tqNTFrUVhBUXB2OUhCVFNmamRDYjNUTjZsU1BTQU1ETTBiMEZ3NkNDTHdMZ01XMWNpX1E",
       "synopsis": "",
       "synopsis_status": "pending"
     }
