@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:58:00.815664+00:00",
+  "generated_at": "2026-12-24T08:21:21.504821+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,53 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "daredevilbornagainseason2",
+      "title": "Daredevil: Born Again: Season 2",
+      "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-24T02:33:28+00:00",
+      "status": "reported",
+      "tags": [
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Daredevil"
+      ],
+      "external_id": "CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengerssecretwarsisendofourmultiversesagasayskevinfeige",
+      "title": "'Avengers: Secret Wars' Is \"End Of Our Multiverse Saga,\" Says Kevin Feige",
+      "summary": "'Avengers: Secret Wars' Is \"End Of Our Multiverse Saga,\" Says Kevin Feige Deadline",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4UExUVGpsVQ?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
+      "category": "Marvel",
+      "published_at": "2026-12-24T01:08:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "avengersdoomsdaydirectorsconfrontthosedeathsandbadreviewspeopleforgetthesearekid",
       "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
@@ -86,7 +133,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-23T19:56:56+00:00",
+      "published_at": "2026-12-23T20:06:31+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -244,56 +291,6 @@
       ],
       "external_id": "CBMiZ0FVX3lxTFA5MDFaTjNuZ1hIQVVKRHF6cGlKWWFJbEN5cDVqcVNrVE5JQ0d6SGRnUHFSUmtESjNvdFJTY2pvcVBqZlEtM2duSmNZNUJ4NnZaMjZJU2dGN1pZaTJTUFZ2dE0yR3F2V1k",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "daredevilbornagainseason2",
-      "title": "Daredevil: Born Again: Season 2",
-      "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-23T06:33:08+00:00",
-      "status": "reported",
-      "tags": [
-        "Daredevil"
-      ],
-      "related_characters": [
-        "Daredevil"
-      ],
-      "external_id": "CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-23T06:14:44+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
-      "synopsis": "",
       "synopsis_status": "pending"
     },
     {
@@ -309,7 +306,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-23T06:13:08+00:00",
+      "published_at": "2026-12-23T07:53:01+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four"
@@ -345,6 +342,31 @@
         "Silver Surfer"
       ],
       "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-23T06:00:36+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -523,6 +545,33 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "deadpoolwolverineaudiencereviews",
+      "title": "Deadpool & Wolverine | Audience Reviews",
+      "summary": "Deadpool & Wolverine | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR21rMUNudm1WT3Z6Ukw3bmRyNXo2UzR5T1ota1dwZnVvZnNXMzN0SzhkbXVlRm9XRVAwMkJiOU5Ld2VOZWZLajJ0U0dxUF9QVHBwbnZpWk9lUDFHVnI2aGNfN1Z6cGwzSGxvWXl3WWhGankydHp2UVBpM1hEX3RMcGVn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-22T02:34:39+00:00",
+      "status": "reported",
+      "tags": [
+        "Wolverine",
+        "Deadpool"
+      ],
+      "related_characters": [
+        "Wolverine",
+        "Deadpool"
+      ],
+      "external_id": "CBMiggFBVV95cUxPR21rMUNudm1WT3Z6Ukw3bmRyNXo2UzR5T1ota1dwZnVvZnNXMzN0SzhkbXVlRm9XRVAwMkJiOU5Ld2VOZWZLajJ0U0dxUF9QVHBwbnZpWk9lUDFHVnI2aGNfN1Z6cGwzSGxvWXl3WWhGankydHp2UVBpM1hEX3RMcGVn",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "avengersdoomsdaypostcreditssceneaddedtoallshowingsafterfanpushback",
       "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
       "summary": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback The Hollywood Reporter",
@@ -644,6 +693,27 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "the25bestperformancesinthemcuranked",
+      "title": "The 25 Best Performances in the MCU, Ranked",
+      "summary": "The 25 Best Performances in the MCU, Ranked IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPZHlnZ0ZILUNfMFc1ajlnRzNzS3hoZlZDWWtvZHl1aldUQXJIWElTbE9telNFendQR1RMQ3MtcEhXYnZoaXhSN2tjbFF6QQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-21T17:51:33+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiTkFVX3lxTFBPZHlnZ0ZILUNfMFc1ajlnRzNzS3hoZlZDWWtvZHl1aldUQXJIWElTbE9telNFendQR1RMQ3MtcEhXYnZoaXhSN2tjbFF6QQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "spaceballs2firesshotsatavengersdoomsdayinnewteaserasrottenmcusequeldebuts",
       "title": "'Spaceballs 2' Fires Shots at 'Avengers: Doomsday' in New Teaser as “Rotten” MCU Sequel Debuts",
       "summary": "'Spaceballs 2' Fires Shots at 'Avengers: Doomsday' in New Teaser as “Rotten” MCU Sequel Debuts IMDb",
@@ -756,6 +826,33 @@
       "external_id": "CBMikAFBVV95cUxQSklOVnBHNFdCV3UzTGl3OU5LZ200SlFlNXpEWDJrMjlZZkFuVDN6VHRBaV9YU1lqdjBtYkJCZzFraF9KR0FwbDFrX2lxV3A3TTJiU3JzTHU5V1UtdU96RVFJOEljRGZIVER2eWVodVMxZl9rVlJnM0VYbjZTeVZOQ3FnclBmYUtFaVk5RndQakQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaycastsalarieshowmuchdidtheactorstakehomefromrobertdowneyjrtochris",
+      "title": "Avengers: Doomsday Cast Salaries: How Much Did The Actors Take Home? From Robert Downey Jr. To Chris Evans!",
+      "summary": "Avengers: Doomsday Cast Salaries: How Much Did The Actors Take Home? From Robert Downey Jr. To Chris Evans! IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPMzBJd1ozcTBUQ3k2Q0xMcGV0YTd2YnFSUnR4N3pLNDdHWXA1Q0xiWDJZTG82THktTjhoZ1dQdEh5M1JJaC1BZWV0SFlfMVBIeU42RVRkVTNlLTBJX1d1MlJpZThnbGM?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-12-21T04:18:23+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZ0FVX3lxTFBPMzBJd1ozcTBUQ3k2Q0xMcGV0YTd2YnFSUnR4N3pLNDdHWXA1Q0xiWDJZTG82THktTjhoZ1dQdEh5M1JJaC1BZWV0SFlfMVBIeU42RVRkVTNlLTBJX1d1MlJpZThnbGM",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "thor",
@@ -1434,6 +1531,33 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "joerussoconfirmsavengersdoomsdayishidingmanymorecharactersthanmarvelhasrevealed",
+      "title": "Joe Russo Confirms ‘Avengers: Doomsday’ Is Hiding Many More Characters Than Marvel Has Revealed",
+      "summary": "Joe Russo Confirms ‘Avengers: Doomsday’ Is Hiding Many More Characters Than Marvel Has Revealed IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sSVFFcDNkOXlCMUZuN3lVU1dzYjVRcUVaY3FqV0QtQVBzbV9yM21NdGhDS0RBNGZsTVA0X21LczFndDc4eHFVVGs2ZTE3eFJHR3c?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Announcements",
+      "published_at": "2026-12-19T08:01:03+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiUkFVX3lxTE1sSVFFcDNkOXlCMUZuN3lVU1dzYjVRcUVaY3FqV0QtQVBzbV9yM21NdGhDS0RBNGZsTVA0X21LczFndDc4eHFVVGs2ZTE3eFJHR3c",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3626,132 +3750,6 @@
         "Doom"
       ],
       "external_id": "CBMiakFVX3lxTE5FWlJjMUh3VDh5TlRQemxSaDhSdm9aWFJVdk5hZ2tfSDR5bk5jYVltVkJjSTU1N2ZrWEh5UG0xbUFQaXNLRk45VmVuNExmSDQwY3JIUzlNMkpNSEdPZ0NxSEtoMlBxRldmd3c",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewafrustratingdisappointmentthatshouldvebeenthemovieoftheyea",
-      "title": "Avengers: Doomsday Review - A Frustrating Disappointment That Should've Been The Movie Of The Year",
-      "summary": "Avengers: Doomsday Review - A Frustrating Disappointment That Should've Been The Movie Of The Year ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndVdMQS02YWlrZ0lGajVDRHpqZ09HRjUyNkNISEUwemNtejZ6SUtPQngwS3ZEUk5WNjlDOHU0RWJBcVlBbHVpUUJ5cUV2aFpObXdaT3V3b0ZZV2pucUlRdmtfVDE?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-15T23:00:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZEFVX3lxTE1ndVdMQS02YWlrZ0lGajVDRHpqZ09HRjUyNkNISEUwemNtejZ6SUtPQngwS3ZEUk5WNjlDOHU0RWJBcVlBbHVpUUJ5cUV2aFpObXdaT3V3b0ZZV2pucUlRdmtfVDE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "gamblingsitesuspendsavengersdoomsdaypropbetsafterpotentialplotleaks",
-      "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
-      "summary": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlF3WkotUkZTSzJid0Q4NW93ajRVUnRabVAya0RTbHhWYmllVWJYdXdoWGtfZG1hcl83bUR2TmtQV0V5VmU4WERKczliNTF1WlBLZlUtQUFrYklpQjZfODlId0R2N2RYMldTR0FGM0FLSHo5cm84bGpoZXdJMGl3VzkzYlZxQklQWE9ZN09TalVaeG9NX1hxRQ?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Marvel",
-      "published_at": "2026-12-15T20:30:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimAFBVV95cUxOdlF3WkotUkZTSzJid0Q4NW93ajRVUnRabVAya0RTbHhWYmllVWJYdXdoWGtfZG1hcl83bUR2TmtQV0V5VmU4WERKczliNTF1WlBLZlUtQUFrYklpQjZfODlId0R2N2RYMldTR0FGM0FLSHo5cm84bGpoZXdJMGl3VzkzYlZxQklQWE9ZN09TalVa",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "ianmckellenjokesaboutnotunderstandingtheplotofavengersdoomsdayrussobrotherssayhe",
-      "title": "Ian McKellen Jokes About Not Understanding the Plot of ‘Avengers: Doomsday’; Russo Brothers Say He Loves ‘Poking Fun at the Process’",
-      "summary": "Ian McKellen Jokes About Not Understanding the Plot of ‘Avengers: Doomsday’; Russo Brothers Say He Loves ‘Poking Fun at the Process’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RZHpGdHdYQl9PUzlWSlV4dHJGeFd1QzBwVUQ4MXdNV3BFZ29lT3ZOcUxhYk1FU1VCaDZ4aTFia3ctUG91ZlFyX3hxZnk5ZXlWdGJSR2FSZWtRaTFydjdYRE9VNTItdw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T18:59:28+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE9RZHpGdHdYQl9PUzlWSlV4dHJGeFd1QzBwVUQ4MXdNV3BFZ29lT3ZOcUxhYk1FU1VCaDZ4aTFia3ctUG91ZlFyX3hxZnk5ZXlWdGJSR2FSZWtRaTFydjdYRE9VNTItdw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayscastlistisstillmissingthese11marvelcharacters",
-      "title": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
-      "summary": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QSGYyaGphcXlKS2NKdkFzVWRqdjl4eDR1Sm9jeDBiVGo0a29feGFmVFJtNkp3S2FnclgwTkJNajY0RURoMkM5MmxuZ1VYTHlYai1Hck1lNHJySWNDX0V1Q2VJaTlFWWM?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-15T18:05:39+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE1QSGYyaGphcXlKS2NKdkFzVWRqdjl4eDR1Sm9jeDBiVGo0a29feGFmVFJtNkp3S2FnclgwTkJNajY0RURoMkM5MmxuZ1VYTHlYai1Hck1lNHJySWNDX0V1Q2VJaTlFWWM",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayboxofficeopeningcouldbreakrecord",
-      "title": "'Avengers: Doomsday' Box Office Opening Could Break Record",
-      "summary": "'Avengers: Doomsday' Box Office Opening Could Break Record Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMwWHVQZEtKeV9NRWtuZmlmYzR3Mg?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Movies",
-      "published_at": "2026-12-15T18:03:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMw",
       "synopsis": "",
       "synopsis_status": "pending"
     }
