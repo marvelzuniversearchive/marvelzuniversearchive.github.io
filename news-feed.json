@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:21:21.504821+00:00",
+  "generated_at": "2026-12-24T15:49:02.648391+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,79 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-24T11:36:18+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdayanddunepartthreepushindiasrecordboxofficeyearevenhigherasmultipl",
+      "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+      "summary": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa0ZHLTYwZTM2M0NUSkJtZ1lUZWhseWh3T1Rnc3JwbV9Ha0JjN1lQNUxhX2ktRllEYXVrRmV4V1Z2OTF3Z1RNTHZqZ1p4UEt3VUdwVW1PYzB2MnZHQ0UweDBRekRTaDlYYTRsTkpyZUV0bllrQUVhbGxsOUFCb2k2WjJPb3J4R2luaGJ4cWZadU80WDZfb3dEM1VKeHVxdENwMWNWVTZPdG5Mdw?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-24T09:56:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiqgFBVV95cUxNa0ZHLTYwZTM2M0NUSkJtZ1lUZWhseWh3T1Rnc3JwbV9Ha0JjN1lQNUxhX2ktRllEYXVrRmV4V1Z2OTF3Z1RNTHZqZ1p4UEt3VUdwVW1PYzB2MnZHQ0UweDBRekRTaDlYYTRsTkpyZUV0bllrQUVhbGxsOUFCb2k2WjJPb3J4R2luaGJ4cWZadU80",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdayidratherdoomscroll",
+      "title": "‘Avengers: Doomsday’? I’d rather doomscroll",
+      "summary": "‘Avengers: Doomsday’? I’d rather doomscroll The Indian Express",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSGFtLVhqRGtKN0lSNjRybFM3d0NvUkF0SVNZTjJQTlVrRF9tcGpQYmRHRmt5ZGhIZm5Ebk5hSmdYWXcySmt1TnBxZExqb29tWEViaWU3bXRtZ2tBMVAxWUd1SGh2YVFDTXV1ZGdaYmY1S3JjaVBrQTgtSUJlZXVMRkxkY09SZG42dDQwekFSWDFTTlJXUzgxMWhNX0hYZTcwSDJRSEl0dWczR1J5SjVxcdIBtwFBVV95cUxQOTNhbTRjZjM3Wi1QZXZhXzFWNk42dmdDS0diVFFUTXlQcVZWN3poRFFxeHVmb3R0ZWpLNzhUMVVUUFExTDZXRFNuYmVLM0d3UEQ5bFNGbHNPckJmTThvc25qb1RieUxUZXFFQlNPLThyZk9BbW9jM0FhU3drMnZURXd4eWZ3VG5IaXNfV3dxN1VkWVRkQmhYUEtuOGdDaFpGNVYzVmhyRklQVmJ5bVAwSUREQUVEMGs?oc=5",
+      "source": "The Indian Express",
+      "source_id": "the_indian_express",
+      "category": "Marvel",
+      "published_at": "2026-12-24T08:16:54+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMisAFBVV95cUxPSGFtLVhqRGtKN0lSNjRybFM3d0NvUkF0SVNZTjJQTlVrRF9tcGpQYmRHRmt5ZGhIZm5Ebk5hSmdYWXcySmt1TnBxZExqb29tWEViaWU3bXRtZ2tBMVAxWUd1SGh2YVFDTXV1ZGdaYmY1S3JjaVBrQTgtSUJlZXVMRkxkY09SZG42dDQwekFSWDFT",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "daredevilbornagainseason2",
       "title": "Daredevil: Born Again: Season 2",
       "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
@@ -38,7 +111,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-24T02:33:28+00:00",
+      "published_at": "2026-12-24T01:56:48+00:00",
       "status": "reported",
       "tags": [
         "Daredevil"
@@ -69,6 +142,33 @@
         "Avengers"
       ],
       "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfourriseofthesilversurfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-23T23:32:33+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "related_characters": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -191,7 +291,7 @@
       ],
       "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
@@ -217,7 +317,7 @@
       ],
       "external_id": "CBMifkFVX3lxTE5sV2xuRkt2cFIwV1RaUkNJQmd1dUdsUEsya1RibUlGaG5tSlo5X3Ficlp3WHN0bDdIU1dCaXBYUVhrSzRzYk5fTVVJV0pkQUJvcnZsMFhiQ1ROaDZhNUthYlJOQ21QcVZlTkE1NWpYT0YwTFlQblFqc041Q0RwQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "behindthose2longtimeavengersverypainfuldeathsindoomsdayitjustendedupfeelingright",
@@ -241,7 +341,7 @@
       ],
       "external_id": "CBMihAFBVV95cUxNRnZSalRnR3NSalYyUm5nNXVlU1R3MkVqbEl6dzVBS3VkaTNwTzJHVDhXeGVMQ3Z2THhNZWVqLWhEUmtmcWVnQ0ptek42Qm8wV0VvT3hRdzE4ZkYyTTBxNGNNTHQzYTJpQ1owV1VKYWpIbXdaM3JLZDFteW5vV1YtT1ppN1M",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "msmarvelseason1",
@@ -315,58 +415,6 @@
         "Fantastic Four"
       ],
       "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "fantasticfourriseofthesilversurfer",
-      "title": "Fantastic Four: Rise of the Silver Surfer",
-      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-23T06:01:17+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "related_characters": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-23T06:00:36+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1562,6 +1610,58 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "whoplaysthelatverianwitchesinavengersdoomsdaymeetthe3actressesbehinddoctordoomsm",
+      "title": "Who Plays the Latverian Witches in ‘Avengers: Doomsday’? Meet the 3 Actresses Behind Doctor Doom’s Masked Allies",
+      "summary": "Who Plays the Latverian Witches in ‘Avengers: Doomsday’? Meet the 3 Actresses Behind Doctor Doom’s Masked Allies IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UU2xUVHY2UGllMldMdWNRT0twcUFCamtfei1tS2NjVW9PNU05TmNrMGhpUkNfejZfeWQ5SV9WdENWUVJBTnN1cXZiUE5vNVl2LUJOSjdEakxxX05hZXFWWnZmR0ljdw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-19T05:38:40+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZkFVX3lxTE1UU2xUVHY2UGllMldMdWNRT0twcUFCamtfei1tS2NjVW9PNU05TmNrMGhpUkNfejZfeWQ5SV9WdENWUVJBTnN1cXZiUE5vNVl2LUJOSjdEakxxX05hZXFWWnZmR0ljdw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "bladerunner2099limitedseriesaudiencereviews",
+      "title": "Blade Runner 2099: Limited Series | Audience Reviews",
+      "summary": "Blade Runner 2099: Limited Series | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uRlY1Rm9LQVE4UlFxUkhwRnhIdHIyRm9FMjhFSk5hWHRUOFVXVDk2Y1RVRmxUU2Y2TDZfNTE4UmlNdGVZYWhQMzkyTm5WSV9JNnZnTDlEZWxmTFpyVDNObXRFTEh4bUNTOFgxLTJNdkFqWW5kN2pFbTVrOVRIdw?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-19T04:09:50+00:00",
+      "status": "reported",
+      "tags": [
+        "Blade"
+      ],
+      "related_characters": [
+        "Blade"
+      ],
+      "external_id": "CBMifkFVX3lxTE1uRlY1Rm9LQVE4UlFxUkhwRnhIdHIyRm9FMjhFSk5hWHRUOFVXVDk2Y1RVRmxUU2Y2TDZfNTE4UmlNdGVZYWhQMzkyTm5WSV9JNnZnTDlEZWxmTFpyVDNObXRFTEh4bUNTOFgxLTJNdkFqWW5kN2pFbTVrOVRIdw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "xmen",
       "title": "X-Men",
       "summary": "X-Men Rotten Tomatoes",
@@ -2645,33 +2745,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaysinkstomcuslowestrottentomatoesscoreeverat45onnightbeforefirstsh",
-      "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-      "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Ratings",
-      "published_at": "2026-12-16T23:45:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4z",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "antmansspongecakerecipefromavengersdoomsdayhowtomakeyourownversionathome",
       "title": "Ant-Man’s Sponge Cake Recipe From ‘Avengers: Doomsday’: How to Make Your Own Version at Home",
       "summary": "Ant-Man’s Sponge Cake Recipe From ‘Avengers: Doomsday’: How to Make Your Own Version at Home IMDb",
@@ -2806,30 +2879,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayamisfirethatmayfurtherdiminishthemarvelbrandwallstreetanalystwar",
-      "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
-      "summary": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-16T18:30:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdayamisfirethatcoulddentmarvelanddisneywallstreetanalystwarns",
       "title": "'Avengers: Doomsday' A \"Misfire\" That Could Dent Marvel And Disney, Wall Street Analyst Warns",
       "summary": "'Avengers: Doomsday' A \"Misfire\" That Could Dent Marvel And Disney, Wall Street Analyst Warns Deadline",
@@ -2910,33 +2959,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaydebutsasoneofthelowestratedmcufilmsofalltimewith50onrottentomato",
-      "title": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes",
-      "summary": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes IGN",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndwYWRfekhlRjFsWEh0MEZvNWlCWDRmMk9FUkpfNmVrRjlUdXk4TzFSWXVTTGp2X2tFVUFJdUdRWA?oc=5",
-      "source": "IGN",
-      "source_id": "ign",
-      "category": "Ratings",
-      "published_at": "2026-12-16T16:29:35+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaynegativereviewsraiseconcernsfromwallstreetanalystthismuchmoneyan",
       "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
       "summary": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’ Variety",
@@ -2979,30 +3001,6 @@
         "Daredevil"
       ],
       "external_id": "CBMimgFBVV95cUxONlN4MFRFbERPOHJ5c2c2eEQ2cjdMTy0xeWRrWmJsdENzOGdaSWJaYWt5aVpZVkxma3p6S09hUUtVbXFZQnp4dTZTZ1ppNkJzRmYtRXh6cVdQM19wZzVpS2lsUmttRHBTNGtPRkwtM2tBRjVmbUZQWWZ3cnRuWlZoZlh6VU9WSmFkMUNmS0RMMGRZ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewsleadwallstreetanalysttoringalarmbellsthismuchmoneyandtale",
-      "title": "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better",
-      "summary": "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better The Hollywood Reporter",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWY1azk4b3JQTkUwMlNXdFRKd29jUnBOLWxtUkNuUW05UmNkdVFnMGVoVFFjZEpjb01kQ045dE5wS3lYZFRydmlTektWcEFWclVSenY2QnNzUHR2NE1RVEpFTnd4b1pGTXZzblp4SkdKU1FBbGx0REo2QmZWR0pmeVNhSTlxX1NTMEdhNFhFd2s1OFliSzdFZW5kcF9CVjFBMkJ1dlo2NjZ4QmpYWU9vcVc5bTlMN2V5RjdEYS1nbl9ZX1doeC1n?oc=5",
-      "source": "The Hollywood Reporter",
-      "source_id": "the_hollywood_reporter",
-      "category": "Ratings",
-      "published_at": "2026-12-16T13:27:56+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMixwFBVV95cUxPOWY1azk4b3JQTkUwMlNXdFRKd29jUnBOLWxtUkNuUW05UmNkdVFnMGVoVFFjZEpjb01kQ045dE5wS3lYZFRydmlTektWcEFWclVSenY2QnNzUHR2NE1RVEpFTnd4b1pGTXZzblp4SkdKU1FBbGx0REo2QmZWR0pmeVNhSTlxX1NTMEdhNFhFd2s1",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3194,6 +3192,108 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE95cXR1ZXZseUJINGtLRUxsT0FCY3djbFVQd0Q2R05xZlFUa3dQZ1ZZSGdiZ19nRjhqaDBGWXdVQVhqWHUybkZ2OVpUVUVMdzRRWlhQc3lHeWVUcWxSZm9JSnYxUXVSZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaysinkstomcuslowestrottentomatoesscoreeverat45onnightbeforefirstsh",
+      "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+      "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4z",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayamisfirethatmayfurtherdiminishthemarvelbrandwallstreetanalystwar",
+      "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
+      "summary": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns Deadline",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
+      "category": "Marvel",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaydebutsasoneofthelowestratedmcufilmsofalltimewith50onrottentomato",
+      "title": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes",
+      "summary": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes IGN",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndwYWRfekhlRjFsWEh0MEZvNWlCWDRmMk9FUkpfNmVrRjlUdXk4TzFSWXVTTGp2X2tFVUFJdUdRWA?oc=5",
+      "source": "IGN",
+      "source_id": "ign",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayreviewsleadwallstreetanalysttoringalarmbellsthismuchmoneyandtale",
+      "title": "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better",
+      "summary": "‘Avengers: Doomsday’ Reviews Lead Wall Street Analyst to Ring Alarm Bells: “This Much Money and Talent Should Have Yielded” Better The Hollywood Reporter",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOWY1azk4b3JQTkUwMlNXdFRKd29jUnBOLWxtUkNuUW05UmNkdVFnMGVoVFFjZEpjb01kQ045dE5wS3lYZFRydmlTektWcEFWclVSenY2QnNzUHR2NE1RVEpFTnd4b1pGTXZzblp4SkdKU1FBbGx0REo2QmZWR0pmeVNhSTlxX1NTMEdhNFhFd2s1OFliSzdFZW5kcF9CVjFBMkJ1dlo2NjZ4QmpYWU9vcVc5bTlMN2V5RjdEYS1nbl9ZX1doeC1n?oc=5",
+      "source": "The Hollywood Reporter",
+      "source_id": "the_hollywood_reporter",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMixwFBVV95cUxPOWY1azk4b3JQTkUwMlNXdFRKd29jUnBOLWxtUkNuUW05UmNkdVFnMGVoVFFjZEpjb01kQ045dE5wS3lYZFRydmlTektWcEFWclVSenY2QnNzUHR2NE1RVEpFTnd4b1pGTXZzblp4SkdKU1FBbGx0REo2QmZWR0pmeVNhSTlxX1NTMEdhNFhFd2s1",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3645,111 +3745,6 @@
         "Doom"
       ],
       "external_id": "CBMiakFVX3lxTFBZZ0JYT3FaRUVyajBOY2Y0T1Z4NG1vR2pxUVp6M3RMay0xOEQ5R3BNS0QwbE9LR2tqNTFrUVhBUXB2OUhCVFNmamRDYjNUTjZsU1BTQU1ETTBiMEZ3NkNDTHdMZ01XMWNpX1E",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewspraiserobertdowneyjrsvillainturnamidoverstuffedstorytelli",
-      "title": "‘Avengers: Doomsday’ reviews praise Robert Downey Jr.’s villain turn amid overstuffed storytelling",
-      "summary": "‘Avengers: Doomsday’ reviews praise Robert Downey Jr.’s villain turn amid overstuffed storytelling Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uYndMVWZqenFUOHEtRmQtck1Gb2x1WEpaMFZZblNCbVhIYTB4V0RqODlCUFFxa2ZKY0JZcDJtU0xWUkRjU2xFa3M0b0xWeXkxbGJHZG53YmdUV3ZwcGxvWTNGTkdNbVk?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Ratings",
-      "published_at": "2026-12-16T00:47:01+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE1uYndMVWZqenFUOHEtRmQtck1Gb2x1WEpaMFZZblNCbVhIYTB4V0RqODlCUFFxa2ZKY0JZcDJtU0xWUkRjU2xFa3M0b0xWeXkxbGJHZG53YmdUV3ZwcGxvWTNGTkdNbVk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaysetsalltimemcurottentomatoesscorerecord",
-      "title": "Avengers: Doomsday Sets All-Time MCU Rotten Tomatoes Score Record",
-      "summary": "Avengers: Doomsday Sets All-Time MCU Rotten Tomatoes Score Record ScreenRant",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-15T23:51:55+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "doomsdaysrottentomatoesdebutisarecordbreakinglowfortheavengersnarrowlyavoidsthem",
-      "title": "Doomsday’s Rotten Tomatoes Debut Is a Record-Breaking Low for The Avengers & Narrowly Avoids the MCU’s Worst Scores",
-      "summary": "Doomsday’s Rotten Tomatoes Debut Is a Record-Breaking Low for The Avengers & Narrowly Avoids the MCU’s Worst Scores ComicBook.com",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTmJHYmVPSk8zOEFTZ3V1S0E1M210NGZPNTFhRUdGYW40SXJRSXYxa1dNZDR0WERoazA1WDV2LUhVZzJsaUpSQUdYNm5ZSUhnaTlDNVd6N2dDUGxuWXZUdDlkam9jb1ExSUhxU3lFSFpMTG0wUFExcTNEYjNsSVhNNmpQN0ZmbE00cFlPS0VDQUNucDh6cW1wZ2VKNnAzSERIUEVBRWtpemEtOGZTQ3k4VXBHY2wwV3FraTFfZXB6cnpMX1huR2pqVkhrVDZTU3RCX3BkdEJ5dERmMy1GdTdN?oc=5",
-      "source": "ComicBook.com",
-      "source_id": "comicbook_com",
-      "category": "Ratings",
-      "published_at": "2026-12-15T23:51:37+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMi3wFBVV95cUxNTmJHYmVPSk8zOEFTZ3V1S0E1M210NGZPNTFhRUdGYW40SXJRSXYxa1dNZDR0WERoazA1WDV2LUhVZzJsaUpSQUdYNm5ZSUhnaTlDNVd6N2dDUGxuWXZUdDlkam9jb1ExSUhxU3lFSFpMTG0wUFExcTNEYjNsSVhNNmpQN0ZmbE00cFlPS0VDQUNu",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewrobertdowneyjrtriestodestroythemarvelcinematicuniverseinam",
-      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-      "summary": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWlJjMUh3VDh5TlRQemxSaDhSdm9aWFJVdk5hZ2tfSDR5bk5jYVltVkJjSTU1N2ZrWEh5UG0xbUFQaXNLRk45VmVuNExmSDQwY3JIUzlNMkpNSEdPZ0NxSEtoMlBxRldmd3c?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-15T23:49:25+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiakFVX3lxTE5FWlJjMUh3VDh5TlRQemxSaDhSdm9aWFJVdk5hZ2tfSDR5bk5jYVltVkJjSTU1N2ZrWEh5UG0xbUFQaXNLRk45VmVuNExmSDQwY3JIUzlNMkpNSEdPZ0NxSEtoMlBxRldmd3c",
       "synopsis": "",
       "synopsis_status": "pending"
     }
