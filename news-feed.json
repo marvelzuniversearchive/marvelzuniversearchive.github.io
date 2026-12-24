@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:45:01.589916+00:00",
+  "generated_at": "2026-12-24T01:58:00.815664+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,30 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "avengersdoomsdaydirectorsconfrontthosedeathsandbadreviewspeopleforgetthesearekid",
+      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+      "summary": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRfMGd5M0Y1MGxyMzk2bzhwblhLc1RjSQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Ratings",
+      "published_at": "2026-12-23T21:49:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRf",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "afterdoomsdayonly4marvelprojectswillbereleasedbeforeavengerssecretwars",
       "title": "After Doomsday, Only 4 Marvel Projects Will Be Released Before Avengers: Secret Wars",
       "summary": "After Doomsday, Only 4 Marvel Projects Will Be Released Before Avengers: Secret Wars ComicBook.com",
@@ -46,6 +70,31 @@
         "Doom"
       ],
       "external_id": "CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9x",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-23T19:56:56+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -210,7 +259,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-23T06:26:13+00:00",
+      "published_at": "2026-12-23T06:33:08+00:00",
       "status": "reported",
       "tags": [
         "Daredevil"
@@ -245,7 +294,7 @@
       ],
       "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "fantasticfour",
@@ -260,7 +309,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-23T06:05:31+00:00",
+      "published_at": "2026-12-23T06:13:08+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four"
@@ -270,7 +319,7 @@
       ],
       "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "fantasticfourriseofthesilversurfer",
@@ -285,7 +334,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-23T05:34:29+00:00",
+      "published_at": "2026-12-23T06:01:17+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four",
@@ -296,6 +345,31 @@
         "Silver Surfer"
       ],
       "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "xmenapocalypse",
+      "title": "X-Men: Apocalypse",
+      "summary": "X-Men: Apocalypse Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-23T05:38:12+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -548,31 +622,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-21T20:47:43+00:00",
-      "status": "reported",
-      "tags": [
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Iron Man"
-      ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "everyupcomingmarvelmovieandtvshowfromsecretwarstoxmen",
       "title": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’",
       "summary": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’ Entertainment Weekly",
@@ -806,6 +855,30 @@
         "Doom"
       ],
       "external_id": "CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaystarssayrussobrothersgaveopposingdirectiononsetonewouldsaydoonet",
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+      "summary": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’ Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWlOVVJDcmJBUFVrdzJNWWtaZE1GNlJkT3lrRUJqS0tHcGRhSXlEempLVFJoN0hzOURpXzZKSEVCVHp2TjBUenp1cW9lajA0MjNvdkZtWVY4RzU2alQteTJsMHlaLWI3SHY5cEtwdm1MQ3VOS0Nfc0NWSTBhQk9aQ0JLVTc4UWlyMnp5c3RHaDAwNUJLMVEzaERZRQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-20T21:47:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMimwFBVV95cUxPTWlOVVJDcmJBUFVrdzJNWWtaZE1GNlJkT3lrRUJqS0tHcGRhSXlEempLVFJoN0hzOURpXzZKSEVCVHp2TjBUenp1cW9lajA0MjNvdkZtWVY4RzU2alQteTJsMHlaLWI3SHY5cEtwdm1MQ3VOS0Nfc0NWSTBhQk9aQ0JLVTc4UWlyMnp5c3RHaDAw",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1101,6 +1174,33 @@
         "Doom"
       ],
       "external_id": "CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengerssecretwarscastwhosalivewhosdeadeverycharactersstatusafterdoomsday",
+      "title": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’",
+      "summary": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’ IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pTUFYbWNpRDMza2pxSjlmNFhFMnItM0YzbjdtSkE3MVpUTDNDTmdtVFhVQ29hSGFYNVBkek9yazFVUGtqZWw0N3QzZF9tMjU1VU0xdEZtZVhZSUxVYnZKNGt0RFFkX081d2c?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-12-20T15:18:04+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiakFVX3lxTE9pTUFYbWNpRDMza2pxSjlmNFhFMnItM0YzbjdtSkE3MVpUTDNDTmdtVFhVQ29hSGFYNVBkek9yazFVUGtqZWw0N3QzZF9tMjU1VU0xdEZtZVhZSUxVYnZKNGt0RFFkX081d2c",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3654,108 +3754,6 @@
       "external_id": "CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMw",
       "synopsis": "",
       "synopsis_status": "pending"
-    },
-    {
-      "id": "ianmckellenpokesfunatavengersdoomsdayreportsthathedidntunderstandtheplot",
-      "title": "Ian McKellen Pokes Fun at ‘Avengers: Doomsday’ Reports That He Didn’t Understand the Plot",
-      "summary": "Ian McKellen Pokes Fun at ‘Avengers: Doomsday’ Reports That He Didn’t Understand the Plot IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qU3ctVXZ3MnhoM24zdklNMFpQeEN5OHhsSm5uLVhycjE2Nk16LUtJZU9vLXZGX1ZKZlk4OHU5dGxxYlZsTHBFQnJpUHdvQXZrMjhlcFV3WWp3a2JuaUp0S2FTRkd5UQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T17:28:41+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE1qU3ctVXZ3MnhoM24zdklNMFpQeEN5OHhsSm5uLVhycjE2Nk16LUtJZU9vLXZGX1ZKZlk4OHU5dGxxYlZsTHBFQnJpUHdvQXZrMjhlcFV3WWp3a2JuaUp0S2FTRkd5UQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayfirstreactionspraisedowneyjrasnewmarvelmovietakesbigswings",
-      "title": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’",
-      "summary": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFRkVvNDI2U1JJNENnTmhNb3RKUUtrbWlJYVhTSVVuend4d2hnQklaSTBQWTJNZTZlVW9LZmtPRnA4c1pmRTNtZ05uSlZtTmVsSHdaTGg1R2piVldtT3hQdG4zRVZ1QQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Movies",
-      "published_at": "2026-12-15T11:06:18+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTFBFRkVvNDI2U1JJNENnTmhNb3RKUUtrbWlJYVhTSVVuend4d2hnQklaSTBQWTJNZTZlVW9LZmtPRnA4c1pmRTNtZ05uSlZtTmVsSHdaTGg1R2piVldtT3hQdG4zRVZ1QQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "othersmarvelcinematicuniversefilms",
-      "title": "Others: Marvel Cinematic Universe Films",
-      "summary": "Others: Marvel Cinematic Universe Films IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sSkE0Z3FFTE5ZVGYzRUtrZ05vYjljZjJGN0thMGh0cVMyVnN1YUwxZnBXbjZxS1lBaWQxRmtGYVFaOVJsUUNlck8tM3A1emtIa21TTmRoQlVlQmlnMm5GUjQxakZxUQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T10:01:40+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZkFVX3lxTE1sSkE0Z3FFTE5ZVGYzRUtrZ05vYjljZjJGN0thMGh0cVMyVnN1YUwxZnBXbjZxS1lBaWQxRmtGYVFaOVJsUUNlck8tM3A1emtIa21TTmRoQlVlQmlnMm5GUjQxakZxUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "chrisevanschrishemsworthdetailspecialperksonavengersdoomsdayset",
-      "title": "Chris Evans, Chris Hemsworth Detail Special Perks on ‘Avengers: Doomsday’ Set",
-      "summary": "Chris Evans, Chris Hemsworth Detail Special Perks on ‘Avengers: Doomsday’ Set IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MSUVwN0I2V2RnS3pnS2lybnFucWZQZmZLWDV5YXRZQWNVNnJSNjRrZjVqaG9kMjVWcVRHTlV1NktMbXB0aUx4emZrcjBxTklCT29zVGE4S2JmU1d3ekpUOExrYjh5S1E?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-15T10:01:39+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE5MSUVwN0I2V2RnS3pnS2lybnFucWZQZmZLWDV5YXRZQWNVNnJSNjRrZjVqaG9kMjVWcVRHTlV1NktMbXB0aUx4emZrcjBxTklCT29zVGE4S2JmU1d3ekpUOExrYjh5S1E",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
