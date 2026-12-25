@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:58:04.846146+00:00",
+  "generated_at": "2026-12-25T01:06:12.014873+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -49,6 +49,27 @@
         "Doom"
       ],
       "external_id": "CBMiYkFVX3lxTE5tNXFZU1czaGlzR2JpZFlZbjJ0cXV6d3FWOUFrMlBET3BVZUwwZmNOeG4tQmFRQVRKNVlaZHlKaUNfUmREeDBnT0R6RmI5aWhZTGw1eGRKSjE2aGI1dl9TMUNR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "marvelmovies",
+      "title": "Marvel Movies",
+      "summary": "Marvel Movies IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T13:45:18+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -122,6 +143,27 @@
         "Doom"
       ],
       "external_id": "CBMisAFBVV95cUxPSGFtLVhqRGtKN0lSNjRybFM3d0NvUkF0SVNZTjJQTlVrRF9tcGpQYmRHRmt5ZGhIZm5Ebk5hSmdYWXcySmt1TnBxZExqb29tWEViaWU3bXRtZ2tBMVAxWUd1SGh2YVFDTXV1ZGdaYmY1S3JjaVBrQTgtSUJlZXVMRkxkY09SZG42dDQwekFSWDFT",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "marvelmoviesshows",
+      "title": "Marvel Movies / Shows",
+      "summary": "Marvel Movies / Shows IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxTEVUU0tUcE55QjBPSmsyTjEwamdDU1k1STJqUlZ5QWtIU0tLemVadmd0MW8tRUs5SE1mZ1N1eEtxSUNPei1KenQzaTVQakRyLV9CakQ1SnhIMEVfdl91Zkw0M2wyUQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T07:56:18+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTFBxTEVUU0tUcE55QjBPSmsyTjEwamdDU1k1STJqUlZ5QWtIU0tLemVadmd0MW8tRUs5SE1mZ1N1eEtxSUNPei1KenQzaTVQakRyLV9CakQ1SnhIMEVfdl91Zkw0M2wyUQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -344,7 +386,7 @@
       ],
       "external_id": "CBMifkFVX3lxTE5sV2xuRkt2cFIwV1RaUkNJQmd1dUdsUEsya1RibUlGaG5tSlo5X3Ficlp3WHN0bDdIU1dCaXBYUVhrSzRzYk5fTVVJV0pkQUJvcnZsMFhiQ1ROaDZhNUthYlJOQ21QcVZlTkE1NWpYT0YwTFlQblFqc041Q0RwQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "behindthose2longtimeavengersverypainfuldeathsindoomsdayitjustendedupfeelingright",
@@ -368,7 +410,7 @@
       ],
       "external_id": "CBMihAFBVV95cUxNRnZSalRnR3NSalYyUm5nNXVlU1R3MkVqbEl6dzVBS3VkaTNwTzJHVDhXeGVMQ3Z2THhNZWVqLWhEUmtmcWVnQ0ptek42Qm8wV0VvT3hRdzE4ZkYyTTBxNGNNTHQzYTJpQ1owV1VKYWpIbXdaM3JLZDFteW5vV1YtT1ppN1M",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "msmarvelseason1",
@@ -590,30 +632,6 @@
         "Doom"
       ],
       "external_id": "CBMikAFBVV95cUxPaDhicEpaWFdyN2czNUZFX0RreFc1UG5IRHo4WFZOTG9hNEsxbW9iSHpRWk5ZVFhCSTZWZ1M1OXdtSlM4OXNzRmc3dE94N281cU02dnk4U2staFlvdlZaU2ZqZjROa2dKUUx0YjBOV1FEbXZCWmhEZjhoY0RFdE92VGZGV0hTZHZzQVIydTlwWTI",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewmessybutdivertingdystopianfanservice",
-      "title": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-      "summary": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUc3UVRlTXdoUDhFdDU0cy15VGh1WmYwZFpJZVFsUHZZMWhiY2pWYnJZc0N1VzhuZDBzb0JxNTRfaDZhbXNZTkJ5bUxhQktlQUVCZ0tCeU1HRXhacHN3RFl1bElvcktBU3dEZUdUU0c5LV9JcGJOSHp2TWNGTmVGRFBYd2s4WW5QLWRzOWtUVk1Ib2Znd3M1b0ktTGhBZ01hbHItb3BUMC1oYkU?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Ratings",
-      "published_at": "2026-12-22T18:46:32+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiqwFBVV95cUxQWUc3UVRlTXdoUDhFdDU0cy15VGh1WmYwZFpJZVFsUHZZMWhiY2pWYnJZc0N1VzhuZDBzb0JxNTRfaDZhbXNZTkJ5bUxhQktlQUVCZ0tCeU1HRXhacHN3RFl1bElvcktBU3dEZUdUU0c5LV9JcGJOSHp2TWNGTmVGRFBYd2s4WW5QLWRzOWtUVk1I",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1003,7 +1021,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTFBTWW80bk9nbVM3NHFIVTFmWTJwdFQzRmJLRXFVTWk5NF9DOFZrdWxSdXFCeWNQZ29KRTZqVWFFWUNrQ2J3dzR2TlFKWlZfcFUwS3JWVGo4TGxGXzhOSzVnb3pDbTgtblE",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "thorthedarkworld",
@@ -2852,60 +2870,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayofficiallysetsalltimenegativerottentomatoesrecordforthemcu",
-      "title": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU",
-      "summary": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU ScreenRant",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-16T21:55:28+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayspoorrottentomatoesscoreraisesalarmformcusfutureaccordingtoexper",
-      "title": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert",
-      "summary": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert ScreenRant",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEzYWljQlA5TQ?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-16T21:37:05+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEz",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "howtherussosbroughtdoomtolifeinavengersdoomsdaywejustlovehimfromthecomics",
       "title": "How the Russos Brought Doom to Life in ‘Avengers: Doomsday’: ‘We Just Love Him From the Comics’",
       "summary": "How the Russos Brought Doom to Life in ‘Avengers: Doomsday’: ‘We Just Love Him From the Comics’ Marvel.com",
@@ -3219,6 +3183,60 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTE95cXR1ZXZseUJINGtLRUxsT0FCY3djbFVQd0Q2R05xZlFUa3dQZ1ZZSGdiZ19nRjhqaDBGWXdVQVhqWHUybkZ2OVpUVUVMdzRRWlhQc3lHeWVUcWxSZm9JSnYxUXVSZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayofficiallysetsalltimenegativerottentomatoesrecordforthemcu",
+      "title": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU",
+      "summary": "Avengers: Doomsday Officially Sets All-Time Negative Rotten Tomatoes Record For The MCU ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMidkFVX3lxTE0zcDd5ZHFaOTZzQ2x1TzduNUthNXl1ZkNFWkxZZ1dsMEVuMTlaRjJmMDVKZjUwdnB0NXFVRWVSX1JaTXprc3BuaVo4N2M3dkwwZG5tUlFBTWxybFVONTIxVHprcklWOEFhUWplZDBOWGlwUzVVdVE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayspoorrottentomatoesscoreraisesalarmformcusfutureaccordingtoexper",
+      "title": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert",
+      "summary": "Avengers: Doomsday’s Poor Rotten Tomatoes Score Raises Alarm For MCU’s Future, According To Expert ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEzYWljQlA5TQ?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMimAFBVV95cUxQWUtpLTZ5N0c2cXJpaUV0aHJJdXNSWXdKcjBMRFM0OWRwRmFHMHp3d2h2aUt2VlNBQW1ja3FXT1RpRzFsZTl6WU9EYTVwQklleU1SU2xVNkpLMm5Cd1RrNlhlREg3a0FLSkxYemNvMVhZQkhwYmlsNXpnVnlqNXRrUnFTVEt1RVlEZmNjR1RVVHEz",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3726,27 +3744,6 @@
       "external_id": "CBMiZkFVX3lxTE5pZkh3RDh2WTV5Ym5KTDV6Z08wcnAtaXVzUVU5SEFtSUtqeE1fU3Nic0FGeUI3cnhQSXRoLUlxeDlsTEFyMzRtcXI5cU44ZEw2WUtmbnhTRXp6elNscjB0SUhDZWRPQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "chrishemsworthsayshedlovetoplayamarvelvillain",
-      "title": "Chris Hemsworth Says He’d Love to Play a Marvel Villain",
-      "summary": "Chris Hemsworth Says He’d Love to Play a Marvel Villain IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xcTF4dFE1QzB0dV9iLXNmUG84dzVfVTEtZHh1a2ZZdEplZ3dVX1VvNTVjRUhscE1KNHhJclUwNlE0MkR3ZDRRZmZ1TXh0QWtNV0JMa2Q3MlR2UjJaRVI5Nmg1T180Zjg?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-16T01:03:37+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZ0FVX3lxTE5xcTF4dFE1QzB0dV9iLXNmUG84dzVfVTEtZHh1a2ZZdEplZ3dVX1VvNTVjRUhscE1KNHhJclUwNlE0MkR3ZDRRZmZ1TXh0QWtNV0JMa2Q3MlR2UjJaRVI5Nmg1T180Zjg",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
