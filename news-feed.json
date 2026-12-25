@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:11:28.227301+00:00",
+  "generated_at": "2026-12-25T20:32:21.661179+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,52 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "marvelssecretwarsteasemakesliveactionmilesmoralesspidergwenmuchmorelikely",
+      "title": "Marvel’s Secret Wars Tease Makes Live-Action Miles Morales & Spider-Gwen Much More Likely",
+      "summary": "Marvel’s Secret Wars Tease Makes Live-Action Miles Morales & Spider-Gwen Much More Likely ComicBook.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWtEUnZkeVR2Y1IxeW5hc2FtSENNc1pxSkRzVFhMa0Q3YTFHUndubTNKVEZMNjRxdmxIc2xvYjVWVnpQYWNaSjQxWFFCcFR1V2dDZS16Z2F2YllMd0FoekNFd0FzaU4xcjN0cVhmdzBvR2FzeFk4SUZ3M29UUWhfLVFyQnozMEQyVWcxd1dYendxODBjU1pyMWhIYlZkenJhZDJIMUJVWUlmU3dwZUpLTmtZb2ZiY09nT0VRaU9B?oc=5",
+      "source": "ComicBook.com",
+      "source_id": "comicbook_com",
+      "category": "Marvel",
+      "published_at": "2026-12-25T19:42:17+00:00",
+      "status": "reported",
+      "tags": [
+        "Miles Morales"
+      ],
+      "related_characters": [
+        "Miles Morales"
+      ],
+      "external_id": "CBMivgFBVV95cUxQdWtEUnZkeVR2Y1IxeW5hc2FtSENNc1pxSkRzVFhMa0Q3YTFHUndubTNKVEZMNjRxdmxIc2xvYjVWVnpQYWNaSjQxWFFCcFR1V2dDZS16Z2F2YllMd0FoekNFd0FzaU4xcjN0cVhmdzBvR2FzeFk4SUZ3M29UUWhfLVFyQnozMEQyVWcxd1dYendx",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "christmaseveboxofficeavengersdoomsdayleadsoverjumanji3",
+      "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3'",
+      "summary": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3' Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dMSnRsWEtTNHZNdTUtZl8zUnlORU1BcWk1aHF2SXNjVmhyY1g?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-25T18:37:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dM",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "kangsavengersdoomsdayfateaddressedbyformermcustar",
       "title": "Kang’s Avengers: Doomsday Fate Addressed By Former MCU Star",
@@ -331,7 +377,7 @@
       ],
       "external_id": "CBMipwFBVV95cUxNWXdVS1BRYW1JLWdBNUpMSjBGUk1MYUtYTHExUlZvMElEcFhvOGtKelVEbkZrR0otZ3RYQXpIS2pRM1NfVktXbEhOaThxR0ZfNDNhUmZnVk4zSFAyaVJIc3ZSR0NSajlCSDNSeWxxcVI3c0hlQmVxcFJ3dmlaVG9vZnBEdGs3WDdnWVhNYVdhaWZw",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "ironman2",
@@ -380,7 +426,7 @@
       ],
       "external_id": "CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
@@ -3678,55 +3724,6 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTE9ENjBNaXhGQlRHY3p4RHRVallSYjlvNHFGNnI5d21TYkFPNzFiSzF4RC1LVEVLVUlZazRTYmw1RmNYb2tQWUhzbE1EVU1hMFBFOHZDTlNmMzM0UnI4V1dyVElkcWNEV2c",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewscriticsgiveitlowestrottentomatoesscoreforanyavengersmovie",
-      "title": "‘Avengers: Doomsday’ Reviews: Critics Give It Lowest Rotten Tomatoes Score for Any ‘Avengers’ Movie Yet",
-      "summary": "‘Avengers: Doomsday’ Reviews: Critics Give It Lowest Rotten Tomatoes Score for Any ‘Avengers’ Movie Yet IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV2s3NW1yMlV6RzNuWFZUdk0tSVlyNi1xSVd0MHdFNVN3RXlLNXdqdzl2Q0hHNWo4M0oyQ0NmaTFKcnNfNUJNVVVNaHlmbGhreFFKS2dvenVTLURzMmVqVDJ3?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-16T01:39:20+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTE9YV2s3NW1yMlV6RzNuWFZUdk0tSVlyNi1xSVd0MHdFNVN3RXlLNXdqdzl2Q0hHNWo4M0oyQ0NmaTFKcnNfNUJNVVVNaHlmbGhreFFKS2dvenVTLURzMmVqVDJ3",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "thunderboltsaudiencereviews",
-      "title": "Thunderbolts* | Audience Reviews",
-      "summary": "Thunderbolts* | Audience Reviews Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1N3JMLV9pU3Itc01HeTNmQjdzc0lDaS1jdWhGZEgtWHl1VnZzTUROM05jNjhvVl9RSGJNVm9LWFJ6ZFNtWXg1czZMWkN3WEhWcW5MeXpTa0tTWUM2X2J3OW5EWVFKd1pnUUpWYlNfRHRkRGQt?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Ratings",
-      "published_at": "2026-12-16T01:28:14+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMidEFVX3lxTFA1N3JMLV9pU3Itc01HeTNmQjdzc0lDaS1jdWhGZEgtWHl1VnZzTUROM05jNjhvVl9RSGJNVm9LWFJ6ZFNtWXg1czZMWkN3WEhWcW5MeXpTa0tTWUM2X2J3OW5EWVFKd1pnUUpWYlNfRHRkRGQt",
       "synopsis": "",
       "synopsis_status": "pending"
     }
