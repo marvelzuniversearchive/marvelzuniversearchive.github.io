@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:34:39.271286+00:00",
+  "generated_at": "2026-12-26T06:39:17.591924+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -91,6 +91,34 @@
       "related_characters": [
         "Deadpool",
         "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "isdeadpoolinthexmenavengersdoomsdaydirectorsweighin",
+      "title": "Is Deadpool in the X-Men? ‘Avengers: Doomsday’ directors weigh in",
+      "summary": "Is Deadpool in the X-Men? ‘Avengers: Doomsday’ directors weigh in Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-24T17:43:43+00:00",
+      "status": "reported",
+      "tags": [
+        "Deadpool",
+        "Avengers",
+        "X-Men",
+        "Doom"
+      ],
+      "related_characters": [
+        "Deadpool",
+        "Avengers",
+        "X-Men",
         "Doom"
       ],
       "external_id": "CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM",
@@ -452,7 +480,7 @@
       ],
       "external_id": "CBMimwFBVV95cUxOd0ZLR3cxTzBPcHBqMkQzTDZVREE3UGRST3JZTmV4YTVhaWFPeFVVaGFOcHN0MHdOdU5DXzU4ZFExTmZTSm5PclRSeXBzOVJHQXdKR3JmZnF3TEFaUk44VjlnV09KaGpuMG05aUEzN0UxWnM4OTRvSjhIeWFwSFZFTXZIX0RqTk9UOTMwOFZpWEs0",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
@@ -3698,31 +3726,6 @@
         "Doom"
       ],
       "external_id": "CBMiYEFVX3lxTE91OE94VlJiLTU4QldncGlEeUlkMGhmbm5IdGxDSGxhOFBrMjd6di0wck9BN3FDU1BLSkdTZmVmV1FOSnI0dGkwcVY5UjdxeFBhaWQ4alZ4NjM0VXdfdzdPZA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmenthelaststand",
-      "title": "X-Men: The Last Stand",
-      "summary": "X-Men: The Last Stand Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-16T02:53:37+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     }
