@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:39:17.591924+00:00",
+  "generated_at": "2026-12-26T13:43:18.137114+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -153,27 +153,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "marvelmovies",
-      "title": "Marvel Movies",
-      "summary": "Marvel Movies IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-24T13:45:18+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "avengerssecretwarsdirectorsteasecrosspollinationofgenresforbattleworld",
       "title": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld",
       "summary": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld Entertainment Weekly",
@@ -290,6 +269,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "marvelmovies",
+      "title": "Marvel Movies",
+      "summary": "Marvel Movies IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T05:17:14+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "daredevilbornagainseason2",
       "title": "Daredevil: Born Again: Season 2",
       "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
@@ -333,6 +333,33 @@
         "Avengers"
       ],
       "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaybehindthescenesphotosconfirmamajorlocationchangespoilers",
+      "title": "Avengers: Doomsday Behind-The-Scenes Photos Confirm A Major Location Change - Spoilers",
+      "summary": "Avengers: Doomsday Behind-The-Scenes Photos Confirm A Major Location Change - Spoilers IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96MjZfamFJN1pTV0pOMVlYSnVkb2VESW5FcnE1Zkd0bHd6UFA1UDJEUEZ2elJvRmRXS2ZNYWlsNjVGOXV5eFF1VkpMcnR2cWNYS1BidEJWRFhLWUJ1LTIwdWxXdDUxQmc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T00:10:51+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZ0FVX3lxTE96MjZfamFJN1pTV0pOMVlYSnVkb2VESW5FcnE1Zkd0bHd6UFA1UDJEUEZ2elJvRmRXS2ZNYWlsNjVGOXV5eFF1VkpMcnR2cWNYS1BidEJWRFhLWUJ1LTIwdWxXdDUxQmc",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -504,7 +531,7 @@
       ],
       "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
@@ -727,6 +754,33 @@
       "external_id": "CBMiX0FVX3lxTFBHV2dudmFydlhYUXFZWHlScXZuV3RINTFZX2NIX1BKZ2RDZURZY3Rvek1PU2FjcWoyelVkd25TSUVxYVVkNGVDcnc4YUVYMUhYYmdkcE5pTHpuY1gyOXow",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "oneavengersdoomsdayactormayhavealreadyspoiledtheirreturninsecretwars",
+      "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
+      "summary": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jUV9FYUwwQXBVY2lmWUNSRmV4ekVCY3hxSTBlZnVXYVgxbWtKRFUwbDhCd1EzR3dyRGlKZXREd2h2WVdlWGdQY3JKV3E4Y18wMzlTVHZWQzJBUk14b1B1YjRsWFhIS2d3Qnc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-12-23T01:59:15+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiakFVX3lxTE5jUV9FYUwwQXBVY2lmWUNSRmV4ekVCY3hxSTBlZnVXYVgxbWtKRFUwbDhCd1EzR3dyRGlKZXREd2h2WVdlWGdQY3JKV3E4Y18wMzlTVHZWQzJBUk14b1B1YjRsWFhIS2d3Qnc",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "mcuwillsimplifydowntoasingularuniverseafteravengerssecretwarsresetvowsmarvelboss",
@@ -2115,33 +2169,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayaudiencereviewstheavengersshineinamovieaschaoticasthemultiverse",
-      "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-      "summary": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Ratings",
-      "published_at": "2026-12-18T22:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
       "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start",
       "summary": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start Deadline",
@@ -2417,6 +2444,33 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "avengersdoomsdayaudiencereviewstheavengersshineinamovieaschaoticasthemultiverse",
+      "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+      "summary": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMihwFBVV95cUxPYllVOVlVQ056MnhEOFZ0XzVEcGJhZkZYYjdWaE5jRUJCUlhROXlsQnktd1BHMFRTdDl1WUxHcnc1OS1tZ1BuVDFWcDl5dDdIdVZNZll0WDM0NVJnUjhJT0VCSzZRZktEbUxOR2xyNEs4cU5DU3JnRHM0VG9XcXFTZDk1c1lBOTQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "marveloneshottheconsultant",
       "title": "Marvel One-Shot: The Consultant",
       "summary": "Marvel One-Shot: The Consultant Rotten Tomatoes",
@@ -2563,32 +2617,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdaycameos14surpriseheroesfromxmenthemcuandbeyond",
-      "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
-      "summary": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Marvel",
-      "published_at": "2026-12-17T23:30:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "X-Men",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "X-Men",
-        "Doom"
-      ],
-      "external_id": "CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaystarsandrussobrothersonhonoringpatrickstewartandthexmenhowparent",
       "title": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’",
       "summary": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’ Variety",
@@ -2687,6 +2715,32 @@
         "Doom"
       ],
       "external_id": "CBMi5AFBVV95cUxOcUYzTVhsOFE5MUNkUmNITWxJclRYZlRFOXAzWnloRVdkRHF3aTA4ZHMzcFJONktHWEVSYjNVU2drbFA2Vmp0ajV4QmFrMi1ycDAtQnFON3FINF9XS2VXYjhrV1VpRlItRkNKVW9uSXpDS0JoR2ZSMGl1QkVXb2hac0FNbzludFpjVUpmX2czcVhw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaycameos14surpriseheroesfromxmenthemcuandbeyond",
+      "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
+      "summary": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "X-Men",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "X-Men",
+        "Doom"
+      ],
+      "external_id": "CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3677,55 +3731,6 @@
         "Doom"
       ],
       "external_id": "CBMiTkFVX3lxTFA5UVhsNGg2aTNONjBLTzJEajZyQWhnZndiTjVsYzY0LTlZMGV0MENJNkdydzZfTEpET012YlBPWTd3bk9kcUZtamdaRUhBUQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "charliecoxonwhydisneydaredevilbornagaincancellationdiffersfromnetflix",
-      "title": "Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix",
-      "summary": "Charlie Cox On Why Disney+ ‘Daredevil: Born Again’ Cancellation Differs From Netflix Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMk16Z0JuNkZpY2V1X2ZmWFNXYnZJQlVpc0JBaXhRSVgxVWdTcUNKRjF0bXBINkdsYml3N1oxUUVnLXZmU1R4dGM3Z3VNMV9oREhxZDFtWlVqMmRMbDRFVlFyQVNqN2Q5Z3dwWGxCMF9QcGNKVDVZM211S0YxN2ZaRndXWE95NXdwMTVNYnNIeWRNVW9GeU03NWpxNA?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-16T04:15:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Daredevil"
-      ],
-      "related_characters": [
-        "Daredevil"
-      ],
-      "external_id": "CBMimwFBVV95cUxOMk16Z0JuNkZpY2V1X2ZmWFNXYnZJQlVpc0JBaXhRSVgxVWdTcUNKRjF0bXBINkdsYml3N1oxUUVnLXZmU1R4dGM3Z3VNMV9oREhxZDFtWlVqMmRMbDRFVlFyQVNqN2Q5Z3dwWGxCMF9QcGNKVDVZM211S0YxN2ZaRndXWE95NXdwMTVNYnNIeWRN",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "howavengersdoomsdaycouldbreakthealltimeactorawardrecordforbiggestensemblenominee",
-      "title": "How ‘Avengers: Doomsday’ could break the all-time Actor Award record for biggest ensemble nominee",
-      "summary": "How ‘Avengers: Doomsday’ could break the all-time Actor Award record for biggest ensemble nominee IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91OE94VlJiLTU4QldncGlEeUlkMGhmbm5IdGxDSGxhOFBrMjd6di0wck9BN3FDU1BLSkdTZmVmV1FOSnI0dGkwcVY5UjdxeFBhaWQ4alZ4NjM0VXdfdzdPZA?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-16T03:43:23+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYEFVX3lxTE91OE94VlJiLTU4QldncGlEeUlkMGhmbm5IdGxDSGxhOFBrMjd6di0wck9BN3FDU1BLSkdTZmVmV1FOSnI0dGkwcVY5UjdxeFBhaWQ4alZ4NjM0VXdfdzdPZA",
       "synopsis": "",
       "synopsis_status": "pending"
     }
