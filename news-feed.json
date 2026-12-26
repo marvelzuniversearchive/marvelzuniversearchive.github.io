@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:32:21.661179+00:00",
+  "generated_at": "2026-12-26T00:34:39.271286+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -68,6 +68,32 @@
         "Doom"
       ],
       "external_id": "CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dM",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "soisdeadpoolofficiallyanxmanavengersdoomsdaydirectorsweighin",
+      "title": "So is Deadpool officially an X-Man? Avengers: Doomsday directors weigh in",
+      "summary": "So is Deadpool officially an X-Man? Avengers: Doomsday directors weigh in Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-24T17:43:43+00:00",
+      "status": "reported",
+      "tags": [
+        "Deadpool",
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Deadpool",
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiiAFBVV95cUxOMG1tT2c4Wk0zQlY0R3dtLTQ4enNibm5vUXNpTFhiX0pxTVVMU2s4V0dDM3FQUFNLVTd1TGxra2tVenYtX2dYdHhwM1NvcXhrSFNBUGlBak0xTWhqSXBNZEplNUNkS1AwYlpoZmZzaEY4UFA3NDJsV3k5SGd5VzcwMDlzb09WUnNM",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -377,7 +403,7 @@
       ],
       "external_id": "CBMipwFBVV95cUxNWXdVS1BRYW1JLWdBNUpMSjBGUk1MYUtYTHExUlZvMElEcFhvOGtKelVEbkZrR0otZ3RYQXpIS2pRM1NfVktXbEhOaThxR0ZfNDNhUmZnVk4zSFAyaVJIc3ZSR0NSajlCSDNSeWxxcVI3c0hlQmVxcFJ3dmlaVG9vZnBEdGs3WDdnWVhNYVdhaWZw",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "ironman2",
@@ -2411,33 +2437,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "avengersdoomsdayaudiencescoredoublesitsrottentomatoescriticsscore",
-      "title": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score",
-      "summary": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score Comic Book Resources",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wWld3UzkxUXMtLTM0Ty0wdDZBN1RFczl3anZ0YWh2OHRMd1dzdXNydzZ2aTlpYTEzUTkwcDQyWTFwaWRjNkRpNDJJVnNCV1F3N1k4aFBTN2ExaWVIUFRFWFQxa0c2WWpZUVdLV0E2SDUyMHVDMFI1aA?oc=5",
-      "source": "CBR",
-      "source_id": "cbr",
-      "category": "Ratings",
-      "published_at": "2026-12-18T04:46:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMieEFVX3lxTE5wWld3UzkxUXMtLTM0Ty0wdDZBN1RFczl3anZ0YWh2OHRMd1dzdXNydzZ2aTlpYTEzUTkwcDQyWTFwaWRjNkRpNDJJVnNCV1F3N1k4aFBTN2ExaWVIUFRFWFQxa0c2WWpZUVdLV0E2SDUyMHVDMFI1aA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdayrussosqawhosmoreevildoomorthanos",
       "title": "'Avengers: Doomsday' Russos Q&A: Who's More Evil..Doom or Thanos?",
       "summary": "'Avengers: Doomsday' Russos Q&A: Who's More Evil..Doom or Thanos? Deadline",
@@ -2660,6 +2659,33 @@
         "Doom"
       ],
       "external_id": "CBMi5AFBVV95cUxOcUYzTVhsOFE5MUNkUmNITWxJclRYZlRFOXAzWnloRVdkRHF3aTA4ZHMzcFJONktHWEVSYjNVU2drbFA2Vmp0ajV4QmFrMi1ycDAtQnFON3FINF9XS2VXYjhrV1VpRlItRkNKVW9uSXpDS0JoR2ZSMGl1QkVXb2hac0FNbzludFpjVUpmX2czcVhw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayaudiencescoredoublesitsrottentomatoescriticsscore",
+      "title": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score",
+      "summary": "Avengers: Doomsday Audience Score Doubles Its Rotten Tomatoes Critics Score Comic Book Resources",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wWld3UzkxUXMtLTM0Ty0wdDZBN1RFczl3anZ0YWh2OHRMd1dzdXNydzZ2aTlpYTEzUTkwcDQyWTFwaWRjNkRpNDJJVnNCV1F3N1k4aFBTN2ExaWVIUFRFWFQxa0c2WWpZUVdLV0E2SDUyMHVDMFI1aA?oc=5",
+      "source": "CBR",
+      "source_id": "cbr",
+      "category": "Ratings",
+      "published_at": "2026-12-17T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMieEFVX3lxTE5wWld3UzkxUXMtLTM0Ty0wdDZBN1RFczl3anZ0YWh2OHRMd1dzdXNydzZ2aTlpYTEzUTkwcDQyWTFwaWRjNkRpNDJJVnNCV1F3N1k4aFBTN2ExaWVIUFRFWFQxa0c2WWpZUVdLV0E2SDUyMHVDMFI1aA",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3697,33 +3723,6 @@
         "X-Men"
       ],
       "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewrobertdowneyjrsdoctordoomischillingbuttherestofmarvelsrepo",
-      "title": "Avengers: Doomsday Review – Robert Downey Jr.’s Doctor Doom Is Chilling, But the Rest of Marvel’s Reported $400 Million Event Feels Hollow",
-      "summary": "Avengers: Doomsday Review – Robert Downey Jr.’s Doctor Doom Is Chilling, But the Rest of Marvel’s Reported $400 Million Event Feels Hollow IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ENjBNaXhGQlRHY3p4RHRVallSYjlvNHFGNnI5d21TYkFPNzFiSzF4RC1LVEVLVUlZazRTYmw1RmNYb2tQWUhzbE1EVU1hMFBFOHZDTlNmMzM0UnI4V1dyVElkcWNEV2c?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-16T02:12:01+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE9ENjBNaXhGQlRHY3p4RHRVallSYjlvNHFGNnI5d21TYkFPNzFiSzF4RC1LVEVLVUlZazRTYmw1RmNYb2tQWUhzbE1EVU1hMFBFOHZDTlNmMzM0UnI4V1dyVElkcWNEV2c",
       "synopsis": "",
       "synopsis_status": "pending"
     }
