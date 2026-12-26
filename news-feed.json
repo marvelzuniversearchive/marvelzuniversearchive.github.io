@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:43:18.137114+00:00",
+  "generated_at": "2026-12-26T18:25:47.933635+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -1115,6 +1115,33 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiqAFBVV95cUxPSVhfZnJIZ28tNDFoeG91OHBXaGQ2UGh0UzBPOVJWVTRRbVRYdllKNV85SEpmYWFZZzlsbXVBS3Y2ci16YUZydEJLUHhYd1RYeHcwc0VzOWZJZnllQzNSUGtHSVJ3TnVvSlRfMzNmeUJ1OElIRlkyVmNJUS1JQzcyUVZwdUF2TlV2OXB4d21yX2tO",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayisafranchisekillernomatterhowmuchmoneyitmakes",
+      "title": "Avengers: Doomsday Is A Franchise Killer, No Matter How Much Money It Makes",
+      "summary": "Avengers: Doomsday Is A Franchise Killer, No Matter How Much Money It Makes IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUDJ5LW4wSlE2SERrR2Z2SVh1NHRTRjN3TGxuT05wQzMwTDc2UEE0VmJ1eUxaUVRzWnktakFwdzFhM1ZncWZQczNzX1YwY05kRC10SnFCQnc3bXRjZGdMTEQ0QjJYSk0?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-21T14:02:44+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiZ0FVX3lxTE0wUDJ5LW4wSlE2SERrR2Z2SVh1NHRTRjN3TGxuT05wQzMwTDc2UEE0VmJ1eUxaUVRzWnktakFwdzFhM1ZncWZQczNzX1YwY05kRC10SnFCQnc3bXRjZGdMTEQ0QjJYSk0",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3704,33 +3731,6 @@
         "Doom"
       ],
       "external_id": "CBMipwFBVV95cUxNZXljLUNBRmJRLUw5UFJ6Y2ZrdkhFMFRLU2p5c2RWSTZwdUJwSTJSc2pTYkpfNDlDczdyOW9uaUdNRGNuNzc5a2Y5MzlwekRhUURySktsUkJwTHVySXJ4TzdPWlVBM045ZHZCc210bzBmLVNMbVU4a1BhZUVKTHBWR3VuX2dZOHRTLV9idm9wa2pr",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayreviewsareinandsofaritsthelowestratedavengers",
-      "title": "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers",
-      "summary": "Avengers: Doomsday Reviews Are In, and So Far It’s the Lowest-Rated Avengers IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5UVhsNGg2aTNONjBLTzJEajZyQWhnZndiTjVsYzY0LTlZMGV0MENJNkdydzZfTEpET012YlBPWTd3bk9kcUZtamdaRUhBUQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-16T05:26:58+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiTkFVX3lxTFA5UVhsNGg2aTNONjBLTzJEajZyQWhnZndiTjVsYzY0LTlZMGV0MENJNkdydzZfTEpET012YlBPWTd3bk9kcUZtamdaRUhBUQ",
       "synopsis": "",
       "synopsis_status": "pending"
     }
