@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:58:34.845106+00:00",
+  "generated_at": "2026-12-27T19:27:39.714132+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -90,7 +90,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-26T22:19:18+00:00",
+      "published_at": "2026-12-26T22:07:46+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -1322,6 +1322,33 @@
       "external_id": "CBMiYkFVX3lxTE84eDlhZGlLZ3ppSzV4QnBWdnFVNHBidkpXZGR3d29PT2U0S0dMY1lCUkRXeUlLUDFRM1U3MUZPdWFMdkxzNTNpUm5rNVMwT0FSRml0by1ZYnRKV01kR2R6RWln",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "weekendboxofficeavengersdoomsdayscoresthebiggestopeningweekendofalltime",
+      "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
+      "summary": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Movies",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRn",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdayalltheboxofficerecordsbrokenmilestones",
@@ -3710,31 +3737,6 @@
         "Doom"
       ],
       "external_id": "CBMihgFBVV95cUxQVG1uOXVGUkRaT3Q1UGlNNVU1SlIyZVNlU0k2VWU0MlBvS21FTmpzcERxTVFOSXJ4akxNaUdka2ZGdlBRWkM3dXcwbnIzVlR4TkNCdG1zbjBidzFFd0h4c0NnUC1aZmY1NW1VOTN0NWRKYzlBUU9uVy03UzJzbDh4a3U0blBqQQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "thorloveandthunderaudiencereviews",
-      "title": "Thor: Love and Thunder | Audience Reviews",
-      "summary": "Thor: Love and Thunder | Audience Reviews Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGtPM1lYalI2cmpydUNCV2Zqa1UzTVBBR3ktRXhHOXc3VmJ2aGc5Yko5RnJ6aFFVQWt0aXUtbDF5eTI3QVFmUW85N0FEOTBvQ3N2ZGRhNnZzUl9WN0lmRmNpRTN2bUgybHlCdHYyclp6WUZFUXA1T0hkZ0otdzRFeQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Ratings",
-      "published_at": "2026-12-16T07:25:05+00:00",
-      "status": "reported",
-      "tags": [
-        "Thor"
-      ],
-      "related_characters": [
-        "Thor"
-      ],
-      "external_id": "CBMigAFBVV95cUxQVGtPM1lYalI2cmpydUNCV2Zqa1UzTVBBR3ktRXhHOXc3VmJ2aGc5Yko5RnJ6aFFVQWt0aXUtbDF5eTI3QVFmUW85N0FEOTBvQ3N2ZGRhNnZzUl9WN0lmRmNpRTN2bUgybHlCdHYyclp6WUZFUXA1T0hkZ0otdzRFeQ",
       "synopsis": "",
       "synopsis_status": "pending"
     }
