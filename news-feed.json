@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:30:30.026728+00:00",
+  "generated_at": "2026-12-27T07:46:39.304453+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,83 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "fantasticfour",
+      "title": "Fantastic Four",
+      "summary": "Fantastic Four Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-26T22:43:30+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four"
+      ],
+      "related_characters": [
+        "Fantastic Four"
+      ],
+      "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfourriseofthesilversurfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-26T22:30:10+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "related_characters": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-26T22:19:18+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "marvelssecretwarsteasemakesliveactionmilesmoralesspidergwenmuchmorelikely",
       "title": "Marvel’s Secret Wars Tease Makes Live-Action Miles Morales & Spider-Gwen Much More Likely",
@@ -68,6 +145,56 @@
         "Doom"
       ],
       "external_id": "CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dM",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmenapocalypse",
+      "title": "X-Men: Apocalypse",
+      "summary": "X-Men: Apocalypse Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-25T06:47:03+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "daredevilbornagainseason2",
+      "title": "Daredevil: Born Again: Season 2",
+      "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-25T00:03:14+00:00",
+      "status": "reported",
+      "tags": [
+        "Daredevil"
+      ],
+      "related_characters": [
+        "Daredevil"
+      ],
+      "external_id": "CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -287,32 +414,7 @@
       "related_characters": [],
       "external_id": "CBMiZkFVX3lxTFBxTEVUU0tUcE55QjBPSmsyTjEwamdDU1k1STJqUlZ5QWtIU0tLemVadmd0MW8tRUs5SE1mZ1N1eEtxSUNPei1KenQzaTVQakRyLV9CakQ1SnhIMEVfdl91Zkw0M2wyUQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "daredevilbornagainseason2",
-      "title": "Daredevil: Born Again: Season 2",
-      "summary": "Daredevil: Born Again: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-24T01:56:48+00:00",
-      "status": "reported",
-      "tags": [
-        "Daredevil"
-      ],
-      "related_characters": [
-        "Daredevil"
-      ],
-      "external_id": "CBMiakFVX3lxTE11OXJHRVNELTg1ZGk4NTNUY1liakJTM0YwZmN6WXBBNk00SHAyd01RZXlQLWJwUWZIa2ppbXJFSG5aSUpvUkZiMUp5dGJ1ZTNOODFmRE1MZlF6TFdsZEhMYm1zTlAzTFV1aHc",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengerssecretwarsisendofourmultiversesagasayskevinfeige",
@@ -334,7 +436,7 @@
       ],
       "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaybehindthescenesphotosconfirmamajorlocationchangespoilers",
@@ -361,34 +463,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTE96MjZfamFJN1pTV0pOMVlYSnVkb2VESW5FcnE1Zkd0bHd6UFA1UDJEUEZ2elJvRmRXS2ZNYWlsNjVGOXV5eFF1VkpMcnR2cWNYS1BidEJWRFhLWUJ1LTIwdWxXdDUxQmc",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "fantasticfourriseofthesilversurfer",
-      "title": "Fantastic Four: Rise of the Silver Surfer",
-      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-23T23:32:33+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "related_characters": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaydirectorsconfrontthosedeathsandbadreviewspeopleforgetthesearekid",
@@ -412,7 +487,7 @@
       ],
       "external_id": "CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRf",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "afterdoomsdayonly4marvelprojectswillbereleasedbeforeavengerssecretwars",
@@ -436,7 +511,7 @@
       ],
       "external_id": "CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9x",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "therussobrothersexplainwhatthatdinosaurscenereallymeansforavengerssecretwars",
@@ -457,31 +532,6 @@
         "Avengers"
       ],
       "external_id": "CBMipwFBVV95cUxNWXdVS1BRYW1JLWdBNUpMSjBGUk1MYUtYTHExUlZvMElEcFhvOGtKelVEbkZrR0otZ3RYQXpIS2pRM1NfVktXbEhOaThxR0ZfNDNhUmZnVk4zSFAyaVJIc3ZSR0NSajlCSDNSeWxxcVI3c0hlQmVxcFJ3dmlaVG9vZnBEdGs3WDdnWVhNYVdhaWZw",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-23T20:06:31+00:00",
-      "status": "reported",
-      "tags": [
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Iron Man"
-      ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -560,7 +610,7 @@
       ],
       "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
@@ -680,56 +730,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiT0FVX3lxTE0tcmRxd0VjaDU3SU9ORVJWUEJYTVBuMWlMeS1pamZQZ0E4bC1oZTNqOEZsU21uRjJQeE5vYXhmM3ZMT3otRGtWZ0hnc29HelE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "fantasticfour",
-      "title": "Fantastic Four",
-      "summary": "Fantastic Four Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-23T07:53:01+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four"
-      ],
-      "related_characters": [
-        "Fantastic Four"
-      ],
-      "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmenapocalypse",
-      "title": "X-Men: Apocalypse",
-      "summary": "X-Men: Apocalypse Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-23T05:38:12+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiXkFVX3lxTE1MbjNnRnhPR1BTVE43Uk5IUUE3cHllVjRxU001R3lxbFAtckxyeG82Qnpqc2RWQnV0TEhsbjhYNC14Sk54SUxUb0x1SW5MX2U3ZXY3TjhpZHZwMGJvVmc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
