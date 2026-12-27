@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:13:32.457112+00:00",
+  "generated_at": "2026-12-27T01:30:30.026728+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -153,6 +153,27 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "marvelmovies",
+      "title": "Marvel Movies",
+      "summary": "Marvel Movies IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T13:45:18+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "avengerssecretwarsdirectorsteasecrosspollinationofgenresforbattleworld",
       "title": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld",
       "summary": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld Entertainment Weekly",
@@ -265,27 +286,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiZkFVX3lxTFBxTEVUU0tUcE55QjBPSmsyTjEwamdDU1k1STJqUlZ5QWtIU0tLemVadmd0MW8tRUs5SE1mZ1N1eEtxSUNPei1KenQzaTVQakRyLV9CakQ1SnhIMEVfdl91Zkw0M2wyUQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "marvelmovies",
-      "title": "Marvel Movies",
-      "summary": "Marvel Movies IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-24T05:17:14+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -536,7 +536,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTE8wbmVZcWZ4ZWxLRU5aNjNHa1JKdG5BLTVFME4tUFE4WUY4cVE2NElxN3VUb0VUcWNKeGtSLURBZHh3TzRKR1daOUNUbUwzUzROVW1EeVNtZ0dhNnVWbXZkUnhMNGlCMG8",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
@@ -560,7 +560,7 @@
       ],
       "external_id": "CBMirAFBVV95cUxOQ2FRMjRjcUd4NWcxNHZlVVVSdzROTVp5aWNTZWVlTHJRUktfTkVtdDQwa1M2VzRFazRKNDVKSGRaQkctWDNocUpqNkI4NFB3aFRKbmZ3OE9EengyMmwxNTJLRnVhNnE4NHJWLTA4OVNPd3BxbzdRSy1zRlhHak9LN05Zd0ZnMS1QZWNQbXpUNUVK",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "moonknightsfateseeminglysealedafteravengersdoomsday",
@@ -2421,33 +2421,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "avengersdoomsdaysrottentomatoesaudiencescoreunveiledfollowinghistoricmcurecord",
-      "title": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record",
-      "summary": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record ScreenRant",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-18T14:08:20+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviewscores",
       "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
       "summary": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores IMDb",
@@ -2496,6 +2469,33 @@
         "Doom"
       ],
       "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaysrottentomatoesaudiencescoreunveiledfollowinghistoricmcurecord",
+      "title": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record",
+      "summary": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record ScreenRant",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk?oc=5",
+      "source": "Screen Rant",
+      "source_id": "screen_rant",
+      "category": "Ratings",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
       "synopsis": "",
       "synopsis_status": "pending"
     },
