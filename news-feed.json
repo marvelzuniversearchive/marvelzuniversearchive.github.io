@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:50:27.865543+00:00",
+  "generated_at": "2026-12-28T10:41:27.692136+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,30 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "chinaboxofficeavengersdoomsdaynears150millioninsecondframe",
+      "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+      "summary": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2xSVVpUQkc0M1V3ZEg3ME91OGlrVWlEdW5iWEhkeDNubGo2aUxpREtYN204TU9Ea3ZKem8tQXZHT0tJbzFpRGJzam42c0V4a25lazhDOWpROWl4U2NWTTRrS2dLU0dBaXRrOWd3NGh3VFk3TmoydFN2MnBXSDZvTncxaFQyZFhZbWh3T3JLVV9VS09pOWsyTWc3M0pLZ01n?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-28T07:09:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMioAFBVV95cUxPa2xSVVpUQkc0M1V3ZEg3ME91OGlrVWlEdW5iWEhkeDNubGo2aUxpREtYN204TU9Ea3ZKem8tQXZHT0tJbzFpRGJzam42c0V4a25lazhDOWpROWl4U2NWTTRrS2dLU0dBaXRrOWd3NGh3VFk3TmoydFN2MnBXSDZvTncxaFQyZFhZbWh3T3JLVV9V",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "everymarvelmoviecharacterrdjjustteasedforavengerssecretwarsrankedbylikelihood",
       "title": "Every Marvel Movie Character RDJ Just Teased For Avengers: Secret Wars, Ranked by Likelihood",
@@ -483,7 +507,7 @@
       ],
       "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "avengersdoomsdaybehindthescenesphotosconfirmamajorlocationchangespoilers",
@@ -534,7 +558,7 @@
       ],
       "external_id": "CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRf",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "afterdoomsdayonly4marvelprojectswillbereleasedbeforeavengerssecretwars",
@@ -558,7 +582,7 @@
       ],
       "external_id": "CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9x",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "therussobrothersexplainwhatthatdinosaurscenereallymeansforavengerssecretwars",
@@ -633,7 +657,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTE8wbmVZcWZ4ZWxLRU5aNjNHa1JKdG5BLTVFME4tUFE4WUY4cVE2NElxN3VUb0VUcWNKeGtSLURBZHh3TzRKR1daOUNUbUwzUzROVW1EeVNtZ0dhNnVWbXZkUnhMNGlCMG8",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
@@ -1492,33 +1516,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayfansreacttomcuslowestrottentomatoesscore",
-      "title": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
-      "summary": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score Variety",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Ratings",
-      "published_at": "2026-12-20T19:23:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxh",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdayscoresbiggestweekendeverwith365mbeatingspidermanbrandnewday",
       "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
       "summary": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’ The Hollywood Reporter",
@@ -1598,30 +1595,6 @@
       "id": "boxofficeavengersdoomsdayassemblessecondbiggestglobaldebuteverwith975million",
       "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
       "summary": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Movies",
-      "published_at": "2026-12-20T17:23:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayglobalboxofficeat975millionsecondbiggestopening",
-      "title": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening",
-      "summary": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening Variety",
       "coverage_tags": [],
       "image_url": "",
       "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
@@ -1786,6 +1759,57 @@
         "Doom"
       ],
       "external_id": "CBMiakFVX3lxTE9pTUFYbWNpRDMza2pxSjlmNFhFMnItM0YzbjdtSkE3MVpUTDNDTmdtVFhVQ29hSGFYNVBkek9yazFVUGtqZWw0N3QzZF9tMjU1VU0xdEZtZVhZSUxVYnZKNGt0RFFkX081d2c",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayfansreacttomcuslowestrottentomatoesscore",
+      "title": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
+      "summary": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score Variety",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxhc1YxZnB5cDlManY4SVc0TjNwWQ?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Ratings",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMipAFBVV95cUxOTUNIVXNYc3hfdTR1NFNYRjZRTjV3LUVLanFIbVVyR1RLYkRtNFhPVG9ISG9kc2E1eUN3ZllQOXBNRlczQXpMeGs4U0pxSW1ScUhpWjZTZHNqcjg1Sm1BVFFWZjFacVM0REt6aGcxZ3ZkYzVmcF9uWU02MXBOZTVCZFVuWHpEbmdLSnJ4MGZGZWxh",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayglobalboxofficeat975millionsecondbiggestopening",
+      "title": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening",
+      "summary": "'Avengers: Doomsday' Global Box Office at $975 Million, Second Biggest Opening Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0RUV6SkVHZldIdHBRT3JxbTdkbFl6QnY2eXJEZFZ2aA?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMisAFBVV95cUxOekt5YkVJem5LR0NnSHJoNW9mYUZ3Ri1iZEpMWHNCQjVyMFZCR2FXNDc3WFRxTjFTLXIzdWRhOFZDV2lBZVpsYTJtR0tmX1ZfRGF3QjRnM3N0aVgyWHNESElIVzFEM1llMGgzX2YzY1ZNQzJ5c19tdnZGVndlUnBRRVhWNlBVcWxEVmdIUlk0WEd0",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2150,30 +2174,6 @@
       "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "whodiesinavengersdoomsdayallthemcusoulslosttorobertdowneyjr",
-      "title": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr.",
-      "summary": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr. Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-12-19T01:29:46+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4",
-      "synopsis": "",
-      "synopsis_status": "pending"
     },
     {
       "id": "2marvelcharacters",
@@ -2589,6 +2589,30 @@
         "Doom"
       ],
       "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "whodiesinavengersdoomsdayallthemcusoulslosttorobertdowneyjr",
+      "title": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr.",
+      "summary": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr. Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3707,33 +3731,6 @@
         "Doom"
       ],
       "external_id": "CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaydebutsasoneofthelowestratedmcufilmsofalltimewith50onrottentomato",
-      "title": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes",
-      "summary": "Avengers: Doomsday Debuts as One of the Lowest-Rated MCU Films of All Time With 50% on Rotten Tomatoes IGN",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndwYWRfekhlRjFsWEh0MEZvNWlCWDRmMk9FUkpfNmVrRjlUdXk4TzFSWXVTTGp2X2tFVUFJdUdRWA?oc=5",
-      "source": "IGN",
-      "source_id": "ign",
-      "category": "Ratings",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiyAFBVV95cUxOM2F5aXdxb0VDbHJwd1pTbk1VNWdGR0JYX3dwbjFjeEhDYldwYVlCRUZxT05uWm4tWmhfNW5CVjNONDBweGltY0RnaGo5YWhSdTU4OFlpdklqb01oMHUzX0lYYVRYaVFRUVNieGNhRGNMcU1INjBpVjdteFg5MWRCUXZBRUE0SEtNNlZIZjNGVndw",
       "synopsis": "",
       "synopsis_status": "pending"
     }
