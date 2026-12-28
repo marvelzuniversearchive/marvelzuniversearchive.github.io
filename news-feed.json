@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:41:27.692136+00:00",
+  "generated_at": "2026-12-28T21:10:07.329141+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,85 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "avengersdoomsdayrevealsfirstofficiallookatrobertdowneyjrsgodemperordoom",
+      "title": "Avengers: Doomsday Reveals First Official Look At Robert Downey Jr.'s God Emperor Doom",
+      "summary": "Avengers: Doomsday Reveals First Official Look At Robert Downey Jr.'s God Emperor Doom IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oMkNfLVN2b2N1REhLMzViTTkySnZqSE1pVTJXR0NoaUtvSDVjS1NpUnVVQ1NudmJjUXhOQVROcVJmTFZLcWJIVjBzYUlYdjRVZ3RGODZjRG1uYURaOVdSbg?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Announcements",
+      "published_at": "2026-12-28T19:50:51+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYEFVX3lxTE9oMkNfLVN2b2N1REhLMzViTTkySnZqSE1pVTJXR0NoaUtvSDVjS1NpUnVVQ1NudmJjUXhOQVROcVJmTFZLcWJIVjBzYUlYdjRVZ3RGODZjRG1uYURaOVdSbg",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengersdoomsdaydirectorsrejectclaimsthatrobertdowneyjrasdoctordoomisstuntcastin",
+      "title": "Avengers: Doomsday Directors Reject Claims That Robert Downey Jr. As Doctor Doom Is Stunt Casting",
+      "summary": "Avengers: Doomsday Directors Reject Claims That Robert Downey Jr. As Doctor Doom Is Stunt Casting IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVbmJrT1JNNmY2LTZlVkRNNmQ0NVNCel9YZFZtWVUwV2gyZDZTZ0FHbE50VnEwYTh0NWU1Q3ZFSTZQVzBvOTZROFF4RDhNRE9kd3JEdVN5bXI5X1pJZEMxM0NR?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2026-12-28T18:06:34+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiYkFVX3lxTFBVbmJrT1JNNmY2LTZlVkRNNmQ0NVNCel9YZFZtWVUwV2gyZDZTZ0FHbE50VnEwYTh0NWU1Q3ZFSTZQVzBvOTZROFF4RDhNRE9kd3JEdVN5bXI5X1pJZEMxM0NR",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "ironman2",
+      "title": "Iron Man 2",
+      "summary": "Iron Man 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-28T13:24:27+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "chinaboxofficeavengersdoomsdaynears150millioninsecondframe",
       "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
       "summary": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame Variety",
@@ -46,6 +125,83 @@
         "Doom"
       ],
       "external_id": "CBMioAFBVV95cUxPa2xSVVpUQkc0M1V3ZEg3ME91OGlrVWlEdW5iWEhkeDNubGo2aUxpREtYN204TU9Ea3ZKem8tQXZHT0tJbzFpRGJzam42c0V4a25lazhDOWpROWl4U2NWTTRrS2dLU0dBaXRrOWd3NGh3VFk3TmoydFN2MnBXSDZvTncxaFQyZFhZbWh3T3JLVV9V",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmenthelaststand",
+      "title": "X-Men: The Last Stand",
+      "summary": "X-Men: The Last Stand Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-28T06:58:38+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfourriseofthesilversurfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-28T06:38:40+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "related_characters": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-28T05:48:19+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -84,7 +240,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-26T22:43:30+00:00",
+      "published_at": "2026-12-26T23:12:45+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four"
@@ -93,83 +249,6 @@
         "Fantastic Four"
       ],
       "external_id": "CBMiW0FVX3lxTFBhbU5mM25sSmtnZmVjaU0xVUpWXzlzY3NJN25xY0Zpd1R3V2xpMWdRVmxHNHJVY2Z4ZkdyTnA1bFVZOTFiazM3V0J6UTluSnRTMW84NGJibzZwLVk",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "fantasticfourriseofthesilversurfer",
-      "title": "Fantastic Four: Rise of the Silver Surfer",
-      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-26T22:26:53+00:00",
-      "status": "reported",
-      "tags": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "related_characters": [
-        "Fantastic Four",
-        "Silver Surfer"
-      ],
-      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "ironman2",
-      "title": "Iron Man 2",
-      "summary": "Iron Man 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-26T22:07:46+00:00",
-      "status": "reported",
-      "tags": [
-        "Iron Man"
-      ],
-      "related_characters": [
-        "Iron Man"
-      ],
-      "external_id": "CBMiVkFVX3lxTE1yUUliSG45RnF0ZXcwMHIzS1FLYTdocEhGUmRzVmVNVk40dWl2dEh6bm9VeW1ObnYzVTlVYjlmUzZtcDF2Y2VNSU1vaFBqUE04RmtOUENn",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmenthelaststand",
-      "title": "X-Men: The Last Stand",
-      "summary": "X-Men: The Last Stand Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-26T14:49:45+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -351,27 +430,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "marvelmovies",
-      "title": "Marvel Movies",
-      "summary": "Marvel Movies IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-24T13:45:18+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZkFVX3lxTFBZRElkRW0tV2hKUGhBckNza21XNC1jU2RmOGFnTnNuT0NkX0dfb2ZDSVZvdWtsMXF4aTBaV0hUR01sdGstNWxObkFSRHc3MW44TDJ0LTRkQjRDYjZwVTdzdDhTSmREQQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
       "id": "avengerssecretwarsdirectorsteasecrosspollinationofgenresforbattleworld",
       "title": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld",
       "summary": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld Entertainment Weekly",
@@ -390,31 +448,6 @@
         "Avengers"
       ],
       "external_id": "CBMijAFBVV95cUxOSktUcjE2RnZfQ2NFYTRpeWh5cjhVd2VIaVNCbWp3Y0RtSjlLczNXcjFPbmVlVHJXcVlRbHFORmk3UzIyeXR3ZjV1eU94aGFkSzZTcVJPeWR1dEpuVmVETEJXenV3WjZlS1NkaW1YNFlYd3RpWk53LVVqdVdUUzNaY09nZlNPdUdoNHFvOQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-24T11:36:18+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -485,7 +518,28 @@
       "related_characters": [],
       "external_id": "CBMiZkFVX3lxTFBxTEVUU0tUcE55QjBPSmsyTjEwamdDU1k1STJqUlZ5QWtIU0tLemVadmd0MW8tRUs5SE1mZ1N1eEtxSUNPei1KenQzaTVQakRyLV9CakQ1SnhIMEVfdl91Zkw0M2wyUQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelmovies",
+      "title": "Marvel Movies",
+      "summary": "Marvel Movies IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-24T05:17:14+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiZkFVX3lxTE9LalZQMzkwZmc5eDRURnV5aUJPQmh5N0hfWWxsSmxhQms4V1E0WGlsQjU2TlNPNi13Tm5kTGlFaGdISnJ2SzBYeENiekRMZHRwcEFTd3JTTXdwaGYwNlI4VVFkRXlCZw",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "avengerssecretwarsisendofourmultiversesagasayskevinfeige",
@@ -507,7 +561,7 @@
       ],
       "external_id": "CBMimAFBVV95cUxOVWMySzRMRlZnVlhXMUZhNTk1ZWZ2aGp6Mi1mMHBDaUtVNWhBYmRZdWxkdFhCSGJ0NTdJZG50UWpEQ0RtXzZEQ01aYWM5Mm91aDFIQnM5VFQyYXZDVjdYTFFwS29VdTMyVUdIc0hPbjFzMnBZTTBNaHFMQ3NrQzEtUjhPcXR1Z2h4MUJqQmZzdkt4",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaybehindthescenesphotosconfirmamajorlocationchangespoilers",
@@ -582,7 +636,7 @@
       ],
       "external_id": "CBMivAFBVV95cUxPVTRWVTVsckdBRXRpQV9EV2tsaDBqekJHeTB2Qkk1RnFQZFUtcFh6ZHlwNEV0VFJydnl0YVdQS3p0bEs0UkJSa3UwSWsxd0FkVzRxNkw2NWduT0xrd2JReG5rVXFCSEJZNElNcFJhN0F1VjNVbnB1UHRYSW96WmN0UUVkVHcxbDdxVG1MeTVubU9x",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "therussobrothersexplainwhatthatdinosaurscenereallymeansforavengerssecretwars",
@@ -604,7 +658,7 @@
       ],
       "external_id": "CBMipwFBVV95cUxNWXdVS1BRYW1JLWdBNUpMSjBGUk1MYUtYTHExUlZvMElEcFhvOGtKelVEbkZrR0otZ3RYQXpIS2pRM1NfVktXbEhOaThxR0ZfNDNhUmZnVk4zSFAyaVJIc3ZSR0NSajlCSDNSeWxxcVI3c0hlQmVxcFJ3dmlaVG9vZnBEdGs3WDdnWVhNYVdhaWZw",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "russobrothersofficiallyaddressapossibleavengersdoomsdaydirectorscut",
@@ -657,7 +711,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTE8wbmVZcWZ4ZWxLRU5aNjNHa1JKdG5BLTVFME4tUFE4WUY4cVE2NElxN3VUb0VUcWNKeGtSLURBZHh3TzRKR1daOUNUbUwzUzROVW1EeVNtZ0dhNnVWbXZkUnhMNGlCMG8",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "russobrotherssayavengersdoomsdaydirectorscutdoesntexistexplaintonystarkvariantan",
@@ -1444,30 +1498,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayalltheboxofficerecordsbrokenmilestones",
-      "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
-      "summary": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Movies",
-      "published_at": "2026-12-20T22:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaystarssayrussobrothersgaveopposingdirectiononsetonewouldsaydoonet",
       "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
       "summary": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’ Variety",
@@ -1488,30 +1518,6 @@
         "Doom"
       ],
       "external_id": "CBMimwFBVV95cUxPTWlOVVJDcmJBUFVrdzJNWWtaZE1GNlJkT3lrRUJqS0tHcGRhSXlEempLVFJoN0hzOURpXzZKSEVCVHp2TjBUenp1cW9lajA0MjNvdkZtWVY4RzU2alQteTJsMHlaLWI3SHY5cEtwdm1MQ3VOS0Nfc0NWSTBhQk9aQ0JLVTc4UWlyMnp5c3RHaDAw",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayboxofficealltherecordssmashedinopeningweekend",
-      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-      "summary": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Movies",
-      "published_at": "2026-12-20T20:22:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tj",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1616,54 +1622,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengersdoomsdayanddune3obliteraterecordforbiggestweekendinboxofficehistorywith4",
-      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
-      "summary": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2Unc1ak9qRF9HRkNTTElRUFhvUlNLMWpOR1VqVEN3Wg?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Movies",
-      "published_at": "2026-12-20T17:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaybreaksopeningweekendrecordwith365million",
-      "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
-      "summary": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Marvel",
-      "published_at": "2026-12-20T16:38:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "boxofficeglobalavengersdoomsday975mis2ndhighestopeningalltime",
       "title": "Box Office Global: 'Avengers: Doomsday' $975M Is 2nd Highest Opening All-Time",
       "summary": "Box Office Global: 'Avengers: Doomsday' $975M Is 2nd Highest Opening All-Time Deadline",
@@ -1759,6 +1717,102 @@
         "Doom"
       ],
       "external_id": "CBMiakFVX3lxTE9pTUFYbWNpRDMza2pxSjlmNFhFMnItM0YzbjdtSkE3MVpUTDNDTmdtVFhVQ29hSGFYNVBkek9yazFVUGtqZWw0N3QzZF9tMjU1VU0xdEZtZVhZSUxVYnZKNGt0RFFkX081d2c",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayalltheboxofficerecordsbrokenmilestones",
+      "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+      "summary": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones Deadline",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw?oc=5",
+      "source": "Deadline",
+      "source_id": "deadline",
+      "category": "Movies",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMigwFBVV95cUxPQVRUWGx6ZjhVd0E2SUZISzF3Tl9uS2RpQUM0TzVTMk5NbVd1aXE4VnNpZFRwR2JMX2pwSjBKYzlUQkh2Y1hrS0tPWnN5Q0U3dUVFT29pSlJXMEhqX0czSEpDdndpaEQtYkdTa0Q3b3RfTGZxUFJRbDJBcDk4anhsQ3RiYw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayboxofficealltherecordssmashedinopeningweekend",
+      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+      "summary": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tj",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdayanddune3obliteraterecordforbiggestweekendinboxofficehistorywith4",
+      "title": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
+      "summary": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2Unc1ak9qRF9HRkNTTElRUFhvUlNLMWpOR1VqVEN3Wg?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMisAFBVV95cUxQc1lOc01na2ZwMnVvc3BwTGdmZXRpSUhlN1pOWlhyQUFDbnBmek9rVFVjcXU2cHk4UDh5S1J2c001c05hTWktQW5kLTRVdzBtSEhhOGNXbnpuS180R190M1Jtd05wak5Zb0QzbXd1eUJCeXJDWXpMQmlsTkcxLU5LaUNtc3lrbWJoeFdBeG9saUk2",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "avengersdoomsdaybreaksopeningweekendrecordwith365million",
+      "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
+      "summary": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Marvel",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3680,57 +3734,6 @@
         "Doom"
       ],
       "external_id": "CBMivgFBVV95cUxQZzZZOTJnSF9VRkZRUjhnMkhlcWctYldBLVJocXhDTkVlUkpnMjVGSGpMNE1naGxNQnFRZ1JCT3N2UGFYeEVMZ0V2TkZ3YV95c3c4MXdlTXgyMEdQcnJMbW9ONUxHUVp3VUYwVFM5bGdtWGNlbTJhQ2VQeG5ia2RaMEoxSlg2WjM2T3JsaklPZ2s1",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaysinkstomcuslowestrottentomatoesscoreeverat45onnightbeforefirstsh",
-      "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-      "summary": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes Variety",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Ratings",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4z",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayamisfirethatmayfurtherdiminishthemarvelbrandwallstreetanalystwar",
-      "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
-      "summary": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-16T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5",
       "synopsis": "",
       "synopsis_status": "pending"
     }
