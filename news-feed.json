@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:40:22.475197+00:00",
+  "generated_at": "2026-12-29T19:08:30.651581+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -38,7 +38,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-29T08:45:51+00:00",
+      "published_at": "2026-12-29T09:18:08+00:00",
       "status": "reported",
       "tags": [
         "Fantastic Four",
@@ -113,7 +113,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Marvel",
-      "published_at": "2026-12-29T00:27:37+00:00",
+      "published_at": "2026-12-29T00:08:55+00:00",
       "status": "reported",
       "tags": [
         "Iron Man"
@@ -190,7 +190,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-28T20:54:27+00:00",
+      "published_at": "2026-12-28T20:01:48+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -281,6 +281,31 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "ironmanaudiencereviews",
+      "title": "Iron Man | Audience Reviews",
+      "summary": "Iron Man | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVjZIcFJEa19lblZXdDJYSzh4WjRxa0dELUZmdlFMN1FjX2R6SFFWclE2bXFvQmpybVY5bWtlcmNMdFBadlFOdWVxbzA0ZUxoMllZMHFyNm1yMlhuS3ViYjdkZHoxVzdhYjdZam5XTQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-28T14:01:21+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMib0FVX3lxTE9DVjZIcFJEa19lblZXdDJYSzh4WjRxa0dELUZmdlFMN1FjX2R6SFFWclE2bXFvQmpybVY5bWtlcmNMdFBadlFOdWVxbzA0ZUxoMllZMHFyNm1yMlhuS3ViYjdkZHoxVzdhYjdZam5XTQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "koreaboxofficeavengersdoomsdayretainsleadoverchristmasweekendasdunepartthreerise",
       "title": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
       "summary": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises Variety",
@@ -327,7 +352,7 @@
       ],
       "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "fantasticfour",
@@ -376,7 +401,7 @@
       ],
       "external_id": "CBMioAFBVV95cUxPa2xSVVpUQkc0M1V3ZEg3ME91OGlrVWlEdW5iWEhkeDNubGo2aUxpREtYN204TU9Ea3ZKem8tQXZHT0tJbzFpRGJzam42c0V4a25lazhDOWpROWl4U2NWTTRrS2dLU0dBaXRrOWd3NGh3VFk3TmoydFN2MnBXSDZvTncxaFQyZFhZbWh3T3JLVV9V",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "ironman3",
@@ -401,7 +426,7 @@
       ],
       "external_id": "CBMiVkFVX3lxTE50NVFNcmV4Q2JtandFa3ViRGlBNjgxLVZ3dkxVeWdnTFFUSFN0MDhMeXQyUWpwTHJmdGFidFZHMElQQkZoYW9reHFkRmJveFYtSk1pMTl3",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "deadpool",
@@ -449,6 +474,31 @@
       "external_id": "CBMisAFBVV95cUxNYTE3VlRsekRHaU5WSVlvZ0lSczNqTGlrRXhxLWFtN080dHVGTUVkTjZnUmVsb3RwZGNpdG5RckxLMldzdDd6WmlhWk8wUDd5dHFlNmJYcldFQklZWEhfMHdUdHV2MDh4akEtRV84SGZiZHhuYWNsSkVSckJkdUp2eXZqWWxYdkhJbVYtTFBuS0FN",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "noahjupesmysteryroleinavengerssecretwarsjustleaked",
+      "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked",
+      "summary": "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GSFZNQUZDT1NTQzFleFJmUEhPTk5lV3lBc29KUkhfUG9CREU4MFpmT18ydWl5Sk9uS0hvaWhjNmVGVGJ1ZHVmUnkyLXpiWmYxMVhQdFM2dlpPUWdqc211R0UxbDB3UTA?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-25T20:56:13+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMiZ0FVX3lxTE9GSFZNQUZDT1NTQzFleFJmUEhPTk5lV3lBc29KUkhfUG9CREU4MFpmT18ydWl5Sk9uS0hvaWhjNmVGVGJ1ZHVmUnkyLXpiWmYxMVhQdFM2dlpPUWdqc211R0UxbDB3UTA",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelssecretwarsteasemakesliveactionmilesmoralesspidergwenmuchmorelikely",
@@ -787,33 +837,6 @@
       "external_id": "CBMiZ0FVX3lxTE96MjZfamFJN1pTV0pOMVlYSnVkb2VESW5FcnE1Zkd0bHd6UFA1UDJEUEZ2elJvRmRXS2ZNYWlsNjVGOXV5eFF1VkpMcnR2cWNYS1BidEJWRFhLWUJ1LTIwdWxXdDUxQmc",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdaycastguideeveryconfirmedreturnplussurpriseadditionsmajorabsences",
-      "title": "‘Avengers: Doomsday’ Cast Guide: Every Confirmed Return, Plus Surprise Additions & Major Absences",
-      "summary": "‘Avengers: Doomsday’ Cast Guide: Every Confirmed Return, Plus Surprise Additions & Major Absences IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVWV5MmlyVUw3bTVjcTBlU3NVQTEtOG9xck5kaVg1RVBOUmh0d2RXNnZtMkdiM0ZDd1JuRzN3OXo5c0hRWGpCUGJYOVZSUURST1E?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-23T23:33:04+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiUkFVX3lxTFBvVWV5MmlyVUw3bTVjcTBlU3NVQTEtOG9xck5kaVg1RVBOUmh0d2RXNnZtMkdiM0ZDd1JuRzN3OXo5c0hRWGpCUGJYOVZSUURST1E",
-      "synopsis": "",
-      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaydirectorsconfrontthosedeathsandbadreviewspeopleforgetthesearekid",
@@ -1432,28 +1455,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "everyupcomingmarvelmovieandtvshowfromsecretwarstoxmen",
-      "title": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’",
-      "summary": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’ Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WmRaRm9WZkpPOENaVUQ3dHAtVXo2alVjRHE2Q25sbUUwWV9BM0w4d1hpNmZYLUNSa2I4SVVKTmhOcThEVnFGcnBWRkJ3c3NNZDdaSVZIRHRIUUJVLTRtU3dTbmZwZi15Z19KRmc5cGRvUzRTamc?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "TV",
-      "published_at": "2026-12-21T20:10:00+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMidkFVX3lxTFA5WmRaRm9WZkpPOENaVUQ3dHAtVXo2alVjRHE2Q25sbUUwWV9BM0w4d1hpNmZYLUNSa2I4SVVKTmhOcThEVnFGcnBWRkJ3c3NNZDdaSVZIRHRIUUJVLTRtU3dTbmZwZi15Z19KRmc5cGRvUzRTamc",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "the25bestperformancesinthemcuranked",
       "title": "The 25 Best Performances in the MCU, Ranked",
       "summary": "The 25 Best Performances in the MCU, Ranked IMDb",
@@ -1588,6 +1589,28 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMiY0FVX3lxTE5ndlktMHRpdXhMQlctRHcxVUZVa2VvU1R3NXdndERjQnAtUW5xbm1MR2Zxd0E3c19lNFNqckJDaVJOeEVMSmZkNVhGdlFYcElPY0JSTUlwV0luRXp0OWFmRFZENA",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "everyupcomingmarvelmovieandtvshowfromsecretwarstoxmen",
+      "title": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’",
+      "summary": "Every upcoming Marvel movie and TV show, from ‘Secret Wars’ to ‘X-Men’ Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WmRaRm9WZkpPOENaVUQ3dHAtVXo2alVjRHE2Q25sbUUwWV9BM0w4d1hpNmZYLUNSa2I4SVVKTmhOcThEVnFGcnBWRkJ3c3NNZDdaSVZIRHRIUUJVLTRtU3dTbmZwZi15Z19KRmc5cGRvUzRTamc?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "TV",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMidkFVX3lxTFA5WmRaRm9WZkpPOENaVUQ3dHAtVXo2alVjRHE2Q25sbUUwWV9BM0w4d1hpNmZYLUNSa2I4SVVKTmhOcThEVnFGcnBWRkJ3c3NNZDdaSVZIRHRIUUJVLTRtU3dTbmZwZi15Z19KRmc5cGRvUzRTamc",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3702,30 +3725,6 @@
         "Spider-Man"
       ],
       "external_id": "CBMifEFVX3lxTE5scEN1RmNRRlRyRHBLVG1qb0lXUThFdDFMN2FLMTFZdHJvX1pyUFZfSU52NjZyRzlmS2RBd19wbk9MVWthdWVnTTlSN3ozTFhDamo0ZVluY19Db2RxdEJkb2hEc0tWMXprZmloeEJHaVEzenVKTG5CNHVXcnY",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaywhatthecriticsaresayingaboutmarvelsmultiversereturn",
-      "title": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
-      "summary": "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFNtWjJDV0JtbTRTWkZYMmVYWFdLOTU0QldmNjVtVUsybmpEaTRpaGVHR2tvbGlxLW4tSE5MTWdyTHZEdEdRa2NRUURXcjdXaHNGaEdqdUhlZVY2ZFZfMllsSk5NUWZyZ3hidWk4b0l0Q0JkTW5ZWXBIZU1LTFpCOEh0aFVmUTB3dTFvMm1kTWdxYVpTT3N3Vg?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-16T09:44:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMimAFBVV95cUxQNFNtWjJDV0JtbTRTWkZYMmVYWFdLOTU0QldmNjVtVUsybmpEaTRpaGVHR2tvbGlxLW4tSE5MTWdyTHZEdEdRa2NRUURXcjdXaHNGaEdqdUhlZVY2ZFZfMllsSk5NUWZyZ3hidWk4b0l0Q0JkTW5ZWXBIZU1LTFpCOEh0aFVmUTB3dTFvMm1kTWdx",
       "synopsis": "",
       "synopsis_status": "pending"
     }
