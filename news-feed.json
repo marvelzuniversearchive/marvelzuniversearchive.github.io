@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:08:30.651581+00:00",
+  "generated_at": "2026-12-30T00:33:40.882079+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,29 +26,26 @@
   "article_count": 150,
   "articles": [
     {
-      "id": "fantasticfourriseofthesilversurfer",
-      "title": "Fantastic Four: Rise of the Silver Surfer",
-      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
+      "id": "avengersdoomsdaydirectorscommentarycomingtotheatersexclusive",
+      "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)",
+      "summary": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) The Hollywood Reporter",
+      "coverage_tags": [],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
+      "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2bFphYXR4ZGVfMkUyZ2NVNEJ4aQ?oc=5",
+      "source": "The Hollywood Reporter",
+      "source_id": "the_hollywood_reporter",
       "category": "Marvel",
-      "published_at": "2026-12-29T09:18:08+00:00",
+      "published_at": "2026-12-29T19:00:44+00:00",
       "status": "reported",
       "tags": [
-        "Fantastic Four",
-        "Silver Surfer"
+        "Avengers",
+        "Doom"
       ],
       "related_characters": [
-        "Fantastic Four",
-        "Silver Surfer"
+        "Avengers",
+        "Doom"
       ],
-      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "external_id": "CBMipAFBVV95cUxOMlMzTzRCcVpoclFjbk9GRDVvLVlIaEI3Mk1OcE1sckplcWZtSlFnc09hSTJGTHlFdjhfQnBmcW1NZ3ZhSzV4SGUwZ3BRZG50LWdGY3l0U1hsZm11c1ozMWJHVWNDejJrMWRnUk9LY3BkY1VTcHZBVDZWRVdFeFJVRDVXQkR3MHJMR19qdUFfTTI2",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -126,6 +123,31 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "xmenthelaststand",
+      "title": "X-Men: The Last Stand",
+      "summary": "X-Men: The Last Stand Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-28T22:54:02+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "spidermansdoctoroctopusactoralfredmolinagivesupdateonhismarvelfuture",
       "title": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
       "summary": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future IMDb",
@@ -147,6 +169,58 @@
         "Spider-Man"
       ],
       "external_id": "CBMiakFVX3lxTE83NnF5OXl6bTZ5MEJOcno0QWcteFhxSzFkZmhIZWJIamhud1c5SnByUGw2WmpncnlOWVExUXBfVTFSSkJnV3lYUVpSOVBsTGp0N2hJRTNiZ2g4LXlZSkU4RUx2RUlGeUdZZUE",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "fantasticfourriseofthesilversurfer",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "summary": "Fantastic Four: Rise of the Silver Surfer Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-28T22:20:13+00:00",
+      "status": "reported",
+      "tags": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "related_characters": [
+        "Fantastic Four",
+        "Silver Surfer"
+      ],
+      "external_id": "CBMifkFVX3lxTE1ZbldZOHRib1NuOTRiZEFqZWJ6ajI4S0pHaE00RklkVTFtVmNIaHJZdy1wa2tfS3FZNVBvanowR1JSZlhobHdCaFd2MVpRZTFwWkI3d3ZZclZKVDZPTEx6dGJabTI1R0pJd0tEZnZOUUpneGxWalkwcjhGSWp3UQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-28T21:49:36+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -174,31 +248,6 @@
         "Doom"
       ],
       "external_id": "CBMiYkFVX3lxTE5EcUpldS14Slppc2thdDNLR2d3LWlsSmV5UC1SVE5Sc2xKbFRBTHUySUEtV0JiZHFfREhrRVctQjEwT2pVMW1PRFl2b3hLV3NnYTVhakRzSENBVTJOX29PMHpR",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-28T20:01:48+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -326,31 +375,6 @@
         "Doom"
       ],
       "external_id": "CBMimgFBVV95cUxQbVAtNWZxZkw2aHNwMXRuX0UtVzM5U0c0dG4xbS1peGVQZjNBSlhiQmo2THZ1NWFnVGhxVEJaVi1BaVV0Tm01NHVXaTVfSHdRZ0U4emI4VFlXM1ZVMFdQR0FLS09tclZOV3JaQkdteGNONlRzb1RNRFJlekxCLXBJY0hmQ2NuaE1WdkVFdVRnc05F",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "xmenthelaststand",
-      "title": "X-Men: The Last Stand",
-      "summary": "X-Men: The Last Stand Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Marvel",
-      "published_at": "2026-12-28T07:17:52+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiZkFVX3lxTFBTelkzQXVTWFo2SHZZejFoLVNlcHdhTlNuUUc0QzBqQTllQkRDN0p4a2dfUS03WFIyRFA5MU5FTllQMHhfVFJNUlhaRUZDNFd5RHlha1ZxRC01WGJHdnZoc1ROdWJiQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3703,28 +3727,6 @@
       "tags": [],
       "related_characters": [],
       "external_id": "CBMibkFVX3lxTE9McGlrQm9VSWZabDhfZ21PRkZfaGMwdk9VeDZtaW1jaHkxS012Z0hlQVdKUGNXRzlSeVR2N0t0T3FtcFFKODBHYVlUakpPWEV3T2psNzk4NGI3M0xQUTFCVzNyWXRwYTVlelNEV29n",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "playstationdropsfreespidermandownloadyoudontneedpsplusfor",
-      "title": "PlayStation Drops Free Spider-Man Download You Don't Need PS Plus For",
-      "summary": "PlayStation Drops Free Spider-Man Download You Don't Need PS Plus For ScreenRant",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5scEN1RmNRRlRyRHBLVG1qb0lXUThFdDFMN2FLMTFZdHJvX1pyUFZfSU52NjZyRzlmS2RBd19wbk9MVWthdWVnTTlSN3ozTFhDamo0ZVluY19Db2RxdEJkb2hEc0tWMXprZmloeEJHaVEzenVKTG5CNHVXcnY?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Games",
-      "published_at": "2026-12-16T10:44:43+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man"
-      ],
-      "related_characters": [
-        "Spider-Man"
-      ],
-      "external_id": "CBMifEFVX3lxTE5scEN1RmNRRlRyRHBLVG1qb0lXUThFdDFMN2FLMTFZdHJvX1pyUFZfSU52NjZyRzlmS2RBd19wbk9MVWthdWVnTTlSN3ozTFhDamo0ZVluY19Db2RxdEJkb2hEc0tWMXprZmloeEJHaVEzenVKTG5CNHVXcnY",
       "synopsis": "",
       "synopsis_status": "pending"
     }
