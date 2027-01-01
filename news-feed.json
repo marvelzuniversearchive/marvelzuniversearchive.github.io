@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:51:20.918350+00:00",
+  "generated_at": "2027-01-01T18:40:45.912842+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -26,6 +26,33 @@
   "article_count": 150,
   "articles": [
     {
+      "id": "thissuperheroanimeserieshandlesitsmassivecastbetterthanavengersdoomsday",
+      "title": "This Superhero Anime Series Handles Its Massive Cast Better Than Avengers: Doomsday",
+      "summary": "This Superhero Anime Series Handles Its Massive Cast Better Than Avengers: Doomsday IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GaWNmUW9EUGY3OTl3dHVQbXB5cTNOVXdiWlhjRDlMYVZRWGpXNm8xeXZYYV9CMlctbjdIVFVTaXhqbEg2LWxoSVdTUzV6a096TlpVdEpJYUgxMDZQRWZYS3VGaVo5S0FYMmc?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Casting",
+      "published_at": "2027-01-01T14:20:02+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiakFVX3lxTE5GaWNmUW9EUGY3OTl3dHVQbXB5cTNOVXdiWlhjRDlMYVZRWGpXNm8xeXZYYV9CMlctbjdIVFVTaXhqbEg2LWxoSVdTUzV6a096TlpVdEpJYUgxMDZQRWZYS3VGaVo5S0FYMmc",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "xmen97season2",
       "title": "X-Men '97: Season 2",
       "summary": "X-Men '97: Season 2 Rotten Tomatoes",
@@ -38,7 +65,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2026-12-31T23:53:04+00:00",
+      "published_at": "2027-01-01T00:19:43+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -378,7 +405,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTFAxaXFyMUJxNS12QjlDYlp4WExBT05Yd3pBTGdOZFJQTkEyUzFVdWFaWVE4cm1Ua01wemNWVTVMdU5TSl9kbUdXVURGMTd3bk1tT2RzNHVoMVJOUkNHYXpKLW5VYklEUUk",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "xmenmarvelstudiosrebootwillcastthesethreekeymutantheroesinearly2027",
@@ -1140,6 +1167,30 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "avengersdoomsdaygiftsthe2026boxofficewithmajormilestoneasitcrosses1billionmark",
+      "title": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark",
+      "summary": "‘Avengers: Doomsday’ gifts the 2026 box office with major milestone as it crosses $1 billion mark Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1zQW5P?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Movies",
+      "published_at": "2026-12-27T22:31:49+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1z",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "marvelseeminglyrevealstheavengerssecretwarscastanditsfullofsurprises",
       "title": "Marvel seemingly reveals the Avengers: Secret Wars cast (and it's full of surprises)",
       "summary": "Marvel seemingly reveals the Avengers: Secret Wars cast (and it's full of surprises) IMDb",
@@ -1432,28 +1483,6 @@
       "synopsis_status": "pending"
     },
     {
-      "id": "avengerssecretwarsdirectorsteasecrosspollinationofgenresforbattleworld",
-      "title": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld",
-      "summary": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSktUcjE2RnZfQ2NFYTRpeWh5cjhVd2VIaVNCbWp3Y0RtSjlLczNXcjFPbmVlVHJXcVlRbHFORmk3UzIyeXR3ZjV1eU94aGFkSzZTcVJPeWR1dEpuVmVETEJXenV3WjZlS1NkaW1YNFlYd3RpWk53LVVqdVdUUzNaY09nZlNPdUdoNHFvOQ?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-12-24T12:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers"
-      ],
-      "related_characters": [
-        "Avengers"
-      ],
-      "external_id": "CBMijAFBVV95cUxOSktUcjE2RnZfQ2NFYTRpeWh5cjhVd2VIaVNCbWp3Y0RtSjlLczNXcjFPbmVlVHJXcVlRbHFORmk3UzIyeXR3ZjV1eU94aGFkSzZTcVJPeWR1dEpuVmVETEJXenV3WjZlS1NkaW1YNFlYd3RpWk53LVVqdVdUUzNaY09nZlNPdUdoNHFvOQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdayanddunepartthreepushindiasrecordboxofficeyearevenhigherasmultipl",
       "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
       "summary": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’ Variety",
@@ -1500,6 +1529,28 @@
       "external_id": "CBMisAFBVV95cUxPSGFtLVhqRGtKN0lSNjRybFM3d0NvUkF0SVNZTjJQTlVrRF9tcGpQYmRHRmt5ZGhIZm5Ebk5hSmdYWXcySmt1TnBxZExqb29tWEViaWU3bXRtZ2tBMVAxWUd1SGh2YVFDTXV1ZGdaYmY1S3JjaVBrQTgtSUJlZXVMRkxkY09SZG42dDQwekFSWDFT",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "avengerssecretwarsdirectorsteasecrosspollinationofgenresforbattleworld",
+      "title": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld",
+      "summary": "‘Avengers: Secret Wars’ directors tease ‘cross-pollination of genres’ for Battleworld Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSktUcjE2RnZfQ2NFYTRpeWh5cjhVd2VIaVNCbWp3Y0RtSjlLczNXcjFPbmVlVHJXcVlRbHFORmk3UzIyeXR3ZjV1eU94aGFkSzZTcVJPeWR1dEpuVmVETEJXenV3WjZlS1NkaW1YNFlYd3RpWk53LVVqdVdUUzNaY09nZlNPdUdoNHFvOQ?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-24T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMijAFBVV95cUxOSktUcjE2RnZfQ2NFYTRpeWh5cjhVd2VIaVNCbWp3Y0RtSjlLczNXcjFPbmVlVHJXcVlRbHFORmk3UzIyeXR3ZjV1eU94aGFkSzZTcVJPeWR1dEpuVmVETEJXenV3WjZlS1NkaW1YNFlYd3RpWk53LVVqdVdUUzNaY09nZlNPdUdoNHFvOQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelmoviesshows",
@@ -1891,6 +1942,32 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "whyspoilersspidermanwaschosenforthatsequenceinavengersdoomsday",
+      "title": "Why [SPOILER]’s Spider-Man was chosen for that sequence in ‘Avengers: Doomsday’",
+      "summary": "Why [SPOILER]’s Spider-Man was chosen for that sequence in ‘Avengers: Doomsday’ Entertainment Weekly",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96aE5jSUVwbi1ZWjBLbFJicjhaUVdQYzNleFdDOGJWQ1dBR2t6NjYxNmM5QnpFS1hWOUJueDVUeUFBUGkxamZqWjdiblVwRTRGTmhFWThHNF8xSnNjeTRCQ2pIVTVwZVp0STRiVThiN2hYeGt4NS1UN09GMA?oc=5",
+      "source": "Entertainment Weekly",
+      "source_id": "entertainment_weekly",
+      "category": "Marvel",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMie0FVX3lxTE96aE5jSUVwbi1ZWjBLbFJicjhaUVdQYzNleFdDOGJWQ1dBR2t6NjYxNmM5QnpFS1hWOUJueDVUeUFBUGkxamZqWjdiblVwRTRGTmhFWThHNF8xSnNjeTRCQ2pIVTVwZVp0STRiVThiN2hYeGt4NS1UN09GMA",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "playstationgamershaveuntildecember31tograbafreespidermandownload",
       "title": "PlayStation Gamers Have Until December 31 To Grab A Free Spider-Man Download",
       "summary": "PlayStation Gamers Have Until December 31 To Grab A Free Spider-Man Download ScreenRant",
@@ -2082,6 +2159,33 @@
         "Doom"
       ],
       "external_id": "CBMitwFBVV95cUxOZktzWU1LbmhsemJUNFNWNFNkZmFIdXU2M0drd3RFeDJLLWpoMzVIN0FCVXZTaEdHbEZrOWd3RTlCTnZmalRxOVZPZ1I0ZGtJM2xQOVFKeUk4NGctOWZDZlhRd3pvOFNNc0NQaFRKQkRqeHYycno5bjB1OFI4RzBJYVBlYmgxcmpfYjcyRnlpQ0ZE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "welcometobattleworldwhatsnextformarvelafteravengersdoomsday",
+      "title": "Welcome To Battleworld: What’s Next For Marvel After Avengers: Doomsday?",
+      "summary": "Welcome To Battleworld: What’s Next For Marvel After Avengers: Doomsday? Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWt6SzJVVV9LUkl6bkQxamtEa2MwaGdXQWlJNmhkUVhEaG53TTl3WXNwR1lBYWZfUnFqMXBUNkRiRklONDVjMEpyRE45bHNoZkRocVp6TEh3MnZaZm1oU2twNXZSb0pvVDlhU2NWWEVmRTlDSDdSWFVGcVVsOVNNckpUbG9oRjdEUjAyNmZyMmlWU3k2VzBF?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Marvel",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMilwFBVV95cUxNdWt6SzJVVV9LUkl6bkQxamtEa2MwaGdXQWlJNmhkUVhEaG53TTl3WXNwR1lBYWZfUnFqMXBUNkRiRklONDVjMEpyRE45bHNoZkRocVp6TEh3MnZaZm1oU2twNXZSb0pvVDlhU2NWWEVmRTlDSDdSWFVGcVVsOVNNckpUbG9oRjdEUjAyNmZyMmlW",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2363,6 +2467,28 @@
         "X-Men"
       ],
       "external_id": "CBMidkFVX3lxTFA5WmRaRm9WZkpPOENaVUQ3dHAtVXo2alVjRHE2Q25sbUUwWV9BM0w4d1hpNmZYLUNSa2I4SVVKTmhOcThEVnFGcnBWRkJ3c3NNZDdaSVZIRHRIUUJVLTRtU3dTbmZwZi15Z19KRmc5cGRvUzRTamc",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "everythingtoknowaboutavengerssecretwars",
+      "title": "Everything to Know About ‘Avengers: Secret Wars’",
+      "summary": "Everything to Know About ‘Avengers: Secret Wars’ Marvel.com",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFdBQ0VGbFM4Mk1UWkRxdDBFeUxRc0RCdnlIVGhtUGtsbUswX282bkhSVGhNMlczMWJHYlNHZWpiRVZSZFhsdnVjQ2lZcmZRcVFFenFUOWF3eExXSGlhMDhzYnlldnNJM3R1T3VsaEhaUzNSVl85LWZCWnJYX0s4U0lzRXY?oc=5",
+      "source": "Marvel",
+      "source_id": "marvel",
+      "category": "Marvel",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "status": "official",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMihAFBVV95cUxPcFdBQ0VGbFM4Mk1UWkRxdDBFeUxRc0RCdnlIVGhtUGtsbUswX282bkhSVGhNMlczMWJHYlNHZWpiRVZSZFhsdnVjQ2lZcmZRcVFFenFUOWF3eExXSGlhMDhzYnlldnNJM3R1T3VsaEhaUzNSVl85LWZCWnJYX0s4U0lzRXY",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3595,136 +3721,6 @@
       "external_id": "CBMiYkFVX3lxTE5EOVQyTDJYRmZRRU5YamVDX25TWmhyNDFJNV8taDM5czZ3X3VGeFZGckZsbE9fY2NpYWpqYnpCUklLZk9Pd01aQTd4dnJvYzYtZ2gxWUl6R0ZUdWtDZDNEYnZ3",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "globalgloomsdaycriticsworldwidegivenewavengersmoviefranchiselowreviewscores",
-      "title": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores",
-      "summary": "Global Gloomsday: Critics Worldwide Give New ‘Avengers’ Movie Franchise-Low Review Scores IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TMGdSN1ljZVd3MEktMU45U0lRTlB4Qmh3WmZseGN4dmdyNW5nOV9nV1F2LWFDM3NlR3ZDUlNyM2cxVml5Mmlob0MtRVZGLVA1UVZFWXdyTUN3N2I3Y1VRZVJWVndEcUlCNFE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-18T11:11:14+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers"
-      ],
-      "related_characters": [
-        "Avengers"
-      ],
-      "external_id": "CBMiakFVX3lxTE1TMGdSN1ljZVd3MEktMU45U0lRTlB4Qmh3WmZseGN4dmdyNW5nOV9nV1F2LWFDM3NlR3ZDUlNyM2cxVml5Mmlob0MtRVZGLVA1UVZFWXdyTUN3N2I3Y1VRZVJWVndEcUlCNFE",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "9avengersdoomsdaycameosrevealedeveryhiddenmarvelcharacterfromthetrailers",
-      "title": "9 Avengers: Doomsday Cameos Revealed – Every Hidden Marvel Character From The Trailers!",
-      "summary": "9 Avengers: Doomsday Cameos Revealed – Every Hidden Marvel Character From The Trailers! IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Announcements",
-      "published_at": "2026-12-18T08:42:47+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYEFVX3lxTE1ISFdEWnMzdWVnZ0NDWjJnMVFoVk5UOFVSbzl2aDJXV2IxSlhpWkgtZ2hwTjJlQ0NNaVdyUmphamZ6YUFkRkR0cGlGZU5rSUJaZVZJLUN0WlNZRThsc0h3OQ",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "whodiesinavengersdoomsdayallthemcusoulslosttorobertdowneyjr",
-      "title": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr.",
-      "summary": "Who dies in ‘Avengers: Doomsday’? All the MCU souls lost to Robert Downey Jr. Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiX0FVX3lxTFBqQktJQmpkSFEwWWJ4OFlPXzFFU0huWDYtMlVIbmdmV1ZWZ201ZmNOeW5kOFU4N2NJLXlNV3ZZOV9Bb1B2QUlMcUVFcTVQbkVTcVpjeUtSeGVWRzJSM2g4",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaysrottentomatoesaudiencescoreunveiledfollowinghistoricmcurecord",
-      "title": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record",
-      "summary": "Avengers: Doomsday’s Rotten Tomatoes Audience Score Unveiled Following Historic MCU Record ScreenRant",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk?oc=5",
-      "source": "Screen Rant",
-      "source_id": "screen_rant",
-      "category": "Ratings",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "marvelsnewspidermantrailerconfirmsreturnjust1monthafterdoomsday",
-      "title": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday'",
-      "summary": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday' IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbm5zZmtXLUJ3LVhqMmRCVHNZSWc4UXh6OVcyNGtOOG1LRmd6aFNVSGdsREM4T1JTSWc2bUl6SkFPTTE4VVBUM1M0U0owdw?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Trailers",
-      "published_at": "2026-12-18T07:39:54+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Doom"
-      ],
-      "external_id": "CBMiTkFVX3lxTE9zbm5zZmtXLUJ3LVhqMmRCVHNZSWc4UXh6OVcyNGtOOG1LRmd6aFNVSGdsREM4T1JTSWc2bUl6SkFPTTE4VVBUM1M0U0owdw",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
