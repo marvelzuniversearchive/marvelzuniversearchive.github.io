@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:00:00.675042+00:00",
+  "generated_at": "2027-01-01T10:51:20.918350+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,31 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "xmen97season2",
+      "title": "X-Men '97: Season 2",
+      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "TV",
+      "published_at": "2026-12-31T23:53:04+00:00",
+      "status": "reported",
+      "tags": [
+        "X-Men"
+      ],
+      "related_characters": [
+        "X-Men"
+      ],
+      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "avengersdoomsday",
       "title": "Avengers: Doomsday",
@@ -138,7 +163,7 @@
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-31T09:34:19+00:00",
+      "published_at": "2026-12-31T11:21:49+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -247,18 +272,18 @@
     },
     {
       "id": "watchavengersdoomsday2026fullmovieonlinefree4kavailable",
-      "title": "*WATCH! \"Avengers - Doomsday\" .2026. $FullMovie Online Free 4K! Available",
-      "summary": "*WATCH! \"Avengers - Doomsday\" .2026. $FullMovie Online Free 4K! Available IMDb",
+      "title": "*WATCH! \"Avengers: doomsday\" .2026. $FullMovie Online Free 4K! Available",
+      "summary": "*WATCH! \"Avengers: doomsday\" .2026. $FullMovie Online Free 4K! Available IMDb",
       "coverage_tags": [
         "Ratings & Reviews",
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PdWNTYnd5dnJNb3h2Y3hOd3JGcHB2eXBvNE03TnVqWnc5RnJFNllHbnpaTmtFNEJ5VzRkTnJNR1luajA1cjUyUVBMMERxS1oxYkx3a0E0bnlodw?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSmQ4M0lvQkI5T1NNU0FzbTk0Y0YwaGJhLWJJd0pwbE9EUEk4d2UydGFGc3hGYnhyMmY4cDRNUWZ4Vkp5dUNDM21aeThoS2Rf?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Marvel",
-      "published_at": "2026-12-31T01:11:48+00:00",
+      "published_at": "2026-12-31T01:30:24+00:00",
       "status": "reported",
       "tags": [
         "Avengers",
@@ -268,34 +293,7 @@
         "Avengers",
         "Doom"
       ],
-      "external_id": "CBMiWkFVX3lxTE5PdWNTYnd5dnJNb3h2Y3hOd3JGcHB2eXBvNE03TnVqWnc5RnJFNllHbnpaTmtFNEJ5VzRkTnJNR1luajA1cjUyUVBMMERxS1oxYkx3a0E0bnlodw",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "howavengersdoomsdaycouldbreakthealltimeactorawardrecordforbiggestensemblenominee",
-      "title": "How ‘Avengers: Doomsday’ could break the all-time Actor Award record for biggest ensemble nominee",
-      "summary": "How ‘Avengers: Doomsday’ could break the all-time Actor Award record for biggest ensemble nominee IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpVzdWYVhyYkRDeGlPZU1iYlRLRUx4aEM1TEx0WnBLbUFEOUpqbUhWWU9yZjVka2RqblhseGJGSlpiS1ZJeWNzVVFWeHRBXzBwUkE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-31T01:05:31+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiUkFVX3lxTFBpVzdWYVhyYkRDeGlPZU1iYlRLRUx4aEM1TEx0WnBLbUFEOUpqbUhWWU9yZjVka2RqblhseGJGSlpiS1ZJeWNzVVFWeHRBXzBwUkE",
+      "external_id": "CBMiUEFVX3lxTE9LSmQ4M0lvQkI5T1NNU0FzbTk0Y0YwaGJhLWJJd0pwbE9EUEk4d2UydGFGc3hGYnhyMmY4cDRNUWZ4Vkp5dUNDM21aeThoS2Rf",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
     },
@@ -380,7 +378,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTFAxaXFyMUJxNS12QjlDYlp4WExBT05Yd3pBTGdOZFJQTkEyUzFVdWFaWVE4cm1Ua01wemNWVTVMdU5TSl9kbUdXVURGMTd3bk1tT2RzNHVoMVJOUkNHYXpKLW5VYklEUUk",
       "synopsis": "",
-      "synopsis_status": "pending"
+      "synopsis_status": "publisher_unavailable"
     },
     {
       "id": "xmenmarvelstudiosrebootwillcastthesethreekeymutantheroesinearly2027",
@@ -405,7 +403,7 @@
       ],
       "external_id": "CBMiYkFVX3lxTFBvZ3lUVmI4UVBuektReDd3VjJ1U1BwbW1fX0pJV2lydlE3YXNSckoxTkFTekVrWkRRUmJWSGFnX2w2RGRJQ29vQUlfQmUtdW5VLWlSZ2x3elN6NGpxVlZqNnBn",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaymarvelannouncesnewdoommodeexperiencefor4dxscreensinthenewyear",
@@ -443,11 +441,11 @@
         "IMDb"
       ],
       "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDSzVtUFBHQ3IwVm41OEFpU2JrUWxzbnJUOTNSaU9kcFJnekVIbTZVMzQyRl9fdklNSzB2T0h5WE1LN1p5cXJKbEtPTl9rb3l2aFJGdTVXUFBQaVRrTGxZX29zRklvTXc?oc=5",
+      "article_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KWnVPdkxaTzdKQUd2cGVWUkJQd0Q4ZS1fMlhGd2dycmtlS3F6X2l1Z0tnT1hEYUJ0ejdCUy1UZ2ZrbERXeXlXc1BuczVTckJHcDZVY0stcVNoOVM0VWdBanVDbw?oc=5",
       "source": "IMDb",
       "source_id": "imdb",
       "category": "Casting",
-      "published_at": "2026-12-30T19:02:49+00:00",
+      "published_at": "2026-12-30T19:42:56+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -455,7 +453,7 @@
       "related_characters": [
         "X-Men"
       ],
-      "external_id": "CBMiZ0FVX3lxTFBDSzVtUFBHQ3IwVm41OEFpU2JrUWxzbnJUOTNSaU9kcFJnekVIbTZVMzQyRl9fdklNSzB2T0h5WE1LN1p5cXJKbEtPTl9rb3l2aFJGdTVXUFBQaVRrTGxZX29zRklvTXc",
+      "external_id": "CBMiY0FVX3lxTE9KWnVPdkxaTzdKQUd2cGVWUkJQd0Q4ZS1fMlhGd2dycmtlS3F6X2l1Z0tnT1hEYUJ0ejdCUy1UZ2ZrbERXeXlXc1BuczVTckJHcDZVY0stcVNoOVM0VWdBanVDbw",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -692,31 +690,6 @@
         "Spider-Man"
       ],
       "external_id": "CBMilwFBVV95cUxQUVJzc0lkV1NkWWFHNHVTN1FQX3BGMEVJdkt3R2h1OFNWdWpsd1JhVmlZaGh3X3ZPVDYyWkZpanI4Z0xLak83WUxSYUVnX1lQYU5INHhBYktUcUpzV1R6eEZRR29oRFVTODFhSEczQ2c1QmFvbmFCMGc4aWY3a2hVWXBzZnV1V01mQnZocFZSTS1K",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "xmen97season2",
-      "title": "X-Men '97: Season 2",
-      "summary": "X-Men '97: Season 2 Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "TV",
-      "published_at": "2026-12-29T13:16:09+00:00",
-      "status": "reported",
-      "tags": [
-        "X-Men"
-      ],
-      "related_characters": [
-        "X-Men"
-      ],
-      "external_id": "CBMiWkFVX3lxTE9MU0VhVktrWE8waXo4N3VHdmllQmdQeml4WHh3NWlfNUNkVkd1ZDNTa2YyTTBkbVlrVExpNHZNdTVIWEh6N190a2dvcldyTHFvLUsxd3ZqRXVXQQ",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3723,6 +3696,33 @@
         "Doom"
       ],
       "external_id": "CBMifEFVX3lxTE8zcXRWbnRYaE1aX3VXRnNjck5tMEVHMmZBdXM0Y3hTNU5vX2NMc0lEdWxybUZEejRrakNTWDBOUkY1UUdJQXo1VlhoRlBnWXpwUm80aklUUk42LVJ3RGVNbmRySXhzaDhFVXZ2TWRkeXNDQkpicHI4OGNhTDk",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsnewspidermantrailerconfirmsreturnjust1monthafterdoomsday",
+      "title": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday'",
+      "summary": "Marvel's New Spider-Man Trailer Confirms Return Just 1 Month After 'Doomsday' IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbm5zZmtXLUJ3LVhqMmRCVHNZSWc4UXh6OVcyNGtOOG1LRmd6aFNVSGdsREM4T1JTSWc2bUl6SkFPTTE4VVBUM1M0U0owdw?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Trailers",
+      "published_at": "2026-12-18T07:39:54+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man",
+        "Doom"
+      ],
+      "related_characters": [
+        "Spider-Man",
+        "Doom"
+      ],
+      "external_id": "CBMiTkFVX3lxTE9zbm5zZmtXLUJ3LVhqMmRCVHNZSWc4UXh6OVcyNGtOOG1LRmd6aFNVSGdsREM4T1JTSWc2bUl6SkFPTTE4VVBUM1M0U0owdw",
       "synopsis": "",
       "synopsis_status": "pending"
     }
