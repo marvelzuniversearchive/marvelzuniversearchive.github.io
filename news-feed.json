@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:40:45.912842+00:00",
+  "generated_at": "2027-01-02T00:11:24.441579+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -65,7 +65,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2027-01-01T00:19:43+00:00",
+      "published_at": "2027-01-01T00:19:47+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -380,7 +380,7 @@
       ],
       "external_id": "CBMiZ0FVX3lxTE1GUm1mMDgzUXAydmZrZHU0bl9BejFVNjQ4ZS1uZzhVQ0dhaFNtdzMtc1RYVWdweVRBREFoR3dLeFhYcWFxVmoteUxMQ0xmZ3dzUmNlTzNBaGdabHhHU2JzblhXQWRUNkE",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "connorstorriereportedlylandsvillainroleoppositeryangoslinginmarvelsghostrider",
@@ -1187,6 +1187,30 @@
         "Doom"
       ],
       "external_id": "CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1z",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "boxofficeavengersdoomsdaydominateswith118millionoverchristmasweekendjumanjiopenw",
+      "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+      "summary": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million Variety",
+      "coverage_tags": [],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
+      "source": "Variety",
+      "source_id": "variety",
+      "category": "Movies",
+      "published_at": "2026-12-27T16:26:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElR",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3694,33 +3718,6 @@
       "external_id": "CBMiZEFVX3lxTE1WLXp6cmNraVVCTnZsOWdWVnlJMmxZQTUxYk9xZzF1cXE3YWVCZDdPQWwxQ19mQkxsU2dkU2tKcHlQOEZobWtta3NSX0U5U0lKNWJTNWR6OTFVcTVoWDJjMzhZMGE",
       "synopsis": "",
       "synopsis_status": "pending"
-    },
-    {
-      "id": "only39returningmarvelheroesareactuallycreditedforworkinavengersdoomsday",
-      "title": "Only 39 returning Marvel heroes are actually credited for work in Avengers: Doomsday",
-      "summary": "Only 39 returning Marvel heroes are actually credited for work in Avengers: Doomsday IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EOVQyTDJYRmZRRU5YamVDX25TWmhyNDFJNV8taDM5czZ3X3VGeFZGckZsbE9fY2NpYWpqYnpCUklLZk9Pd01aQTd4dnJvYzYtZ2gxWUl6R0ZUdWtDZDNEYnZ3?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-18T14:12:28+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiYkFVX3lxTE5EOVQyTDJYRmZRRU5YamVDX25TWmhyNDFJNV8taDM5czZ3X3VGeFZGckZsbE9fY2NpYWpqYnpCUklLZk9Pd01aQTd4dnJvYzYtZ2gxWUl6R0ZUdWtDZDNEYnZ3",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
