@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:11:24.441579+00:00",
+  "generated_at": "2027-01-02T06:05:04.243266+00:00",
   "source_count": 15,
   "search_topics": [
     "Marvel Universe",
@@ -25,6 +25,56 @@
   },
   "article_count": 150,
   "articles": [
+    {
+      "id": "thoraudiencereviews",
+      "title": "Thor | Audience Reviews",
+      "summary": "Thor | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wd19rSnhfb2t2anFwWDRoZXh6LVphcGlXbWJIVFRXOGtkSzhfRGhOQjZUQ1ZubkJzVDJHbENyRjY4V2lpOXN2bWZSeVBmNHFkYjRyb0ZpVk1Ud3gtdkYyaUgzcEI3bVkyb1E?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2027-01-02T01:12:46+00:00",
+      "status": "reported",
+      "tags": [
+        "Thor"
+      ],
+      "related_characters": [
+        "Thor"
+      ],
+      "external_id": "CBMiakFVX3lxTE0wd19rSnhfb2t2anFwWDRoZXh6LVphcGlXbWJIVFRXOGtkSzhfRGhOQjZUQ1ZubkJzVDJHbENyRjY4V2lpOXN2bWZSeVBmNHFkYjRyb0ZpVk1Ud3gtdkYyaUgzcEI3bVkyb1E",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "guardiansofthegalaxyaudiencereviews",
+      "title": "Guardians of the Galaxy | Audience Reviews",
+      "summary": "Guardians of the Galaxy | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczdHMWVsMXQwWXFqbGNmLVp5RnAxenZqaEVUTDdnLUxxQUQySWc4WDdrMVhwUGRGY2VaWXhQdnlvcXRLSHpuSWl1Q0JyUnZDZ0R2VjhzSy1zNF9TemZJVHV5OGh4RDNlQmF6eXVGSmNJZTBkNGlsRFdZREhheTl0VzBCbw?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2027-01-01T20:22:05+00:00",
+      "status": "reported",
+      "tags": [
+        "Guardians of the Galaxy"
+      ],
+      "related_characters": [
+        "Guardians of the Galaxy"
+      ],
+      "external_id": "CBMigwFBVV95cUxOczdHMWVsMXQwWXFqbGNmLVp5RnAxenZqaEVUTDdnLUxxQUQySWc4WDdrMVhwUGRGY2VaWXhQdnlvcXRLSHpuSWl1Q0JyUnZDZ0R2VjhzSy1zNF9TemZJVHV5OGh4RDNlQmF6eXVGSmNJZTBkNGlsRFdZREhheTl0VzBCbw",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
     {
       "id": "thissuperheroanimeserieshandlesitsmassivecastbetterthanavengersdoomsday",
       "title": "This Superhero Anime Series Handles Its Massive Cast Better Than Avengers: Doomsday",
@@ -65,7 +115,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "TV",
-      "published_at": "2027-01-01T00:19:47+00:00",
+      "published_at": "2027-01-01T02:26:50+00:00",
       "status": "reported",
       "tags": [
         "X-Men"
@@ -253,6 +303,31 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "avengersinfinitywaraudiencereviews",
+      "title": "Avengers: Infinity War | Audience Reviews",
+      "summary": "Avengers: Infinity War | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdkU3UUFOWUtKRWpHdUlJVDVNejhHNGFXejZESG5scC1pS0U4ZEJvOWE3YUJBUmJyd2Z2cDVBdmdEZ3Bvd0EyQzdqQUJLNlRhTC02UlZrOXNSWjZDQlNzWU9adElTRXNCY001bmFmY1FrLWY3b0xhVzBReUZsbWhiYw?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-31T01:44:20+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers"
+      ],
+      "related_characters": [
+        "Avengers"
+      ],
+      "external_id": "CBMigAFBVV95cUxQdkU3UUFOWUtKRWpHdUlJVDVNejhHNGFXejZESG5scC1pS0U4ZEJvOWE3YUJBUmJyd2Z2cDVBdmdEZ3Bvd0EyQzdqQUJLNlRhTC02UlZrOXNSWjZDQlNzWU9adElTRXNCY001bmFmY1FrLWY3b0xhVzBReUZsbWhiYw",
+      "synopsis": "",
+      "synopsis_status": "publisher_unavailable"
+    },
+    {
       "id": "msmarvelseason1reviews",
       "title": "Ms. Marvel: Season 1 | Reviews",
       "summary": "Ms. Marvel: Season 1 | Reviews Rotten Tomatoes",
@@ -265,7 +340,7 @@
       "source": "Rotten Tomatoes",
       "source_id": "rotten_tomatoes",
       "category": "Ratings",
-      "published_at": "2026-12-31T01:52:57+00:00",
+      "published_at": "2026-12-31T01:35:04+00:00",
       "status": "reported",
       "tags": [],
       "related_characters": [],
@@ -295,7 +370,7 @@
       ],
       "external_id": "CBMipAFBVV95cUxOR3pxamU1SzJMUzNYY2VsS2UtckZiQmtubVVwcHQwRVBRSVRJSGo3cERrUUVxS2dvTDN5Q0NtUEc2SlV0OFM1ZldHSmIySlNGX1VNSTNnTmJjQnYtNlY0dE9UOS1MQ1ZFaHlXU2NZTFR0MldnTDNnWTBDUHZBT2NLVTdZTmdYY19heFBRaVg4WXp6",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "watchavengersdoomsday2026fullmovieonlinefree4kavailable",
@@ -322,7 +397,7 @@
       ],
       "external_id": "CBMiUEFVX3lxTE9LSmQ4M0lvQkI5T1NNU0FzbTk0Y0YwaGJhLWJJd0pwbE9EUEk4d2UydGFGc3hGYnhyMmY4cDRNUWZ4Vkp5dUNDM21aeThoS2Rf",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
     },
     {
       "id": "hughjackmanfinallybreakssilenceonwolverinesavengersdoomsdayappearance",
@@ -351,7 +426,32 @@
       ],
       "external_id": "CBMiYkFVX3lxTFBPVGVUZjNiUjBQSEZUTTY3OVJLVXBHT1RVMTdNcTFIY05GaUhJZ2JvQXVFZGFXckpRY29zbS1aczQ3cUJwR0ZhbTBpYnh3MDhVcnBDM25xMDJiZ2tDN1pqcUJR",
       "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "connorstorriereportedlylandsvillainroleoppositeryangoslinginmarvelsghostrider",
+      "title": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel’s ‘Ghost Rider’",
+      "summary": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel’s ‘Ghost Rider’ IMDb",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "IMDb"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iUTM1WGNUdThjQkQ4bXFzSkFnRFUxQ0JqNGNvaHUyaUV3Q3pmQm5nNVVRdzdqcDA5VDJhdnNDNERNTVV1SFBNLUtwZ2NPcENoWXAzT1NBNV9ROEZvRWhWN1ZTdXRfaXpoY2c?oc=5",
+      "source": "IMDb",
+      "source_id": "imdb",
+      "category": "Marvel",
+      "published_at": "2026-12-30T22:03:55+00:00",
+      "status": "rumour",
+      "tags": [
+        "Ghost Rider"
+      ],
+      "related_characters": [
+        "Ghost Rider"
+      ],
+      "external_id": "CBMiakFVX3lxTE9iUTM1WGNUdThjQkQ4bXFzSkFnRFUxQ0JqNGNvaHUyaUV3Q3pmQm5nNVVRdzdqcDA5VDJhdnNDNERNTVV1SFBNLUtwZ2NPcENoWXAzT1NBNV9ROEZvRWhWN1ZTdXRfaXpoY2c",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "marvelsxmenreboottointroducenewversionsoftwoavengersdoomsdaycharacters",
@@ -379,31 +479,6 @@
         "Doom"
       ],
       "external_id": "CBMiZ0FVX3lxTE1GUm1mMDgzUXAydmZrZHU0bl9BejFVNjQ4ZS1uZzhVQ0dhaFNtdzMtc1RYVWdweVRBREFoR3dLeFhYcWFxVmoteUxMQ0xmZ3dzUmNlTzNBaGdabHhHU2JzblhXQWRUNkE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "connorstorriereportedlylandsvillainroleoppositeryangoslinginmarvelsghostrider",
-      "title": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel’s ‘Ghost Rider’",
-      "summary": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel’s ‘Ghost Rider’ IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxaXFyMUJxNS12QjlDYlp4WExBT05Yd3pBTGdOZFJQTkEyUzFVdWFaWVE4cm1Ua01wemNWVTVMdU5TSl9kbUdXVURGMTd3bk1tT2RzNHVoMVJOUkNHYXpKLW5VYklEUUk?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-30T21:15:58+00:00",
-      "status": "rumour",
-      "tags": [
-        "Ghost Rider"
-      ],
-      "related_characters": [
-        "Ghost Rider"
-      ],
-      "external_id": "CBMiZ0FVX3lxTFAxaXFyMUJxNS12QjlDYlp4WExBT05Yd3pBTGdOZFJQTkEyUzFVdWFaWVE4cm1Ua01wemNWVTVMdU5TSl9kbUdXVURGMTd3bk1tT2RzNHVoMVJOUkNHYXpKLW5VYklEUUk",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -553,6 +628,31 @@
       "external_id": "CBMiuwFBVV95cUxQd0wzTktQWG0xbW1TR3l3SjZVelZkQ2ZsaUNnZWJxRVlfczRXSmJNcS1NbU14alRqR3FPZEZucXgtWEhhQWNPeFFlT2NUSDBQZUVuam5FTG5wLWwxMXRCSTd0M1YyUHBkSVZpcXNvR1FUU2ZqLW03SExLaEtkRWROaTVscjdWYUxXODVkZ3h6TjAy",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "blackpantherwakandaforeveraudiencereviews",
+      "title": "Black Panther: Wakanda Forever | Audience Reviews",
+      "summary": "Black Panther: Wakanda Forever | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1JZNVp4LXpPdFNwOXNnVUJ5WDJHekNGYmtsNnZ4dXQtUXljMk5zVkEtbzJFZlJ3VThxaFRWMVlVR2Y2YXc3YUNNUTZhYzRBdTJWUzd4Unp6MUtiY2lhTlF1X0kyWEJVYWRtSHZUVGpueWtoS0ZWTW9lQWY2dnVyM05mU21jN0JzdnZn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-30T09:28:35+00:00",
+      "status": "reported",
+      "tags": [
+        "Black Panther"
+      ],
+      "related_characters": [
+        "Black Panther"
+      ],
+      "external_id": "CBMiiwFBVV95cUxOX1JZNVp4LXpPdFNwOXNnVUJ5WDJHekNGYmtsNnZ4dXQtUXljMk5zVkEtbzJFZlJ3VThxaFRWMVlVR2Y2YXc3YUNNUTZhYzRBdTJWUzd4Unp6MUtiY2lhTlF1X0kyWEJVYWRtSHZUVGpueWtoS0ZWTW9lQWY2dnVyM05mU21jN0JzdnZn",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "ironman2",
@@ -788,6 +888,31 @@
         "Thor"
       ],
       "external_id": "CBMigAFBVV95cUxQVGtPM1lYalI2cmpydUNCV2Zqa1UzTVBBR3ktRXhHOXc3VmJ2aGc5Yko5RnJ6aFFVQWt0aXUtbDF5eTI3QVFmUW85N0FEOTBvQ3N2ZGRhNnZzUl9WN0lmRmNpRTN2bUgybHlCdHYyclp6WUZFUXA1T0hkZ0otdzRFeQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "theamazingspidermanaudiencereviews",
+      "title": "The Amazing Spider-Man | Audience Reviews",
+      "summary": "The Amazing Spider-Man | Audience Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlZHX053ZUgyQXA4NlpDX2xnQVFwSmhuZHdZa2xjN2VzbjdseVF4NU9KNGRMdm10dkV6TktCV0ZpU3ZvT050dkxoT25RWHQyaXR0a1d0SGJoeHBpaEhEempGS3FIc2VCeUJlekR1QnBfaGV3V2huamd6V3l0eFRkOEx3?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-29T02:00:49+00:00",
+      "status": "reported",
+      "tags": [
+        "Spider-Man"
+      ],
+      "related_characters": [
+        "Spider-Man"
+      ],
+      "external_id": "CBMiggFBVV95cUxPMlZHX053ZUgyQXA4NlpDX2xnQVFwSmhuZHdZa2xjN2VzbjdseVF4NU9KNGRMdm10dkV6TktCV0ZpU3ZvT050dkxoT25RWHQyaXR0a1d0SGJoeHBpaEhEempGS3FIc2VCeUJlekR1QnBfaGV3V2huamd6V3l0eFRkOEx3",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -1187,6 +1312,33 @@
         "Doom"
       ],
       "external_id": "CBMilAFBVV95cUxNRDQ3MU5fU0NPQnlNZDd3M0otdDU3N1Q2WnJEX2hoM01WdUk1S25HWm53NmdFOVlCa3RtUW9ocFFmSlAyU1I3N2NrMGNvR3QtNERfTXB1bVptbnR3YVIwcDdFRUJGQ29wOUtFNWw1U0dFNHpxYm40MGxqaTNLZURlUlpoQ2tsZnMwRDY4bmZFbC1z",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "weekendboxofficeavengersdoomsdaycontinuesitsreignoverchristmasweekend",
+      "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
+      "summary": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSl9mU2s2T0RJVDRLYVlINGN2QzJETlZnbnBISVE1QlFFd2FNT0hnR0tMRS12MUNMNjkxVjdNTXBKektwNDU4SGtCZURJUkZxYlZnc2J4UVpEUy1fcFBfbjZ3NjB3aUplRFVmcjFiSTctQXp1MzBQWjdwRFg3OXdiMVh6d2tjMHBFUlpTZmhJY09ma2M?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Movies",
+      "published_at": "2026-12-27T20:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMikwFBVV95cUxQSl9mU2s2T0RJVDRLYVlINGN2QzJETlZnbnBISVE1QlFFd2FNT0hnR0tMRS12MUNMNjkxVjdNTXBKektwNDU4SGtCZURJUkZxYlZnc2J4UVpEUy1fcFBfbjZ3NjB3aUplRFVmcjFiSTctQXp1MzBQWjdwRFg3OXdiMVh6d2tjMHBFUlpTZmhJY09m",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2455,6 +2607,98 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "marvelstudiosassembledseason1castandcrew",
+      "title": "Marvel Studios: Assembled: Season 1 | Cast and Crew",
+      "summary": "Marvel Studios: Assembled: Season 1 | Cast and Crew Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemF0bjBnMVBHOU82RDd6V29qby01TXIxUHRRcTRNdmhNUFFLaFZiWkU3dGtYcmU4ME4tSXBZZFBQN01FLWFxS1VyTlRqY0dMNV9wVDRXTWhyN0NXdlMzYzlIckl6S0JIWGU5NG5SOUo4QzVoUE00bXdUMXdiNDl3RVJn?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Casting",
+      "published_at": "2026-12-21T13:20:19+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMiggFBVV95cUxNemF0bjBnMVBHOU82RDd6V29qby01TXIxUHRRcTRNdmhNUFFLaFZiWkU3dGtYcmU4ME4tSXBZZFBQN01FLWFxS1VyTlRqY0dMNV9wVDRXTWhyN0NXdlMzYzlIckl6S0JIWGU5NG5SOUo4QzVoUE00bXdUMXdiNDl3RVJn",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "themarvelsuperheroesseason1episode2castandcrew",
+      "title": "The Marvel Super Heroes: Season 1, Episode 2 | Cast and Crew",
+      "summary": "The Marvel Super Heroes: Season 1, Episode 2 | Cast and Crew Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVAzRVlIWC1sZVEybXZOMXBwQkJrMkxRZjZ0cGNLUXdPRlM1TEtCNXFVakxDR0lGZ0tDeDBZMVFxVV83NHg3VjlFUEFxSEpkSzlzam9yNlRfN1NCbHlQTks1OEp3NnVuaThOd3B5Y1dmclg4X1l2YWRZdVN0TXk5cE1JN2U5dw?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Casting",
+      "published_at": "2026-12-21T12:28:51+00:00",
+      "status": "reported",
+      "tags": [],
+      "related_characters": [],
+      "external_id": "CBMihgFBVV95cUxOOVAzRVlIWC1sZVEybXZOMXBwQkJrMkxRZjZ0cGNLUXdPRlM1TEtCNXFVakxDR0lGZ0tDeDBZMVFxVV83NHg3VjlFUEFxSEpkSzlzam9yNlRfN1NCbHlQTks1OEp3NnVuaThOd3B5Y1dmclg4X1l2YWRZdVN0TXk5cE1JN2U5dw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode31reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 31 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 31 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlhRbk93dWtaTmNoeEtaTUEwYmpHM05GZDlQeTZEeGpoV0VxSXF5TDkwOTFFT25JNHRrY2Q3d0tfdXNnSktqWXI0eGVqc3hfM2p6ZEhXenpjaUNBekNwYWp5R0lyQ2FXQ2hGSEZXQ1djQ2hFalFUTExUekI0djJTVDhUVEczaDNHMVk1aXJQRVQxTmdI?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-21T12:26:38+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxOWlhRbk93dWtaTmNoeEtaTUEwYmpHM05GZDlQeTZEeGpoV0VxSXF5TDkwOTFFT25JNHRrY2Q3d0tfdXNnSktqWXI0eGVqc3hfM2p6ZEhXenpjaUNBekNwYWp5R0lyQ2FXQ2hGSEZXQ1djQ2hFalFUTExUekI0djJTVDhUVEczaDNHMVk1aXJQRVQx",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode62reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 62 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 62 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTA5SWtKc2h4UXNVNV9qbXFwVEFPc3c1bEpFVkhUdTdkakpNaW1TTmFGUzNxNTF1dG9iU1QtZVd2YXZXRW1qX2FKYWItZDcwdWlYVXJ2UHBKMEROSFk5X19QU2RLU3VDM293d2QyYURDQTdYaU5OYzdnQnQySTk2Qk5YbVl2TFN1ZkFWbTAyQnpWNExu?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-21T11:43:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxPdTA5SWtKc2h4UXNVNV9qbXFwVEFPc3c1bEpFVkhUdTdkakpNaW1TTmFGUzNxNTF1dG9iU1QtZVd2YXZXRW1qX2FKYWItZDcwdWlYVXJ2UHBKMEROSFk5X19QU2RLU3VDM293d2QyYURDQTdYaU5OYzdnQnQySTk2Qk5YbVl2TFN1ZkFWbTAyQnpW",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "marvelbosskevinfeigeadmitstheinterconnectivityofourmoviesisourgiftandourcurseasf",
       "title": "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as Film Ideas Mapped Out Through 2042",
       "summary": "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as Film Ideas Mapped Out Through 2042 Variety",
@@ -2539,6 +2783,31 @@
       "external_id": "CBMikAFBVV95cUxQSklOVnBHNFdCV3UzTGl3OU5LZ200SlFlNXpEWDJrMjlZZkFuVDN6VHRBaV9YU1lqdjBtYkJCZzFraF9KR0FwbDFrX2lxV3A3TTJiU3JzTHU5V1UtdU96RVFJOEljRGZIVER2eWVodVMxZl9rVlJnM0VYbjZTeVZOQ3FnclBmYUtFaVk5RndQakQ",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
+    },
+    {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode39reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 39 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 39 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdHl3TndxaEt5a0JEamU3Vk85SzJtSzB0cUVVcFI0TUNBYTJnOWdRYWVuZTZuUVRpNWpvcERyekVGZzU5a2ZLNVczVnM1R2pUTXZXdHlvNlFPRU82X2Z0N1BoYVVQNk5MLWhzOXZBNU5MQ0tEeVJwLVg2VE40Rmt2YlZjTGdTY1cweVB1YkxZSHFXMG9N?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-21T06:00:57+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxNdHl3TndxaEt5a0JEamU3Vk85SzJtSzB0cUVVcFI0TUNBYTJnOWdRYWVuZTZuUVRpNWpvcERyekVGZzU5a2ZLNVczVnM1R2pUTXZXdHlvNlFPRU82X2Z0N1BoYVVQNk5MLWhzOXZBNU5MQ0tEeVJwLVg2VE40Rmt2YlZjTGdTY1cweVB1YkxZSHFX",
+      "synopsis": "",
+      "synopsis_status": "pending"
     },
     {
       "id": "avengersdoomsdaycastsalarieshowmuchdidtheactorstakehomefromrobertdowneyjrtochris",
@@ -2645,33 +2914,6 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
-      "id": "weekendboxofficeavengersdoomsdayscoresthebiggestopeningweekendofalltime",
-      "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-      "summary": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time Rotten Tomatoes",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
-      "source": "Rotten Tomatoes",
-      "source_id": "rotten_tomatoes",
-      "category": "Movies",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRn",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
       "id": "avengersdoomsdaystarssayrussobrothersgaveopposingdirectiononsetonewouldsaydoonet",
       "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
       "summary": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’ Variety",
@@ -2692,6 +2934,31 @@
         "Doom"
       ],
       "external_id": "CBMimwFBVV95cUxPTWlOVVJDcmJBUFVrdzJNWWtaZE1GNlJkT3lrRUJqS0tHcGRhSXlEempLVFJoN0hzOURpXzZKSEVCVHp2TjBUenp1cW9lajA0MjNvdkZtWVY4RzU2alQteTJsMHlaLWI3SHY5cEtwdm1MQ3VOS0Nfc0NWSTBhQk9aQ0JLVTc4UWlyMnp5c3RHaDAw",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode38reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 38 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 38 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnNKdTJaT21DY0lXOXdMNUZ1M1N1Vm1qQ1poV0loZVpCUVBmUVowa2dqQ2RMMW1UdlJjei0zREJmdlZoUzBNS0JJZFBBeXVzcGhDSmE4cDl0VE9BN2NlV1FxTmZIOEN0ZzN6aGc5WEs4cXZhS0xwb2tjOWh5SXphcUtIa1ZwRmx2R3FDOWJQQnpXelRU?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-20T20:35:39+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxPbnNKdTJaT21DY0lXOXdMNUZ1M1N1Vm1qQ1poV0loZVpCUVBmUVowa2dqQ2RMMW1UdlJjei0zREJmdlZoUzBNS0JJZFBBeXVzcGhDSmE4cDl0VE9BN2NlV1FxTmZIOEN0ZzN6aGc5WEs4cXZhS0xwb2tjOWh5SXphcUtIa1ZwRmx2R3FDOWJQQnpX",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -2870,6 +3137,33 @@
       "synopsis_status": "pending"
     },
     {
+      "id": "weekendboxofficeavengersdoomsdayscoresthebiggestopeningweekendofalltime",
+      "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
+      "summary": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Movies",
+      "published_at": "2026-12-20T08:00:00+00:00",
+      "status": "reported",
+      "tags": [
+        "Avengers",
+        "Doom"
+      ],
+      "related_characters": [
+        "Avengers",
+        "Doom"
+      ],
+      "external_id": "CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRn",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "avengersdoomsdayalltheboxofficerecordsbrokenmilestones",
       "title": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
       "summary": "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones Deadline",
@@ -3044,6 +3338,31 @@
       "synopsis_status": "publisher_unavailable"
     },
     {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode32reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 32 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 32 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlUxTll1b0plRFFwbzFMclNXMUp4dWpFb0M0alRfUER1OW1FN3VHZmZaSjhvLTk3blUtamptajhPUjBQUFFZRnRaaHoyam03QTEtODV5UmdweXR3WG9yMHZJeGY0azZMWC1sRmh4Wl9QWTc3YkZHakpwak52S085eDRoNndDbjZ1b3JVaGRYWFREX2V6?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-20T02:00:27+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxPSlUxTll1b0plRFFwbzFMclNXMUp4dWpFb0M0alRfUER1OW1FN3VHZmZaSjhvLTk3blUtamptajhPUjBQUFFZRnRaaHoyam03QTEtODV5UmdweXR3WG9yMHZJeGY0azZMWC1sRmh4Wl9QWTc3YkZHakpwak52S085eDRoNndDbjZ1b3JVaGRYWFRE",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
       "id": "bladerunner2099limitedseries",
       "title": "Blade Runner 2099: Limited Series",
       "summary": "Blade Runner 2099: Limited Series Rotten Tomatoes",
@@ -3196,6 +3515,31 @@
         "Doom"
       ],
       "external_id": "CBMiZkFVX3lxTFB0NWpwME15VUlRV1lnUHhsRWUtZUlrc1c1T0c1MktDbk16VHV5cW5TVWVmNmJIeVkwRW52QlNLb0ZZYW1vRXJMUEpSclUwM1pzcHNyUW9oVnU0aXA0X3lfQ05lY25LUQ",
+      "synopsis": "",
+      "synopsis_status": "pending"
+    },
+    {
+      "id": "marvelsironmanandhisawesomefriendsseason1episode37reviews",
+      "title": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 37 | Reviews",
+      "summary": "Marvel's Iron Man and His Awesome Friends: Season 1, Episode 37 | Reviews Rotten Tomatoes",
+      "coverage_tags": [
+        "Ratings & Reviews",
+        "Rotten Tomatoes"
+      ],
+      "image_url": "",
+      "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFFISGhtaGp0NEl6S1dwenJVaWdyTGVDeXNJWDN0UDdPVmdQVmVHNEhMNDQxYU4zWU9pNlBPVnNKNGUtcHRkMVJFdkR1RG04Tmo4ay1Vcm1FUFBuVHZqajV2VjdPdmM0Q25MX3hFb3FOX1N4YWFkdUFOV0dWQzFIMGdwc2NXRU9tX1kwSWRjQjBUcWtl?oc=5",
+      "source": "Rotten Tomatoes",
+      "source_id": "rotten_tomatoes",
+      "category": "Ratings",
+      "published_at": "2026-12-19T12:57:42+00:00",
+      "status": "reported",
+      "tags": [
+        "Iron Man"
+      ],
+      "related_characters": [
+        "Iron Man"
+      ],
+      "external_id": "CBMilAFBVV95cUxOcFFISGhtaGp0NEl6S1dwenJVaWdyTGVDeXNJWDN0UDdPVmdQVmVHNEhMNDQxYU4zWU9pNlBPVnNKNGUtcHRkMVJFdkR1RG04Tmo4ay1Vcm1FUFBuVHZqajV2VjdPdmM0Q25MX3hFb3FOX1N4YWFkdUFOV0dWQzFIMGdwc2NXRU9tX1kwSWRjQjBU",
       "synopsis": "",
       "synopsis_status": "pending"
     },
@@ -3377,347 +3721,6 @@
       "external_id": "CBMiYkFVX3lxTE8tcVYzVnRMS0lCZkxYTTh4LXRaaVcxRHFPOXRldVY0N3VnMXE5TzVMMlQxdzV1SzFPMzZBREJYT1FZRF9Kc0w2MWw3RGNpdG5xSnZfcWYzM1lCRld3ZHZhVEZR",
       "synopsis": "",
       "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "2marvelcharacters",
-      "title": "2 (+) Marvel Characters",
-      "summary": "2 (+) Marvel Characters IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RbzBncTNQVjNzZ21JcjEzRUtpdVJ3RlFNYzkxTzVoa3R6UHliVUt1ZEJUcmh2N255QU16UWdMaXhXamoxR3lfM2pBakU0VWg5VDdPMkk1elMydXVKZG5DWGE0NXloUUk?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-19T00:54:21+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZ0FVX3lxTE5RbzBncTNQVjNzZ21JcjEzRUtpdVJ3RlFNYzkxTzVoa3R6UHliVUt1ZEJUcmh2N255QU16UWdMaXhXamoxR3lfM2pBakU0VWg5VDdPMkk1elMydXVKZG5DWGE0NXloUUk",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "actorsinboththemcuandmonsterverse",
-      "title": "Actors in Both the MCU and MonsterVerse",
-      "summary": "Actors in Both the MCU and MonsterVerse IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zaGdHU2VuODB6SmZJWFQ1aUpfU2w3VTFNbmM2YlRsU3AybWg5QS1hQWN3aWZLVk1QRjZkd2s5SUNOLXJ1NmlneUdEdG5QMXhiX184SFR6ckh0MjRnSFExcGloZzI?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-19T00:28:35+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMiZEFVX3lxTE1zaGdHU2VuODB6SmZJWFQ1aUpfU2w3VTFNbmM2YlRsU3AybWg5QS1hQWN3aWZLVk1QRjZkd2s5SUNOLXJ1NmlneUdEdG5QMXhiX184SFR6ckh0MjRnSFExcGloZzI",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "avengersdoomsdaysurprisesuperherocameosspoilerasspidermanandmore",
-      "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
-      "summary": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-12-19T00:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMidEFVX3lxTE10d0dveDl1SU1SVFdSWms4LWMwaW1KMVZyZy1sVWhDUTZNTk5vVnJTNnVVdE5ZcDdLS2JaRWJjem1sYzRhaGhjejVzTk5RMXY2NDFZeTVxODdkR2Z1a2VvVWlYc3lKdkFobjhLaGRjTm5fTUln",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "meetthecastofavengersdoomsdayfromdoctordoomtothexmen",
-      "title": "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men",
-      "summary": "Meet the Cast of ‘Avengers: Doomsday,’ from Doctor Doom to the X-Men Marvel.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Casting",
-      "published_at": "2026-12-18T23:19:10+00:00",
-      "status": "official",
-      "tags": [
-        "Avengers",
-        "X-Men",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "X-Men",
-        "Doom"
-      ],
-      "external_id": "CBMieEFVX3lxTFA5SlFHdUF0Ynpsc0MxcVVqSnNKbDVRYjFpUjFUd3Z0clZEOThEd3RsNzMxeC0wd21QRm4weTg1czIxT2xYU1BxeHRZUk1zQmFvU080LUt2SzFrU2tLTV82bjgxejFJcmhSQ2NVbEFnWUp5Y1NIZktqNA",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdayisnowthelowestratedmcufilmwhatthismeansforitsboxofficerun",
-      "title": "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run",
-      "summary": "‘Avengers: Doomsday’ Is Now the Lowest-Rated MCU Film. What This Means For its Box Office Run IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Movies",
-      "published_at": "2026-12-18T23:11:30+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "samuelljacksononmissingavengersdoomsdayandendgamewtf",
-      "title": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF",
-      "summary": "Samuel L. Jackson on Missing 'Avengers: Doomsday' and 'Endgame': WTF Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRjUGxoRDltMDNZM1B6a3V0dDhDVkNFRnRrRnNXX1YyOG5kRGs?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Marvel",
-      "published_at": "2026-12-18T23:11:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMitAFBVV95cUxNT3QteTQ4WWFobG5odFJkU3VLNnh4QThwVHJqWEdvc01sdTdSc0plSTlOVmd1NTNlMkp3Vm9JQm5vUU5ERkxXZ05VMW0yYjRSLXdwVXYzLV9ZcEtVRm5LYVlUblZvMlNJcmM5OW1uT2RneXRnSy1hVEJYbVBXX1B4WnBzWU4za1MzbkYyVzY1VGRj",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "howeditorjeffreyfordshapedavengersdoomsday",
-      "title": "How Editor Jeffrey Ford Shaped ‘Avengers: Doomsday’",
-      "summary": "How Editor Jeffrey Ford Shaped ‘Avengers: Doomsday’ Marvel.com",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR?oc=5",
-      "source": "Marvel",
-      "source_id": "marvel",
-      "category": "Marvel",
-      "published_at": "2026-12-18T22:54:10+00:00",
-      "status": "official",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiggFBVV95cUxPdWNqV1pvaGJVdVZMTEJFNkxaMzZwdVhFQXF3V2hwWVVER0hyd3MwRWdkOFFCZnRhZFFkRVE0ZGR2QWJrS1EySjVXZ0VHMlNSUEhweVVjeTc4S2RJN255c0pKNU81U0IzbWhoVEotTXRwQ3BEOXhwRWhqVXJRYlFqSzlR",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaytotopplebrandnewdayalltimeusopeningwith360m380mdune385mstart",
-      "title": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start",
-      "summary": "‘Avengers: Doomsday’ To Topple ‘Brand New Day’ All-Time U.S. Opening With $360M-$380M; ‘Dune 3’ $85M Start Deadline",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
-      "source": "Deadline",
-      "source_id": "deadline",
-      "category": "Marvel",
-      "published_at": "2026-12-18T21:01:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "samuelljacksonisconfusedbythelackofnickfuryinavengersfilmstheyknowhowifeelabouti",
-      "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
-      "summary": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’ Entertainment Weekly",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmhNZmlTaEV2LXU0eDJPZ016REFpQnZfSXRIT05rYTNSeHlMdjNMZGIzXzJiSUU2UWpjMHNmN3pVZ0xHbDJUVkV5c0dYM0Z0VXItWnMxSUxpbjNMaVRBbnNTUjNNWEJqWWNFTlc1OU9ER2c4QnBSU04yTjQyY0JEb0tKaVVrRWJFUlE?oc=5",
-      "source": "Entertainment Weekly",
-      "source_id": "entertainment_weekly",
-      "category": "Marvel",
-      "published_at": "2026-12-18T20:00:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers"
-      ],
-      "related_characters": [
-        "Avengers"
-      ],
-      "external_id": "CBMiigFBVV95cUxQbmhNZmlTaEV2LXU0eDJPZ016REFpQnZfSXRIT05rYTNSeHlMdjNMZGIzXzJiSUU2UWpjMHNmN3pVZ0xHbDJUVkV5c0dYM0Z0VXItWnMxSUxpbjNMaVRBbnNTUjNNWEJqWWNFTlc1OU9ER2c4QnBSU04yTjQyY0JEb0tKaVVrRWJFUlE",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaycameosnoshowssurprisegueststonotableabsences",
-      "title": "‘Avengers: Doomsday’ Cameos & No-Shows: Surprise Guests To Notable Absences",
-      "summary": "‘Avengers: Doomsday’ Cameos & No-Shows: Surprise Guests To Notable Absences IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sb3JoTndoZDVsZjB5bHl0TUh4akxoSXVYeDZwdTMyZ3F1RkN1UW9BNm9mUTI2V3JQejFRWjgwOXlxdURTY2dVWDhmM01xc1hkaXE3NnFaX2tyc2JYZjB4YjhIb1pBWEU?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Marvel",
-      "published_at": "2026-12-18T18:50:25+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZ0FVX3lxTE1sb3JoTndoZDVsZjB5bHl0TUh4akxoSXVYeDZwdTMyZ3F1RkN1UW9BNm9mUTI2V3JQejFRWjgwOXlxdURTY2dVWDhmM01xc1hkaXE3NnFaX2tyc2JYZjB4YjhIb1pBWEU",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaybreaksboxofficerecordwith75millioninpreviewsbeatingspidermanbran",
-      "title": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
-      "summary": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’ Variety",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdW90cmJmTV9xcVo5WGtxbnlKRTd1b2p5T1VuZEl3WUFya1BWNjhxdDlxTC1PaVFTZTFEUWFWNm9hWVltV2trV3NVd2JYMnotODVSeURqNnZPVGVxSlFfcDhOWlcyYVNtbzIyTGc1YnJiZFdHLVRfVFVNZnlCS0xaQ3pWenpKeEdHYXlHTVJJZHpDQzRkSUpwTGUwVDBJZw?oc=5",
-      "source": "Variety",
-      "source_id": "variety",
-      "category": "Movies",
-      "published_at": "2026-12-18T15:55:00+00:00",
-      "status": "reported",
-      "tags": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Spider-Man",
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMingFBVV95cUxOdW90cmJmTV9xcVo5WGtxbnlKRTd1b2p5T1VuZEl3WUFya1BWNjhxdDlxTC1PaVFTZTFEUWFWNm9hWVltV2trV3NVd2JYMnotODVSeURqNnZPVGVxSlFfcDhOWlcyYVNtbzIyTGc1YnJiZFdHLVRfVFVNZnlCS0xaQ3pWenpKeEdHYXlHTVJJZHpD",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "upcomingnewmarvelmoviesfor2027andbeyond",
-      "title": "Upcoming New Marvel Movies for 2027 and Beyond",
-      "summary": "Upcoming New Marvel Movies for 2027 and Beyond IGN",
-      "coverage_tags": [],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlJhZGYtR1RlQmNxbDRDNnZIOHhjaENhQ3lmb1piRmFHSHFtaExvZEE3b3dLX1lwdDNCNFozOU5nRS1lVWV2SE1lVFlMSGJiNGlFSHJ4aXpxT1BfMGtHRjdNX2o4RVdfMlA4b2RHYkxpbkVIQzVrdmxoUl9zVHlJNXRMQzRUbEVNSk1UWmR0blJ3Zw?oc=5",
-      "source": "IGN",
-      "source_id": "ign",
-      "category": "Marvel",
-      "published_at": "2026-12-18T15:54:06+00:00",
-      "status": "reported",
-      "tags": [],
-      "related_characters": [],
-      "external_id": "CBMikgFBVV95cUxNMlJhZGYtR1RlQmNxbDRDNnZIOHhjaENhQ3lmb1piRmFHSHFtaExvZEE3b3dLX1lwdDNCNFozOU5nRS1lVWV2SE1lVFlMSGJiNGlFSHJ4aXpxT1BfMGtHRjdNX2o4RVdfMlA4b2RHYkxpbkVIQzVrdmxoUl9zVHlJNXRMQzRUbEVNSk1UWmR0blJ3",
-      "synopsis": "",
-      "synopsis_status": "pending"
-    },
-    {
-      "id": "avengersdoomsdaysrottentomatoesaudiencescoreisawinformarvelamidbrutalreviews",
-      "title": "Avengers: Doomsday's Rotten Tomatoes Audience Score Is A Win For Marvel Amid Brutal Reviews",
-      "summary": "Avengers: Doomsday's Rotten Tomatoes Audience Score Is A Win For Marvel Amid Brutal Reviews IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb",
-        "Rotten Tomatoes"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yV2djRE5yUmJUVHduR2tZZllrWmMzcU12ODF1alZtOTh2Q2QyS1pJM18yZ2w4TFRkVEdsQlVTeWlWLV9uRnB5RHF5UEFUSndrZnNwWTBWWnh0OUFuXzlFWDI4VGhyQQ?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Ratings",
-      "published_at": "2026-12-18T15:43:22+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZkFVX3lxTE5yV2djRE5yUmJUVHduR2tZZllrWmMzcU12ODF1alZtOTh2Q2QyS1pJM18yZ2w4TFRkVEdsQlVTeWlWLV9uRnB5RHF5UEFUSndrZnNwWTBWWnh0OUFuXzlFWDI4VGhyQQ",
-      "synopsis": "",
-      "synopsis_status": "publisher_unavailable"
-    },
-    {
-      "id": "doomsdaycasteveryactorandmarvelcharacterinavengersdoomsdayexplained",
-      "title": "Doomsday Cast: Every Actor and Marvel Character in Avengers: Doomsday Explained",
-      "summary": "Doomsday Cast: Every Actor and Marvel Character in Avengers: Doomsday Explained IMDb",
-      "coverage_tags": [
-        "Ratings & Reviews",
-        "IMDb"
-      ],
-      "image_url": "",
-      "article_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WLXp6cmNraVVCTnZsOWdWVnlJMmxZQTUxYk9xZzF1cXE3YWVCZDdPQWwxQ19mQkxsU2dkU2tKcHlQOEZobWtta3NSX0U5U0lKNWJTNWR6OTFVcTVoWDJjMzhZMGE?oc=5",
-      "source": "IMDb",
-      "source_id": "imdb",
-      "category": "Casting",
-      "published_at": "2026-12-18T14:57:47+00:00",
-      "status": "reported",
-      "tags": [
-        "Avengers",
-        "Doom"
-      ],
-      "related_characters": [
-        "Avengers",
-        "Doom"
-      ],
-      "external_id": "CBMiZEFVX3lxTE1WLXp6cmNraVVCTnZsOWdWVnlJMmxZQTUxYk9xZzF1cXE3YWVCZDdPQWwxQ19mQkxsU2dkU2tKcHlQOEZobWtta3NSX0U5U0lKNWJTNWR6OTFVcTVoWDJjMzhZMGE",
-      "synopsis": "",
-      "synopsis_status": "pending"
     }
   ],
   "synopsis_engine": "Free local TextRank-style source extraction (no API key)"
